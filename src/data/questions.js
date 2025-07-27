@@ -17,807 +17,8 @@ algorithms ✔️
 */
 
 export const questions = {
-  html: [
-    {
-      question:
-        "Which of the following is an HTML specification used to add more information to HTML tags?",
-      choices: ["a) Modifydata", "b) Minidata", "c) Macrodata", "d) Microdata"],
-      answer: "d",
-      explanation:
-        "The Microdata spec provides a standardized syntax for additional semantic markup to your web pages.",
-    },
-    {
-      question: "Which HTML element is used for YouTube videos?",
-      choices: ["a) <samp>", "b) <small>", "c) <frame>", "d) <iframe>"],
-      answer: "d",
-      explanation: "The <iframe> tag is used to embed YouTube videos.",
-    },
-    {
-      question:
-        "Which of the following HTML element is used for canvas graphics?",
-      choices: ["a) <css>", "b) <paint>", "c) <canvas>", "d) <graphic>"],
-      answer: "c",
-      explanation:
-        "The <canvas> element is used for drawing graphics via scripting (usually JavaScript).",
-    },
-    {
-      question: "Which feature was already introduced before HTML5?",
-      choices: ["a) Canvas/SVG", "b) Video", "c) Geolocation", "d) Frames"],
-      answer: "a",
-      explanation: "Canvas and SVG existed before HTML5.",
-    },
-    {
-      question:
-        "Which of the following is not a semantic element for text in HTML5?",
-      choices: ["a) <mark>", "b) <time>", "c) <wbr>", "d) <article>"],
-      answer: "d",
-      explanation:
-        "<article> is for structuring content, not for inline text semantic purposes.",
-    },
-    {
-      question: "Which tag supports non‑English language?",
-      choices: ["a) <input>", "b) <audio>", "c) <embed>", "d) <bdo>"],
-      answer: "d",
-      explanation:
-        "<bdo>, <rp>, <rt>, and <ruby> support non‑English language.",
-    },
-    {
-      question: "Which element was not removed by HTML5?",
-      choices: ["a) <strike>", "b) <center>", "c) <small>", "d) <big>"],
-      answer: "c",
-      explanation: "<small> remains valid; others were deprecated in HTML5.",
-    },
-    {
-      question:
-        "Which one of the following is an open source JavaScript library that enables styling for HTML5 elements in IE before IE9?",
-      choices: ["a) HTML5", "b) HTML5 Shiv", "c) HTML5 Shim", "d) HTML5 Sham"],
-      answer: "b",
-      explanation: "HTML5 Shiv/polyfill enables HTML5 styling in older IE.",
-    },
-    {
-      question:
-        "__________ is a resource loader (CSS and JavaScript) made to work with Modernizr.",
-      choices: [
-        "a) HasEvent()",
-        "b) Navigator.userAgent",
-        "c) Modernizr.load",
-        "d) Modernizer.geolocation",
-      ],
-      answer: "c",
-      explanation: "Modernizr.load helps load polyfills alongside Modernizr.",
-    },
-    {
-      question:
-        "In case we want to implement a JavaScript fallback, do we need a conditional statement using Modernizr?",
-      choices: ["a) True", "b) False"],
-      answer: "a",
-      explanation:
-        "Modernizr detects features and allows conditional fallbacks.",
-    },
-    {
-      question:
-        "Which element represents a section of a document that links to other documents?",
-      choices: ["a) navigation", "b) anchor tag", "c) nav", "d) option"],
-      answer: "c",
-      explanation: "The <nav> element defines navigation links.",
-    },
-    {
-      question:
-        "Which element marks the ruby text component of a ruby annotation?",
-      choices: ["a) r", "b) rt", "c) ruby", "d) rubytxt"],
-      answer: "b",
-      explanation: "<rt> defines the ruby text in annotations.",
-    },
-    {
-      question:
-        "Subtitle and caption tracks for audio/video are added using which element?",
-      choices: ["a) sink", "b) track", "c) stable", "d) caption"],
-      answer: "b",
-      explanation: "The <track> element specifies timed text tracks.",
-    },
-    {
-      question: "File paths are not used for linking in __________.",
-      choices: ["a) JavaScripts", "b) PHP", "c) Style Sheets", "d) Images"],
-      answer: "b",
-      explanation:
-        "PHP doesn’t use file paths for linking like client‑side files.",
-    },
-    {
-      question: "For defining bookmarks in a page we use __________.",
-      choices: ["a) href", "b) id", "c) target", "d) <a>"],
-      answer: "b",
-      explanation: "The id attribute defines bookmarks; href links to them.",
-    },
-    {
-      question:
-        "All elements are identified by their __________ and use start/end or self‑closing tags.",
-      choices: [
-        "a) attribute name",
-        "b) tag name",
-        "c) class name",
-        "d) none of the mentioned",
-      ],
-      answer: "b",
-      explanation: "Elements are marked up using their tag names.",
-    },
-    {
-      question:
-        "Which HTML specification adds semantic markup for machine readability?",
-      choices: ["a) Macrodata", "b) Microdata", "c) Minidata", "d) Modifydata"],
-      answer: "b",
-      explanation: "Microdata standardizes semantic markup for machines.",
-    },
-    {
-      question: "Which tag is used to underline text in HTML?",
-      choices: ["a) <p>", "b) <u>", "c) <i>", "d) <ul>"],
-      answer: "b",
-      explanation: "The <u> tag underlines text.",
-    },
-    {
-      question:
-        "Which attribute specifies a unique alphanumeric identifier for an element?",
-      choices: ["a) type", "b) article", "c) id", "d) class"],
-      answer: "c",
-      explanation: "The id attribute assigns a unique identifier.",
-    },
-    {
-      question: "Which attribute specifies the MIME type for HTML5 audio?",
-      choices: ["a) src", "b) type", "c) controls", "d) autoplay"],
-      answer: "b",
-      explanation: "The type attribute specifies the audio MIME type.",
-    },
-    {
-      question: "Which HTML tag is used to create a hyperlink?",
-      choices: ["a) <link>", "b) <href>", "c) <a>", "d) <hyperlink>"],
-      answer: "c",
-      explanation: "The <a> tag defines a hyperlink via the href attribute.",
-    },
-    {
-      question: "Which element defines table data cell?",
-      choices: ["a) <td>", "b) <tr>", "c) <th>", "d) <table>"],
-      answer: "a",
-      explanation: "<td> stands for table data cell.",
-    },
-    {
-      question: "Which element gives a caption to a table?",
-      choices: ["a) <caption>", "b) <headline>", "c) <title>", "d) <heading>"],
-      answer: "a",
-      explanation: "<caption> defines a title for the table.",
-    },
-    {
-      question: "Which tag is used to create an ordered list?",
-      choices: ["a) <ol>", "b) <ul>", "c) <li>", "d) both <ol> & <ul>"],
-      answer: "a",
-      explanation: "<ol> defines an ordered (numbered) list.",
-    },
-    {
-      question: "Which CSS property controls the width of an element?",
-      choices: ["a) padding", "b) margin", "c) height", "d) width"],
-      answer: "d",
-      explanation: "The width property sets horizontal dimensions.",
-    },
-    {
-      question: "What does DOM stand for in HTML context?",
-      choices: [
-        "a) Application programming interface",
-        "b) Hierarchy of objects",
-        "c) Convention for representing interacting with objects in HTML documents",
-        "d) Language dependent application programming",
-      ],
-      answer: "c",
-      explanation:
-        "DOM is the convention for representing and interacting with HTML documents.",
-    },
-    {
-      question: "What is Web Technology?",
-      choices: [
-        "a) A collection of tools & techniques for the web",
-        "b) A type of software to access the internet",
-        "c) A network of interconnected computers",
-        "d) A system for storing/retrieving information",
-      ],
-      answer: "a",
-      explanation:
-        "Web technology includes tools and standards like HTML, CSS, JS for delivering content.",
-    },
-    {
-      question: "Which HTML tag is used to create a form?",
-      choices: ["a) <form>", "b) <input>", "c) <select>", "d) <textarea>"],
-      answer: "a",
-      explanation: "<form> defines a user input form.",
-    },
-    {
-      question:
-        "Which CSS property controls space between border and content in a table?",
-      choices: ["a) border", "b) padding", "c) margin", "d) resize"],
-      answer: "b",
-      explanation: "Padding defines spacing inside the border.",
-    },
-  ],
-
-  css: [
-    {
-      question: "CSS stands for __________",
-      choices: [
-        "a) Color Style Sheets",
-        "b) Cascade Sheets Style",
-        "c) Cascade Style Sheet",
-        "d) Cascading Style Sheets",
-      ],
-      answer: "d",
-      explanation:
-        "CSS stands for Cascading Style Sheets. :contentReference[oaicite:1]{index=1}",
-    },
-    {
-      question:
-        "Which of the following tag is used to embed CSS in an HTML page?",
-      choices: ["a) <css>", "b) <!DOCTYPE html>", "c) <script>", "d) <style>"],
-      answer: "d",
-      explanation:
-        "The <style> tag is used to embed CSS within an HTML document. :contentReference[oaicite:2]{index=2}",
-    },
-    {
-      question:
-        "Which of the following CSS selectors are used to specify a group of elements?",
-      choices: ["a) tag", "b) id", "c) class", "d) both class and tag"],
-      answer: "c",
-      explanation:
-        "Class selectors bind style rules to a group of elements. :contentReference[oaicite:3]{index=3}",
-    },
-    {
-      question:
-        "Which of the following CSS property is used to make the text bold?",
-      choices: [
-        "a) text-decoration: bold",
-        "b) font-weight: bold",
-        "c) font-style: bold",
-        "d) text-align: bold",
-      ],
-      answer: "b",
-      explanation:
-        "font-weight: bold sets text to bold. :contentReference[oaicite:4]{index=4}",
-    },
-    {
-      question: "Which CSS property specifies the size of the mask?",
-      choices: [
-        "a) box-sizing",
-        "b) box-shadow",
-        "c) box-reflect",
-        "d) none of the mentioned",
-      ],
-      answer: "c",
-      explanation:
-        "-webkit-box-reflect uses box-reflect to size the mask. :contentReference[oaicite:5]{index=5}",
-    },
-    {
-      question:
-        "An @_____ rule is used to define a page block for printed styles.",
-      choices: ["a) @important", "b) @page", "c) @css", "d) @html"],
-      answer: "b",
-      explanation:
-        "@page defines print-specific page blocks. :contentReference[oaicite:6]{index=6}",
-    },
-    {
-      question: "Which of the following represents a comment in CSS?",
-      choices: [
-        "a) /!– comments –!/",
-        "b) /! comments !/",
-        "c) /* comments */",
-        "d) None of the mentioned",
-      ],
-      answer: "c",
-      explanation:
-        "CSS uses /* comment */ syntax. :contentReference[oaicite:7]{index=7}",
-    },
-    {
-      question:
-        "Which property allows us to include padding and border in an element’s total width and height?",
-      choices: [
-        "a) margin",
-        "b) box-sizing",
-        "c) padding",
-        "d) none of the mentioned",
-      ],
-      answer: "b",
-      explanation:
-        "box-sizing: border-box includes padding and border in width/height. :contentReference[oaicite:8]{index=8}",
-    },
-    {
-      question:
-        "The __________ property specifies the background color of an element.",
-      choices: ["a) background-color", "b) border", "c) color", "d) display"],
-      answer: "a",
-      explanation:
-        "background-color sets element's background. :contentReference[oaicite:9]{index=9}",
-    },
-    {
-      question:
-        "The __________ property specifies if/how an element is displayed.",
-      choices: ["a) background-color", "b) border", "c) color", "d) display"],
-      answer: "d",
-      explanation:
-        "display controls element’s display type. :contentReference[oaicite:10]{index=10}",
-    },
-    {
-      question: "Which property defines the space between cells in a table?",
-      choices: [
-        "a) border",
-        "b) border-spacing",
-        "c) border-style",
-        "d) none of the mentioned",
-      ],
-      answer: "b",
-      explanation:
-        "border-spacing sets spacing between table cells. :contentReference[oaicite:11]{index=11}",
-    },
-    {
-      question:
-        "Which property defines whether table cell borders are connected or separate?",
-      choices: [
-        "a) border-color",
-        "b) border",
-        "c) border-style",
-        "d) none of the mentioned",
-      ],
-      answer: "d",
-      explanation:
-        "border-collapse defines if cell borders are collapsed or separate. :contentReference[oaicite:12]{index=12}",
-    },
-    {
-      question:
-        "Which property sets the mode for an overline decoration to affect spaces?",
-      choices: [
-        "a) text-decoration",
-        "b) text-mode-overflow",
-        "c) text-mode",
-        "d) text-overline-mode",
-      ],
-      answer: "b",
-      explanation:
-        "text-mode-overflow controls overline behavior on spaces. :contentReference[oaicite:13]{index=13}",
-    },
-    {
-      question:
-        "Which property specifies what parts of content are skipped when applying text decoration?",
-      choices: [
-        "a) @font-text",
-        "b) font-style",
-        "c) text-skip",
-        "d) text-decoration-skip",
-      ],
-      answer: "d",
-      explanation:
-        "text-decoration-skip skips decoration over specific parts. :contentReference[oaicite:14]{index=14}",
-    },
-    {
-      question: "Which property applies drop shadows to text?",
-      choices: [
-        "a) text-shadow",
-        "b) text-effect",
-        "c) text-format",
-        "d) text-decoration-shadow",
-      ],
-      answer: "a",
-      explanation:
-        "text-shadow adds shadows to text. :contentReference[oaicite:15]{index=15}",
-    },
-    {
-      question: "Which measurement defines a length in centimeters?",
-      choices: ["a) c", "b) cm", "c) centi", "d) centimeter"],
-      answer: "b",
-      explanation:
-        "cm unit denotes centimeters. :contentReference[oaicite:16]{index=16}",
-    },
-    {
-      question: "Which measurement is relative to the font's x-height?",
-      choices: ["a) e", "b) xh", "c) ex", "d) rxh"],
-      answer: "c",
-      explanation: "ex is relative to the font's x-height. ",
-    },
-    {
-      question:
-        "Which measurement is relative to 1% of the viewport's larger dimension?",
-      choices: ["a) vw", "b) vmax", "c) vmin", "d) ch"],
-      answer: "b",
-      explanation: "vmax is relative to the larger viewport dimension. ",
-    },
-    {
-      question: "Which measurement is relative to 1% of the viewport's width?",
-      choices: ["a) vw", "b) vmax", "c) vmin", "d) ch"],
-      answer: "a",
-      explanation: "vw is relative to viewport width. ",
-    },
-    {
-      question:
-        "Which measurement is relative to the root element's font-size?",
-      choices: ["a) rem", "b) kd", "c) rr", "d) hx"],
-      answer: "a",
-      explanation: "rem is relative to root font-size. ",
-    },
-    {
-      question:
-        "Which of the following selector selects all elements whose attribute ends with a value?",
-      choices: [
-        "a) E[attr^=value]",
-        "b) E[attr$=value]",
-        "c) E[attr*=value]",
-        "d) none of the mentioned",
-      ],
-      answer: "b",
-      explanation:
-        "E[attr$=value] selects elements whose attr ends with value. ",
-    },
-    {
-      question: "Which pseudo-class selects checked elements?",
-      choices: [
-        "a) E ~ F",
-        "b) ::after",
-        "c) :checked",
-        "d) none of the mentioned",
-      ],
-      answer: "c",
-      explanation: ":checked selects checked form elements. ",
-    },
-    {
-      question: "Which selector matches elements with no children?",
-      choices: ["a) :empty", "b) :nochild", "c) :inheritance", "d) :no-child"],
-      answer: "a",
-      explanation: ":empty selects elements without children. ",
-    },
-    {
-      question: "Which selector matches the first child of its type?",
-      choices: [
-        "a) :first-of-type",
-        "b) :last-child",
-        "c) ::first-line",
-        "d) ::first-letter",
-      ],
-      answer: "a",
-      explanation:
-        ":first-of-type selects the first instance of that element type. ",
-    },
-    {
-      question: "Which selector negates another selector?",
-      choices: [
-        "a) :!(s)",
-        "b) :nth-child(s)",
-        "c) :not(s)",
-        "d) none of the mentioned",
-      ],
-      answer: "c",
-      explanation: ":not(s) excludes matching selector s. ",
-    },
-    {
-      question:
-        "Which selector applies styles to the target of a referring URI (e.g., #section)?",
-      choices: ["a) :target", "b) :selection", "c) ::selection", "d) :URI"],
-      answer: "a",
-      explanation:
-        ":target styles the element referenced by the URL fragment. ",
-    },
-    {
-      question: "Which property defines a linear gradient?",
-      choices: [
-        "a) gradient()",
-        "b) linear-gradient()",
-        "c) grayscale()",
-        "d) image()",
-      ],
-      answer: "b",
-      explanation: "linear-gradient() creates linear gradient CSS images. ",
-    },
-    {
-      question:
-        "Which property specifies the path to an image used as a border?",
-      choices: [
-        "a) background-image-source",
-        "b) background-image",
-        "c) border-image-source",
-        "d) border-image",
-      ],
-      answer: "c",
-      explanation: "border-image-source defines the border image path. ",
-    },
-  ],
-
-  js: [
-    {
-      question: "What is JavaScript?",
-      choices: [
-        "a) JavaScript is a scripting language used to make the website interactive",
-        "b) JavaScript is an assembly language used to make the website interactive",
-        "c) JavaScript is a compiled language used to make the website interactive",
-        "d) None of the mentioned",
-      ],
-      answer: "a",
-      explanation:
-        "JavaScript is indeed a scripting language used to make websites interactive. :contentReference[oaicite:1]{index=1}",
-    },
-    {
-      question: "Which method tests a string for a match against a pattern?",
-      choices: [
-        "a) text.check(pattern)",
-        "b) pattern.test(text)",
-        "c) text == pattern",
-        "d) text.equals(pattern)",
-      ],
-      answer: "b",
-      explanation:
-        "The test() method checks a string for a match against a regex pattern. :contentReference[oaicite:2]{index=2}",
-    },
-    {
-      question: "JavaScript is a _______________ language.",
-      choices: [
-        "a) Object-Oriented",
-        "b) High-level",
-        "c) Assembly-language",
-        "d) Object-Based",
-      ],
-      answer: "b",
-      explanation:
-        "JavaScript is considered a high-level language. :contentReference[oaicite:3]{index=3}",
-    },
-    {
-      question:
-        "In a switch-case without break statements, what happens when a case matches?",
-      choices: [
-        "a) Only that case executes",
-        "b) No case executes",
-        "c) That case and all following cases execute",
-        "d) An error occurs",
-      ],
-      answer: "c",
-      explanation:
-        "Without breaks, switch 'falls through' subsequent cases. :contentReference[oaicite:4]{index=4}",
-    },
-    {
-      question:
-        "What is the output of the code: `if (a === b) ... else document.write(c);` when a=4, b=1, c=0?",
-      choices: ["a) 4", "b) 1", "c) Error", "d) 0"],
-      answer: "d",
-      explanation:
-        "Both conditions fail, so c (0) is written. :contentReference[oaicite:5]{index=5}",
-    },
-    {
-      question: "What will `pattern.test(text)` return if no match is found?",
-      choices: ["a) true", "b) false", "c) undefined", "d) error"],
-      answer: "b",
-      explanation:
-        "test() returns false when there's no match. :contentReference[oaicite:6]{index=6}",
-    },
-    {
-      question:
-        "In `const object1 = {}; Object.defineProperties(object1, {property1: {value: 10}}); console.log(object1.property1);`, what is logged?",
-      choices: ["a) 0", "b) 10", "c) undefined", "d) error"],
-      answer: "b",
-      explanation:
-        "defineProperties sets property1 to 10. :contentReference[oaicite:7]{index=7}",
-    },
-    {
-      question:
-        "What will `Object.getPrototypeOf(object1) === prototype1` output when object1 = Object.create(prototype1)?",
-      choices: ["a) true", "b) false", "c) error", "d) 0"],
-      answer: "a",
-      explanation:
-        "getPrototypeOf returns the prototype object. :contentReference[oaicite:8]{index=8}",
-    },
-    {
-      question:
-        "What happens when you `seal` an object and then delete a property?",
-      choices: ["a) No deletion", "b) Deletion", "c) Error", "d) undefined"],
-      answer: "c",
-      explanation:
-        "Sealed objects do not allow property deletion, triggering error. :contentReference[oaicite:9]{index=9}",
-    },
-    {
-      question: "What does `parseInt('123', radix)` do?",
-      choices: [
-        "a) Corresponds to numeral system not to be used",
-        "b) Specifies numeral system to be used",
-        "c) Conversion mode",
-        "d) Parsing mode",
-      ],
-      answer: "b",
-      explanation:
-        "Radix parameter defines the numeral system base. :contentReference[oaicite:10]{index=10}",
-    },
-    {
-      question: "Which error is thrown by `JSON.parse()` on invalid JSON?",
-      choices: [
-        "a) SyntaxError",
-        "b) ArrayOutOfBoundException",
-        "c) Both",
-        "d) Compilation error",
-      ],
-      answer: "a",
-      explanation:
-        "JSON.parse throws SyntaxError for invalid input. :contentReference[oaicite:11]{index=11}",
-    },
-    {
-      question: "Which of these is a JS compressor/minifier?",
-      choices: ["a) Esprima", "b) UglifyJS", "c) Acron", "d) Compressify"],
-      answer: "b",
-      explanation:
-        "UglifyJS is used for minifying JS. :contentReference[oaicite:12]{index=12}",
-    },
-    {
-      question: "Which parser is noted as the fastest among JS parsers?",
-      choices: ["a) JSLint", "b) Esprima", "c) Acorn", "d) Traceur"],
-      answer: "c",
-      explanation:
-        "Acorn is praised for its performance (~96.9ms). :contentReference[oaicite:13]{index=13}",
-    },
-    {
-      question: "What is the purpose of `UglifyJS`?",
-      choices: [
-        "a) Exposes a simple API",
-        "b) Minification",
-        "c) Both Exposes API and Minification",
-        "d) Compilation",
-      ],
-      answer: "c",
-      explanation:
-        "UglifyJS provides both a simple API and minification. :contentReference[oaicite:14]{index=14}",
-    },
-    {
-      question:
-        "In the code `var count = [1,,3];`, what does the omitted value become?",
-      choices: ["a) undefined", "b) error", "c) exception", "d) integer"],
-      answer: "a",
-      explanation:
-        "Omitted array positions are assigned undefined. :contentReference[oaicite:15]{index=15}",
-    },
-    {
-      question:
-        "`var a1 = [,,,]; var a2 = new Array(3); 0 in a1 0 in a2` yields?",
-      choices: [
-        "a) true false",
-        "b) false true",
-        "c) true true",
-        "d) false false",
-      ],
-      answer: "a",
-      explanation:
-        "Literal with commas creates slots; new Array doesn't assign. :contentReference[oaicite:16]{index=16}",
-    },
-    {
-      question: "`pop()` on an array does what?",
-      choices: [
-        "a) decrements length by 1",
-        "b) increments length",
-        "c) prints first element",
-        "d) updates the element",
-      ],
-      answer: "a",
-      explanation:
-        "pop() removes last element and reduces length. :contentReference[oaicite:17]{index=17}",
-    },
-    {
-      question: "What does `!a[i]` test inside `if (!a[i]) continue;`?",
-      choices: [
-        "a) defined elements",
-        "b) existent elements",
-        "c) null/undefined elements",
-        "d) defined & existent elements",
-      ],
-      answer: "c",
-      explanation:
-        "Negation skips null, undefined or non-existent entries. :contentReference[oaicite:18]{index=18}",
-    },
-    {
-      question: "What is result of `a.reverse().join()`?",
-      choices: [
-        "a) reversed array in memory",
-        "b) reversed and concatenated string",
-        "c) just reversed",
-        "d) original order",
-      ],
-      answer: "a",
-      explanation:
-        "reverse() mutates array, join returns string, storing reversed. :contentReference[oaicite:19]{index=19}",
-    },
-    {
-      question: "What does `slice(0,3)` on `[1,2,3,4,5]` return?",
-      choices: ["a) [1,2,3]", "b) [4,5]", "c) [1,2,3,4]", "d) full array"],
-      answer: "a",
-      explanation:
-        "slice returns first three elements. :contentReference[oaicite:20]{index=20}",
-    },
-    {
-      question:
-        "What does `shift()` return after several unshift/shift operations ending with `[4,5]`?",
-      choices: ["a) 1", "b) [4,5]", "c) [3,4,5]", "d) error"],
-      answer: "a",
-      explanation:
-        "Series of operations yields 1. :contentReference[oaicite:21]{index=21}",
-    },
-    {
-      question: "What does `map()` do?",
-      choices: [
-        "a) maps into itself",
-        "b) passes each element to function and returns mapped array",
-        "c) maps elements into another array",
-        "d) pass into another array",
-      ],
-      answer: "b",
-      explanation:
-        "map() returns new array by applying function to each element. :contentReference[oaicite:22]{index=22}",
-    },
-    {
-      question: "`reduce` and `reduceRight` are examples of what operation?",
-      choices: [
-        "a) filter and fold",
-        "b) inject and fold",
-        "c) finger and fold",
-        "d) fold",
-      ],
-      answer: "b",
-      explanation:
-        "They perform inject/fold operations. :contentReference[oaicite:23]{index=23}",
-    },
-    {
-      question: "Operator to identify data type?",
-      choices: ["a) isarrayType()", "b) ==", "c) ===", "d) typeof"],
-      answer: "d",
-      explanation:
-        "typeof returns the operand’s data type. :contentReference[oaicite:24]{index=24}",
-    },
-    {
-      question: "What does `concat()` do on two arrays?",
-      choices: [
-        "a) outputs first",
-        "b) error",
-        "c) combines both",
-        "d) concatenates as string",
-      ],
-      answer: "c",
-      explanation:
-        "concat merges two arrays into one. :contentReference[oaicite:25]{index=25}",
-    },
-    {
-      question: "What does `slice(1)` do on `[1,2,3,4]`?",
-      choices: ["a) [1,2,3,4]", "b) [2,3,4]", "c) [1,3,4]", "d) error"],
-      answer: "b",
-      explanation:
-        "slice(1) returns array excluding first element. :contentReference[oaicite:26]{index=26}",
-    },
-    {
-      question: "What's the result of summing `[10,15,20,30]` using `forEach`?",
-      choices: ["a) 70", "b) 75", "c) 10", "d) error"],
-      answer: "b",
-      explanation: "Sum adds up to 75. :contentReference[oaicite:27]{index=27}",
-    },
-    {
-      question: "What does `shift()` return from `['one','two','Three']`?",
-      choices: ["a) one", "b) two", "c) three", "d) error"],
-      answer: "a",
-      explanation:
-        "shift() removes and returns first element. :contentReference[oaicite:28]{index=28}",
-    },
-    {
-      question: "What does `NEGATIVE_INFINITY` property represent?",
-      choices: ["a) -1000", "b) -infinity", "c) infinity", "d) undefined"],
-      answer: "b",
-      explanation:
-        "NEGATIVE_INFINITY represents negative infinity. :contentReference[oaicite:29]{index=29}",
-    },
-    {
-      question: "Accessing `num.toExponential()` with num=5.56789 gives?",
-      choices: ["a) 5.56789e+0", "b) 5.57e+0", "c) 5.568e+0", "d) error"],
-      answer: "a",
-      explanation:
-        "toExponential() formats number in exponential form. :contentReference[oaicite:30]{index=30}",
-    },
-    {
-      question: "Which function is excluded from Crockford’s JS subset?",
-      choices: ["a) eval()", "b) coeval()", "c) equal()", "d) equivalent()"],
-      answer: "a",
-      explanation:
-        "Douglas Crockford disallows use of eval(). :contentReference[oaicite:31]{index=31}",
-    },
-  ],
-
-  webTechnology: [
+ 
+  "Web Technology": [
     {
       question: "What is web technology?",
       choices: [
@@ -1119,8 +320,810 @@ export const questions = {
         "../ denotes parent directory :contentReference[oaicite:30]{index=30}",
     },
   ],
+ 
+  "html": [
+    {
+      question:
+        "Which of the following is an HTML specification used to add more information to HTML tags?",
+      choices: ["a) Modifydata", "b) Minidata", "c) Macrodata", "d) Microdata"],
+      answer: "d",
+      explanation:
+        "The Microdata spec provides a standardized syntax for additional semantic markup to your web pages.",
+    },
+    {
+      question: "Which HTML element is used for YouTube videos?",
+      choices: ["a) <samp>", "b) <small>", "c) <frame>", "d) <iframe>"],
+      answer: "d",
+      explanation: "The <iframe> tag is used to embed YouTube videos.",
+    },
+    {
+      question:
+        "Which of the following HTML element is used for canvas graphics?",
+      choices: ["a) <css>", "b) <paint>", "c) <canvas>", "d) <graphic>"],
+      answer: "c",
+      explanation:
+        "The <canvas> element is used for drawing graphics via scripting (usually JavaScript).",
+    },
+    {
+      question: "Which feature was already introduced before HTML5?",
+      choices: ["a) Canvas/SVG", "b) Video", "c) Geolocation", "d) Frames"],
+      answer: "a",
+      explanation: "Canvas and SVG existed before HTML5.",
+    },
+    {
+      question:
+        "Which of the following is not a semantic element for text in HTML5?",
+      choices: ["a) <mark>", "b) <time>", "c) <wbr>", "d) <article>"],
+      answer: "d",
+      explanation:
+        "<article> is for structuring content, not for inline text semantic purposes.",
+    },
+    {
+      question: "Which tag supports non‑English language?",
+      choices: ["a) <input>", "b) <audio>", "c) <embed>", "d) <bdo>"],
+      answer: "d",
+      explanation:
+        "<bdo>, <rp>, <rt>, and <ruby> support non‑English language.",
+    },
+    {
+      question: "Which element was not removed by HTML5?",
+      choices: ["a) <strike>", "b) <center>", "c) <small>", "d) <big>"],
+      answer: "c",
+      explanation: "<small> remains valid; others were deprecated in HTML5.",
+    },
+    {
+      question:
+        "Which one of the following is an open source JavaScript library that enables styling for HTML5 elements in IE before IE9?",
+      choices: ["a) HTML5", "b) HTML5 Shiv", "c) HTML5 Shim", "d) HTML5 Sham"],
+      answer: "b",
+      explanation: "HTML5 Shiv/polyfill enables HTML5 styling in older IE.",
+    },
+    {
+      question:
+        "__________ is a resource loader (CSS and JavaScript) made to work with Modernizr.",
+      choices: [
+        "a) HasEvent()",
+        "b) Navigator.userAgent",
+        "c) Modernizr.load",
+        "d) Modernizer.geolocation",
+      ],
+      answer: "c",
+      explanation: "Modernizr.load helps load polyfills alongside Modernizr.",
+    },
+    {
+      question:
+        "In case we want to implement a JavaScript fallback, do we need a conditional statement using Modernizr?",
+      choices: ["a) True", "b) False"],
+      answer: "a",
+      explanation:
+        "Modernizr detects features and allows conditional fallbacks.",
+    },
+    {
+      question:
+        "Which element represents a section of a document that links to other documents?",
+      choices: ["a) navigation", "b) anchor tag", "c) nav", "d) option"],
+      answer: "c",
+      explanation: "The <nav> element defines navigation links.",
+    },
+    {
+      question:
+        "Which element marks the ruby text component of a ruby annotation?",
+      choices: ["a) r", "b) rt", "c) ruby", "d) rubytxt"],
+      answer: "b",
+      explanation: "<rt> defines the ruby text in annotations.",
+    },
+    {
+      question:
+        "Subtitle and caption tracks for audio/video are added using which element?",
+      choices: ["a) sink", "b) track", "c) stable", "d) caption"],
+      answer: "b",
+      explanation: "The <track> element specifies timed text tracks.",
+    },
+    {
+      question: "File paths are not used for linking in __________.",
+      choices: ["a) JavaScripts", "b) PHP", "c) Style Sheets", "d) Images"],
+      answer: "b",
+      explanation:
+        "PHP doesn’t use file paths for linking like client‑side files.",
+    },
+    {
+      question: "For defining bookmarks in a page we use __________.",
+      choices: ["a) href", "b) id", "c) target", "d) <a>"],
+      answer: "b",
+      explanation: "The id attribute defines bookmarks; href links to them.",
+    },
+    {
+      question:
+        "All elements are identified by their __________ and use start/end or self‑closing tags.",
+      choices: [
+        "a) attribute name",
+        "b) tag name",
+        "c) class name",
+        "d) none of the mentioned",
+      ],
+      answer: "b",
+      explanation: "Elements are marked up using their tag names.",
+    },
+    {
+      question:
+        "Which HTML specification adds semantic markup for machine readability?",
+      choices: ["a) Macrodata", "b) Microdata", "c) Minidata", "d) Modifydata"],
+      answer: "b",
+      explanation: "Microdata standardizes semantic markup for machines.",
+    },
+    {
+      question: "Which tag is used to underline text in HTML?",
+      choices: ["a) <p>", "b) <u>", "c) <i>", "d) <ul>"],
+      answer: "b",
+      explanation: "The <u> tag underlines text.",
+    },
+    {
+      question:
+        "Which attribute specifies a unique alphanumeric identifier for an element?",
+      choices: ["a) type", "b) article", "c) id", "d) class"],
+      answer: "c",
+      explanation: "The id attribute assigns a unique identifier.",
+    },
+    {
+      question: "Which attribute specifies the MIME type for HTML5 audio?",
+      choices: ["a) src", "b) type", "c) controls", "d) autoplay"],
+      answer: "b",
+      explanation: "The type attribute specifies the audio MIME type.",
+    },
+    {
+      question: "Which HTML tag is used to create a hyperlink?",
+      choices: ["a) <link>", "b) <href>", "c) <a>", "d) <hyperlink>"],
+      answer: "c",
+      explanation: "The <a> tag defines a hyperlink via the href attribute.",
+    },
+    {
+      question: "Which element defines table data cell?",
+      choices: ["a) <td>", "b) <tr>", "c) <th>", "d) <table>"],
+      answer: "a",
+      explanation: "<td> stands for table data cell.",
+    },
+    {
+      question: "Which element gives a caption to a table?",
+      choices: ["a) <caption>", "b) <headline>", "c) <title>", "d) <heading>"],
+      answer: "a",
+      explanation: "<caption> defines a title for the table.",
+    },
+    {
+      question: "Which tag is used to create an ordered list?",
+      choices: ["a) <ol>", "b) <ul>", "c) <li>", "d) both <ol> & <ul>"],
+      answer: "a",
+      explanation: "<ol> defines an ordered (numbered) list.",
+    },
+    {
+      question: "Which CSS property controls the width of an element?",
+      choices: ["a) padding", "b) margin", "c) height", "d) width"],
+      answer: "d",
+      explanation: "The width property sets horizontal dimensions.",
+    },
+    {
+      question: "What does DOM stand for in HTML context?",
+      choices: [
+        "a) Application programming interface",
+        "b) Hierarchy of objects",
+        "c) Convention for representing interacting with objects in HTML documents",
+        "d) Language dependent application programming",
+      ],
+      answer: "c",
+      explanation:
+        "DOM is the convention for representing and interacting with HTML documents.",
+    },
+    {
+      question: "What is Web Technology?",
+      choices: [
+        "a) A collection of tools & techniques for the web",
+        "b) A type of software to access the internet",
+        "c) A network of interconnected computers",
+        "d) A system for storing/retrieving information",
+      ],
+      answer: "a",
+      explanation:
+        "Web technology includes tools and standards like HTML, CSS, JS for delivering content.",
+    },
+    {
+      question: "Which HTML tag is used to create a form?",
+      choices: ["a) <form>", "b) <input>", "c) <select>", "d) <textarea>"],
+      answer: "a",
+      explanation: "<form> defines a user input form.",
+    },
+    {
+      question:
+        "Which CSS property controls space between border and content in a table?",
+      choices: ["a) border", "b) padding", "c) margin", "d) resize"],
+      answer: "b",
+      explanation: "Padding defines spacing inside the border.",
+    },
+  ],
 
-  react: [
+  "css": [
+    {
+      question: "CSS stands for __________",
+      choices: [
+        "a) Color Style Sheets",
+        "b) Cascade Sheets Style",
+        "c) Cascade Style Sheet",
+        "d) Cascading Style Sheets",
+      ],
+      answer: "d",
+      explanation:
+        "CSS stands for Cascading Style Sheets. :contentReference[oaicite:1]{index=1}",
+    },
+    {
+      question:
+        "Which of the following tag is used to embed CSS in an HTML page?",
+      choices: ["a) <css>", "b) <!DOCTYPE html>", "c) <script>", "d) <style>"],
+      answer: "d",
+      explanation:
+        "The <style> tag is used to embed CSS within an HTML document. :contentReference[oaicite:2]{index=2}",
+    },
+    {
+      question:
+        "Which of the following CSS selectors are used to specify a group of elements?",
+      choices: ["a) tag", "b) id", "c) class", "d) both class and tag"],
+      answer: "c",
+      explanation:
+        "Class selectors bind style rules to a group of elements. :contentReference[oaicite:3]{index=3}",
+    },
+    {
+      question:
+        "Which of the following CSS property is used to make the text bold?",
+      choices: [
+        "a) text-decoration: bold",
+        "b) font-weight: bold",
+        "c) font-style: bold",
+        "d) text-align: bold",
+      ],
+      answer: "b",
+      explanation:
+        "font-weight: bold sets text to bold. :contentReference[oaicite:4]{index=4}",
+    },
+    {
+      question: "Which CSS property specifies the size of the mask?",
+      choices: [
+        "a) box-sizing",
+        "b) box-shadow",
+        "c) box-reflect",
+        "d) none of the mentioned",
+      ],
+      answer: "c",
+      explanation:
+        "-webkit-box-reflect uses box-reflect to size the mask. :contentReference[oaicite:5]{index=5}",
+    },
+    {
+      question:
+        "An @_____ rule is used to define a page block for printed styles.",
+      choices: ["a) @important", "b) @page", "c) @css", "d) @html"],
+      answer: "b",
+      explanation:
+        "@page defines print-specific page blocks. :contentReference[oaicite:6]{index=6}",
+    },
+    {
+      question: "Which of the following represents a comment in CSS?",
+      choices: [
+        "a) /!– comments –!/",
+        "b) /! comments !/",
+        "c) /* comments */",
+        "d) None of the mentioned",
+      ],
+      answer: "c",
+      explanation:
+        "CSS uses /* comment */ syntax. :contentReference[oaicite:7]{index=7}",
+    },
+    {
+      question:
+        "Which property allows us to include padding and border in an element’s total width and height?",
+      choices: [
+        "a) margin",
+        "b) box-sizing",
+        "c) padding",
+        "d) none of the mentioned",
+      ],
+      answer: "b",
+      explanation:
+        "box-sizing: border-box includes padding and border in width/height. :contentReference[oaicite:8]{index=8}",
+    },
+    {
+      question:
+        "The __________ property specifies the background color of an element.",
+      choices: ["a) background-color", "b) border", "c) color", "d) display"],
+      answer: "a",
+      explanation:
+        "background-color sets element's background. :contentReference[oaicite:9]{index=9}",
+    },
+    {
+      question:
+        "The __________ property specifies if/how an element is displayed.",
+      choices: ["a) background-color", "b) border", "c) color", "d) display"],
+      answer: "d",
+      explanation:
+        "display controls element’s display type. :contentReference[oaicite:10]{index=10}",
+    },
+    {
+      question: "Which property defines the space between cells in a table?",
+      choices: [
+        "a) border",
+        "b) border-spacing",
+        "c) border-style",
+        "d) none of the mentioned",
+      ],
+      answer: "b",
+      explanation:
+        "border-spacing sets spacing between table cells. :contentReference[oaicite:11]{index=11}",
+    },
+    {
+      question:
+        "Which property defines whether table cell borders are connected or separate?",
+      choices: [
+        "a) border-color",
+        "b) border",
+        "c) border-style",
+        "d) none of the mentioned",
+      ],
+      answer: "d",
+      explanation:
+        "border-collapse defines if cell borders are collapsed or separate. :contentReference[oaicite:12]{index=12}",
+    },
+    {
+      question:
+        "Which property sets the mode for an overline decoration to affect spaces?",
+      choices: [
+        "a) text-decoration",
+        "b) text-mode-overflow",
+        "c) text-mode",
+        "d) text-overline-mode",
+      ],
+      answer: "b",
+      explanation:
+        "text-mode-overflow controls overline behavior on spaces. :contentReference[oaicite:13]{index=13}",
+    },
+    {
+      question:
+        "Which property specifies what parts of content are skipped when applying text decoration?",
+      choices: [
+        "a) @font-text",
+        "b) font-style",
+        "c) text-skip",
+        "d) text-decoration-skip",
+      ],
+      answer: "d",
+      explanation:
+        "text-decoration-skip skips decoration over specific parts. :contentReference[oaicite:14]{index=14}",
+    },
+    {
+      question: "Which property applies drop shadows to text?",
+      choices: [
+        "a) text-shadow",
+        "b) text-effect",
+        "c) text-format",
+        "d) text-decoration-shadow",
+      ],
+      answer: "a",
+      explanation:
+        "text-shadow adds shadows to text. :contentReference[oaicite:15]{index=15}",
+    },
+    {
+      question: "Which measurement defines a length in centimeters?",
+      choices: ["a) c", "b) cm", "c) centi", "d) centimeter"],
+      answer: "b",
+      explanation:
+        "cm unit denotes centimeters. :contentReference[oaicite:16]{index=16}",
+    },
+    {
+      question: "Which measurement is relative to the font's x-height?",
+      choices: ["a) e", "b) xh", "c) ex", "d) rxh"],
+      answer: "c",
+      explanation: "ex is relative to the font's x-height. ",
+    },
+    {
+      question:
+        "Which measurement is relative to 1% of the viewport's larger dimension?",
+      choices: ["a) vw", "b) vmax", "c) vmin", "d) ch"],
+      answer: "b",
+      explanation: "vmax is relative to the larger viewport dimension. ",
+    },
+    {
+      question: "Which measurement is relative to 1% of the viewport's width?",
+      choices: ["a) vw", "b) vmax", "c) vmin", "d) ch"],
+      answer: "a",
+      explanation: "vw is relative to viewport width. ",
+    },
+    {
+      question:
+        "Which measurement is relative to the root element's font-size?",
+      choices: ["a) rem", "b) kd", "c) rr", "d) hx"],
+      answer: "a",
+      explanation: "rem is relative to root font-size. ",
+    },
+    {
+      question:
+        "Which of the following selector selects all elements whose attribute ends with a value?",
+      choices: [
+        "a) E[attr^=value]",
+        "b) E[attr$=value]",
+        "c) E[attr*=value]",
+        "d) none of the mentioned",
+      ],
+      answer: "b",
+      explanation:
+        "E[attr$=value] selects elements whose attr ends with value. ",
+    },
+    {
+      question: "Which pseudo-class selects checked elements?",
+      choices: [
+        "a) E ~ F",
+        "b) ::after",
+        "c) :checked",
+        "d) none of the mentioned",
+      ],
+      answer: "c",
+      explanation: ":checked selects checked form elements. ",
+    },
+    {
+      question: "Which selector matches elements with no children?",
+      choices: ["a) :empty", "b) :nochild", "c) :inheritance", "d) :no-child"],
+      answer: "a",
+      explanation: ":empty selects elements without children. ",
+    },
+    {
+      question: "Which selector matches the first child of its type?",
+      choices: [
+        "a) :first-of-type",
+        "b) :last-child",
+        "c) ::first-line",
+        "d) ::first-letter",
+      ],
+      answer: "a",
+      explanation:
+        ":first-of-type selects the first instance of that element type. ",
+    },
+    {
+      question: "Which selector negates another selector?",
+      choices: [
+        "a) :!(s)",
+        "b) :nth-child(s)",
+        "c) :not(s)",
+        "d) none of the mentioned",
+      ],
+      answer: "c",
+      explanation: ":not(s) excludes matching selector s. ",
+    },
+    {
+      question:
+        "Which selector applies styles to the target of a referring URI (e.g., #section)?",
+      choices: ["a) :target", "b) :selection", "c) ::selection", "d) :URI"],
+      answer: "a",
+      explanation:
+        ":target styles the element referenced by the URL fragment. ",
+    },
+    {
+      question: "Which property defines a linear gradient?",
+      choices: [
+        "a) gradient()",
+        "b) linear-gradient()",
+        "c) grayscale()",
+        "d) image()",
+      ],
+      answer: "b",
+      explanation: "linear-gradient() creates linear gradient CSS images. ",
+    },
+    {
+      question:
+        "Which property specifies the path to an image used as a border?",
+      choices: [
+        "a) background-image-source",
+        "b) background-image",
+        "c) border-image-source",
+        "d) border-image",
+      ],
+      answer: "c",
+      explanation: "border-image-source defines the border image path. ",
+    },
+  ],
+
+  "javascript": [
+    {
+      question: "What is JavaScript?",
+      choices: [
+        "a) JavaScript is a scripting language used to make the website interactive",
+        "b) JavaScript is an assembly language used to make the website interactive",
+        "c) JavaScript is a compiled language used to make the website interactive",
+        "d) None of the mentioned",
+      ],
+      answer: "a",
+      explanation:
+        "JavaScript is indeed a scripting language used to make websites interactive. :contentReference[oaicite:1]{index=1}",
+    },
+    {
+      question: "Which method tests a string for a match against a pattern?",
+      choices: [
+        "a) text.check(pattern)",
+        "b) pattern.test(text)",
+        "c) text == pattern",
+        "d) text.equals(pattern)",
+      ],
+      answer: "b",
+      explanation:
+        "The test() method checks a string for a match against a regex pattern. :contentReference[oaicite:2]{index=2}",
+    },
+    {
+      question: "JavaScript is a _______________ language.",
+      choices: [
+        "a) Object-Oriented",
+        "b) High-level",
+        "c) Assembly-language",
+        "d) Object-Based",
+      ],
+      answer: "b",
+      explanation:
+        "JavaScript is considered a high-level language. :contentReference[oaicite:3]{index=3}",
+    },
+    {
+      question:
+        "In a switch-case without break statements, what happens when a case matches?",
+      choices: [
+        "a) Only that case executes",
+        "b) No case executes",
+        "c) That case and all following cases execute",
+        "d) An error occurs",
+      ],
+      answer: "c",
+      explanation:
+        "Without breaks, switch 'falls through' subsequent cases. :contentReference[oaicite:4]{index=4}",
+    },
+    {
+      question:
+        "What is the output of the code: `if (a === b) ... else document.write(c);` when a=4, b=1, c=0?",
+      choices: ["a) 4", "b) 1", "c) Error", "d) 0"],
+      answer: "d",
+      explanation:
+        "Both conditions fail, so c (0) is written. :contentReference[oaicite:5]{index=5}",
+    },
+    {
+      question: "What will `pattern.test(text)` return if no match is found?",
+      choices: ["a) true", "b) false", "c) undefined", "d) error"],
+      answer: "b",
+      explanation:
+        "test() returns false when there's no match. :contentReference[oaicite:6]{index=6}",
+    },
+    {
+      question:
+        "In `const object1 = {}; Object.defineProperties(object1, {property1: {value: 10}}); console.log(object1.property1);`, what is logged?",
+      choices: ["a) 0", "b) 10", "c) undefined", "d) error"],
+      answer: "b",
+      explanation:
+        "defineProperties sets property1 to 10. :contentReference[oaicite:7]{index=7}",
+    },
+    {
+      question:
+        "What will `Object.getPrototypeOf(object1) === prototype1` output when object1 = Object.create(prototype1)?",
+      choices: ["a) true", "b) false", "c) error", "d) 0"],
+      answer: "a",
+      explanation:
+        "getPrototypeOf returns the prototype object. :contentReference[oaicite:8]{index=8}",
+    },
+    {
+      question:
+        "What happens when you `seal` an object and then delete a property?",
+      choices: ["a) No deletion", "b) Deletion", "c) Error", "d) undefined"],
+      answer: "c",
+      explanation:
+        "Sealed objects do not allow property deletion, triggering error. :contentReference[oaicite:9]{index=9}",
+    },
+    {
+      question: "What does `parseInt('123', radix)` do?",
+      choices: [
+        "a) Corresponds to numeral system not to be used",
+        "b) Specifies numeral system to be used",
+        "c) Conversion mode",
+        "d) Parsing mode",
+      ],
+      answer: "b",
+      explanation:
+        "Radix parameter defines the numeral system base. :contentReference[oaicite:10]{index=10}",
+    },
+    {
+      question: "Which error is thrown by `JSON.parse()` on invalid JSON?",
+      choices: [
+        "a) SyntaxError",
+        "b) ArrayOutOfBoundException",
+        "c) Both",
+        "d) Compilation error",
+      ],
+      answer: "a",
+      explanation:
+        "JSON.parse throws SyntaxError for invalid input. :contentReference[oaicite:11]{index=11}",
+    },
+    {
+      question: "Which of these is a JS compressor/minifier?",
+      choices: ["a) Esprima", "b) UglifyJS", "c) Acron", "d) Compressify"],
+      answer: "b",
+      explanation:
+        "UglifyJS is used for minifying JS. :contentReference[oaicite:12]{index=12}",
+    },
+    {
+      question: "Which parser is noted as the fastest among JS parsers?",
+      choices: ["a) JSLint", "b) Esprima", "c) Acorn", "d) Traceur"],
+      answer: "c",
+      explanation:
+        "Acorn is praised for its performance (~96.9ms). :contentReference[oaicite:13]{index=13}",
+    },
+    {
+      question: "What is the purpose of `UglifyJS`?",
+      choices: [
+        "a) Exposes a simple API",
+        "b) Minification",
+        "c) Both Exposes API and Minification",
+        "d) Compilation",
+      ],
+      answer: "c",
+      explanation:
+        "UglifyJS provides both a simple API and minification. :contentReference[oaicite:14]{index=14}",
+    },
+    {
+      question:
+        "In the code `var count = [1,,3];`, what does the omitted value become?",
+      choices: ["a) undefined", "b) error", "c) exception", "d) integer"],
+      answer: "a",
+      explanation:
+        "Omitted array positions are assigned undefined. :contentReference[oaicite:15]{index=15}",
+    },
+    {
+      question:
+        "`var a1 = [,,,]; var a2 = new Array(3); 0 in a1 0 in a2` yields?",
+      choices: [
+        "a) true false",
+        "b) false true",
+        "c) true true",
+        "d) false false",
+      ],
+      answer: "a",
+      explanation:
+        "Literal with commas creates slots; new Array doesn't assign. :contentReference[oaicite:16]{index=16}",
+    },
+    {
+      question: "`pop()` on an array does what?",
+      choices: [
+        "a) decrements length by 1",
+        "b) increments length",
+        "c) prints first element",
+        "d) updates the element",
+      ],
+      answer: "a",
+      explanation:
+        "pop() removes last element and reduces length. :contentReference[oaicite:17]{index=17}",
+    },
+    {
+      question: "What does `!a[i]` test inside `if (!a[i]) continue;`?",
+      choices: [
+        "a) defined elements",
+        "b) existent elements",
+        "c) null/undefined elements",
+        "d) defined & existent elements",
+      ],
+      answer: "c",
+      explanation:
+        "Negation skips null, undefined or non-existent entries. :contentReference[oaicite:18]{index=18}",
+    },
+    {
+      question: "What is result of `a.reverse().join()`?",
+      choices: [
+        "a) reversed array in memory",
+        "b) reversed and concatenated string",
+        "c) just reversed",
+        "d) original order",
+      ],
+      answer: "a",
+      explanation:
+        "reverse() mutates array, join returns string, storing reversed. :contentReference[oaicite:19]{index=19}",
+    },
+    {
+      question: "What does `slice(0,3)` on `[1,2,3,4,5]` return?",
+      choices: ["a) [1,2,3]", "b) [4,5]", "c) [1,2,3,4]", "d) full array"],
+      answer: "a",
+      explanation:
+        "slice returns first three elements. :contentReference[oaicite:20]{index=20}",
+    },
+    {
+      question:
+        "What does `shift()` return after several unshift/shift operations ending with `[4,5]`?",
+      choices: ["a) 1", "b) [4,5]", "c) [3,4,5]", "d) error"],
+      answer: "a",
+      explanation:
+        "Series of operations yields 1. :contentReference[oaicite:21]{index=21}",
+    },
+    {
+      question: "What does `map()` do?",
+      choices: [
+        "a) maps into itself",
+        "b) passes each element to function and returns mapped array",
+        "c) maps elements into another array",
+        "d) pass into another array",
+      ],
+      answer: "b",
+      explanation:
+        "map() returns new array by applying function to each element. :contentReference[oaicite:22]{index=22}",
+    },
+    {
+      question: "`reduce` and `reduceRight` are examples of what operation?",
+      choices: [
+        "a) filter and fold",
+        "b) inject and fold",
+        "c) finger and fold",
+        "d) fold",
+      ],
+      answer: "b",
+      explanation:
+        "They perform inject/fold operations. :contentReference[oaicite:23]{index=23}",
+    },
+    {
+      question: "Operator to identify data type?",
+      choices: ["a) isarrayType()", "b) ==", "c) ===", "d) typeof"],
+      answer: "d",
+      explanation:
+        "typeof returns the operand’s data type. :contentReference[oaicite:24]{index=24}",
+    },
+    {
+      question: "What does `concat()` do on two arrays?",
+      choices: [
+        "a) outputs first",
+        "b) error",
+        "c) combines both",
+        "d) concatenates as string",
+      ],
+      answer: "c",
+      explanation:
+        "concat merges two arrays into one. :contentReference[oaicite:25]{index=25}",
+    },
+    {
+      question: "What does `slice(1)` do on `[1,2,3,4]`?",
+      choices: ["a) [1,2,3,4]", "b) [2,3,4]", "c) [1,3,4]", "d) error"],
+      answer: "b",
+      explanation:
+        "slice(1) returns array excluding first element. :contentReference[oaicite:26]{index=26}",
+    },
+    {
+      question: "What's the result of summing `[10,15,20,30]` using `forEach`?",
+      choices: ["a) 70", "b) 75", "c) 10", "d) error"],
+      answer: "b",
+      explanation: "Sum adds up to 75. :contentReference[oaicite:27]{index=27}",
+    },
+    {
+      question: "What does `shift()` return from `['one','two','Three']`?",
+      choices: ["a) one", "b) two", "c) three", "d) error"],
+      answer: "a",
+      explanation:
+        "shift() removes and returns first element. :contentReference[oaicite:28]{index=28}",
+    },
+    {
+      question: "What does `NEGATIVE_INFINITY` property represent?",
+      choices: ["a) -1000", "b) -infinity", "c) infinity", "d) undefined"],
+      answer: "b",
+      explanation:
+        "NEGATIVE_INFINITY represents negative infinity. :contentReference[oaicite:29]{index=29}",
+    },
+    {
+      question: "Accessing `num.toExponential()` with num=5.56789 gives?",
+      choices: ["a) 5.56789e+0", "b) 5.57e+0", "c) 5.568e+0", "d) error"],
+      answer: "a",
+      explanation:
+        "toExponential() formats number in exponential form. :contentReference[oaicite:30]{index=30}",
+    },
+    {
+      question: "Which function is excluded from Crockford’s JS subset?",
+      choices: ["a) eval()", "b) coeval()", "c) equal()", "d) equivalent()"],
+      answer: "a",
+      explanation:
+        "Douglas Crockford disallows use of eval(). :contentReference[oaicite:31]{index=31}",
+    },
+  ],
+
+  
+
+  "react": [
     {
       question: "What is React.js?",
       choices: [
@@ -1576,7 +1579,7 @@ export const questions = {
     },
   ],
 
-  tailwind: [
+  "tailwind": [
     {
       question: "What does the `container` utility do in Tailwind CSS?",
       choices: [
@@ -1892,7 +1895,7 @@ export const questions = {
     },
   ],
 
-  typescript: [
+  "typescript": [
     {
       question: "What is TypeScript primarily used for?",
       choices: [
@@ -2210,7 +2213,7 @@ export const questions = {
     },
   ],
 
-  nodejs: [
+  "node.js": [
     {
       question: "What is Node.js primarily used for?",
       choices: [
@@ -2523,7 +2526,7 @@ export const questions = {
     },
   ],
 
-  php: [
+  "php": [
     {
       question: "Which keyword begins a PHP user–defined function?",
       choices: ["a) func", "b) function", "c) def", "d) lambda"],
@@ -2802,7 +2805,7 @@ export const questions = {
     },
   ],
 
-  dataStructures: [
+  "Data Structures": [
     {
       question: "What is a data structure?",
       choices: [
@@ -3080,7 +3083,7 @@ export const questions = {
     }
   ], 
 
-  devops: [
+  "dev ops": [
     {
       question: "What is DevOps?",
       choices: [
