@@ -84,14 +84,27 @@ const selected = shuffled.slice(0, count); // no need to duplicate
     setCurrent((c) => Math.min(c + 1, quizQuestions.length - 1));
   const goPrev = () => setCurrent((c) => Math.max(c - 1, 0));
 
+  // const endQuiz = () => {
+ 
+  // let correct = 0;
+  // quizQuestions.forEach((q, i) => {
+  //   if (answers[i] === q.answer) correct++;
+  // });
+  // router.push(`/results?score=${correct}&total=${quizQuestions.length}`);
+  // console.log(`You got ${correct} out of ${quizQuestions.length} correct!`);
+
+  // };
   const endQuiz = () => {
  
-  let correct = 0;
-  quizQuestions.forEach((q, i) => {
-    if (answers[i] === q.answer) correct++;
-  });
-  alert(`You got ${correct} out of ${quizQuestions.length} correct!`);
+const quizData = {
+    quizQuestions,
+    answers,
+  };
 
+  localStorage.setItem("quizData", JSON.stringify(quizData));
+  router.push("/results");
+  
+  console.log(`You got ${correct} out of ${quizQuestions.length} correct!`);
 
   };
 
