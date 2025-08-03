@@ -135,32 +135,33 @@ console.log("Correct Answer:", currentQuestion.answer);
 />
 
 
-            <div className="mt-6 flex justify-between">
-              <button
-                onClick={goPrev}
-                disabled={current === 0}
-                className="bg-gray-300 px-4 py-2 rounded disabled:opacity-50"
-              >
-                Previous
-              </button>
-              {current === quizQuestions.length - 1 ? (
-                <button
-                  onClick={endQuiz}
-                  className="bg-green-500 text-white px-4 py-2 rounded"
-                >
-                  Finish Quiz
-                </button>
-              ) : (
-                <button
-  onClick={goNext}
-  className="bg-blue-500 text-white px-4 py-2 rounded disabled:opacity-50"
-  disabled={answers[current] == null}
->
+          <div className="mt-6 flex justify-between">
+  <button
+    onClick={goPrev}
+    disabled={current === 0}
+    className={`px-4 py-2 bg-gray-300 dark:bg-gray-900 text-black dark:text-gray-300 rounded border-2 border-black dark:border-gray-600 shadow-[4px_4px_0_0_rgba(0,0,0,1)] dark:shadow-[4px_4px_0_0_rgba(106,114,130,0.4)] duration-200 transition-transform active:translate-x-[1px] active:translate-y-[1px] hover:-translate-x-[1px] hover:-translate-y-[1px] cursor-pointer disabled:opacity-50 disabled:active:translate-x-[0px] disabled:active:translate-y-[0px] disabled:hover:-translate-x-[0px] disabled:hover:-translate-y-[0px] disabled:cursor-auto`}
+  >
+    Previous
+  </button>
 
-                  Next
-                </button>
-              )}
-            </div>
+  {current === quizQuestions.length - 1 ? (
+    <button
+      onClick={endQuiz}
+      className={`px-4 py-2 bg-purple-600 text-gray-300 rounded border-2 border-purple-600 shadow-[4px_4px_0_0_rgba(0,0,0,1)] dark:shadow-[4px_4px_0_0_rgba(106,114,130,0.4)] duration-200 transition-transform active:translate-x-[1px] active:translate-y-[1px] hover:-translate-x-[1px] hover:-translate-y-[1px] cursor-pointer`}
+    >
+      Finish Quiz
+    </button>
+  ) : (
+    <button
+      onClick={goNext}
+      disabled={answers[current] == null}
+      className={`px-4 py-2 bg-purple-900 text-gray-300 rounded border-2 border-purple-800 shadow-[4px_4px_0_0_rgba(0,0,0,1)] dark:shadow-[4px_4px_0_0_rgba(106,114,130,0.4)] duration-200 transition-transform active:translate-x-[1px] active:translate-y-[1px] hover:-translate-x-[1px] hover:-translate-y-[1px] cursor-pointer disabled:opacity-50 disabled:active:translate-x-[0px] disabled:active:translate-y-[0px] disabled:hover:-translate-x-[0px] disabled:hover:-translate-y-[0px] disabled:cursor-auto`}
+    >
+      Next
+    </button>
+  )}
+</div>
+
         </section>
         
           </section> 
