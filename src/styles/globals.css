@@ -75,5 +75,8 @@ body.dark {
 
   max-width: 44ch;
 }
+.main__question {
+  max-width: 25ch;
 
+}
 /* animation fade from neutral color to background on button press */

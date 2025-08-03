@@ -101,3 +101,11 @@ export default function Home() {
     </div>
   );
 }
+
+
+
+// relative inline-block px-6 py-2 text-lg font-bold text-black dark:text-white bg-gray-300 dark:bg-gray-700 border-2 border-black dark:border-white rounded-md shadow-[4px_4px_0_0_rgba(0,0,0,1)] dark:shadow-[4px_4px_0_0_rgba(255,255,255,0.5)] duration-200 transition-transform active:translate-x-[2px] active:translate-y-[2px] hover:-translate-x-[2px] hover:-translate-y-[2px] cursor-pointer">
+ 
+
+
+ 

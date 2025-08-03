@@ -1,4 +1,4 @@
-/* 
+ /* 
 Web Technology MCQ ✔️
 html ✔️
 css ✔️
@@ -17,307 +17,307 @@ algorithms ✔️
 */
 
 export const questions = {
- 
-  "Web Technology": [
+
+  "web-technology": [
     {
       question: "What is web technology?",
       choices: [
-        "a) A collection of tools and techniques used to create and deliver content on the World Wide Web",
-        "b) A type of software that enables users to access and interact with information on the internet",
-        "c) A network of interconnected computers that share information and services",
-        "d) A system for storing and retrieving information on the internet",
+        " A collection of tools and techniques used to create and deliver content on the World Wide Web",
+        "A type of software that enables users to access and interact with information on the internet",
+        "A network of interconnected computers that share information and services",
+        "A system for storing and retrieving information on the internet",
       ],
       answer: "a",
       explanation:
-        "Web technology encompasses tools, techniques, and standards for delivering content on the Web :contentReference[oaicite:1]{index=1}",
+        "Web technology encompasses tools, techniques, and standards for delivering content on the Web",
     },
     {
       question: "Which HTML tag is used to create a hyperlink?",
-      choices: ["a) <link>", "b) <href>", "c) <a>", "d) <hyperlink>"],
+      choices: [" <link>", "<href>", "<a>", "<hyperlink>"],
       answer: "c",
       explanation:
-        "The <a> tag defines a hyperlink via the href attribute :contentReference[oaicite:2]{index=2}",
+        "The <a> tag defines a hyperlink via the href attribute",
     },
     {
       question: "Which of the following is not a web component element?",
-      choices: ["a) <shadow>", "b) <menu>", "c) <content>", "d) <element>"],
+      choices: [" <shadow>", "<menu>", "<content>", "<element>"],
       answer: "b",
       explanation:
-        "web component elements include <shadow>, <content>, <element>, not <menu> :contentReference[oaicite:3]{index=3}",
+        "web component elements include <shadow>, <content>, <element>, not <menu>",
     },
     {
       question:
         "Which programming language is commonly used for server-side scripting in web development?",
-      choices: ["a) HTML", "b) CSS", "c) JavaScript", "d) PHP"],
+      choices: [" HTML", "CSS", "JavaScript", "PHP"],
       answer: "d",
       explanation:
-        "PHP is a primary language for server‑side scripting :contentReference[oaicite:4]{index=4}",
+        "PHP is a primary language for server‑side scripting",
     },
     {
       question:
         "Which of the following is used to read a HTML page and render it?",
       choices: [
-        "a) Web server",
-        "b) Web matrix",
-        "c) Web browser",
-        "d) None of the mentioned",
+        " Web server",
+        "Web matrix",
+        "Web browser",
+        "None of the mentioned",
       ],
       answer: "c",
       explanation:
-        "A web browser retrieves and renders HTML resources :contentReference[oaicite:5]{index=5}",
+        "A web browser retrieves and renders HTML resources",
     },
     {
       question:
         "Which is a popular front-end framework for building UIs in JavaScript?",
-      choices: ["a) Django", "b) Angular", "c) Flask", "d) Node.js"],
+      choices: [" Django", "Angular", "Flask", "Node.js"],
       answer: "b",
       explanation:
-        "Angular is a widely used front‑end JS framework :contentReference[oaicite:6]{index=6}",
+        "Angular is a widely used front‑end JS framework",
     },
     {
       question: "What application existed before HTML5?",
       choices: [
-        "a) Forms",
-        "b) Browser-based games",
-        "c) Web applications",
-        "d) Mobile applications",
+        " Forms",
+        "Browser-based games",
+        "Web applications",
+        "Mobile applications",
       ],
       answer: "a",
       explanation:
-        "Forms existed prior to HTML5 :contentReference[oaicite:7]{index=7}",
+        "Forms existed prior to HTML5",
     },
     {
       question: "Which is not associated with web socket communication?",
-      choices: ["a) https", "b) wss", "c) http", "d) ws"],
+      choices: [" https", "wss", "http", "ws"],
       answer: "c",
       explanation:
-        "http is not used for WebSocket (ws/wss are used) :contentReference[oaicite:8]{index=8}",
+        "http is not used for WebSocket (ws/wss are us",
     },
     {
       question: "Why are images often used on webpages?",
       choices: [
-        "a) To create graphical buttons or links",
-        "b) To help the webpage load efficiently",
-        "c) Webpage cannot run without at least one image",
-        "d) Because webpages don’t support pure text",
+        " To create graphical buttons or links",
+        "To help the webpage load efficiently",
+        "Webpage cannot run without at least one image",
+        "Because webpages don’t support pure text",
       ],
       answer: "a",
       explanation:
-        "Images can serve as graphical buttons or links :contentReference[oaicite:9]{index=9}",
+        "Images can serve as graphical buttons or links",
     },
     {
       question: "What is DOM?",
       choices: [
-        "a) Application programming interface",
-        "b) Hierarchy of objects in ASP.NET",
-        "c) Convention for representing and interacting with objects in HTML documents",
-        "d) None of the mentioned",
+        " Application programming interface",
+        "Hierarchy of objects in ASP.NET",
+        "Convention for representing and interacting with objects in HTML documents",
+        "None of the mentioned",
       ],
       answer: "c",
       explanation:
-        "DOM is the convention/API for interacting with HTML/XML documents :contentReference[oaicite:10]{index=10}",
+        "DOM is the convention/API for interacting with HTML/XML documents",
     },
     {
       question: "What are tables in web programming?",
       choices: [
-        "a) Display information already accessed",
-        "b) Containing more rows than columns",
-        "c) Only to store data for later use",
-        "d) Display information in rows and columns in a grid",
+        " Display information already accessed",
+        "Containing more rows than columns",
+        "Only to store data for later use",
+        "Display information in rows and columns in a grid",
       ],
       answer: "d",
       explanation:
-        "Tables display data in rows and columns like a grid :contentReference[oaicite:11]{index=11}",
+        "Tables display data in rows and columns like a grid",
     },
     {
       question: "What does <td> stand for?",
       choices: [
-        "a) Table database",
-        "b) Table data",
-        "c) Table directory",
-        "d) Table direct row",
+        " Table database",
+        "Table data",
+        "Table directory",
+        "Table direct row",
       ],
       answer: "b",
       explanation:
-        "<td> stands for table data :contentReference[oaicite:12]{index=12}",
+        "<td> stands for table data",
     },
     {
       question: "Which element is used to give a caption to a table?",
-      choices: ["a) <caption>", "b) <headline>", "c) <title>", "d) <heading>"],
+      choices: [" <caption>", "<headline>", "<title>", "<heading>"],
       answer: "a",
       explanation:
-        "<caption> defines the title of a table :contentReference[oaicite:13]{index=13}",
+        "<caption> defines the title of a table",
     },
     {
       question: "What are forms in web programming?",
       choices: [
-        "a) Matrices on web page",
-        "b) To create table data",
-        "c) Allow data entry processed by servers",
-        "d) Information filled by server-side",
+        " Matrices on web page",
+        "To create table data",
+        "Allow data entry processed by servers",
+        "Information filled by server-side",
       ],
       answer: "c",
       explanation:
-        "Forms collect data via input elements and send it to servers :contentReference[oaicite:14]{index=14}",
+        "Forms collect data via input elements and send it to servers",
     },
     {
       question: "What are frames?",
       choices: [
-        "a) They divide a webpage",
-        "b) Border types",
-        "c) Browser borders",
-        "d) Divide the browser into panes",
+        " They divide a webpage",
+        "Border types",
+        "Browser borders",
+        "Divide the browser into panes",
       ],
       answer: "d",
       explanation:
-        "Frames divide the browser into multiple panes each with a webpage :contentReference[oaicite:15]{index=15}",
+        "Frames divide the browser into multiple panes each with a webpage",
     },
     {
       question: "Which HTML tag creates an ordered list?",
-      choices: ["a) <ol>", "b) <ul>", "c) <li>", "d) <ol> and <ul>"],
+      choices: [" <ol>", "<ul>", "<li>", "<ol> and <ul>"],
       answer: "a",
       explanation:
-        "<ol> defines an ordered (numbered) list :contentReference[oaicite:16]{index=16}",
+        "<ol> defines an ordered (numberelist",
     },
     {
       question: "Which font format is used in web pages?",
-      choices: ["a) EOT", "b) WOFF 2.0", "c) WOFF", "d) SVG Fonts"],
+      choices: [" EOT", "WOFF 2.0", "WOFF", "SVG Fonts"],
       answer: "c",
       explanation:
-        "WOFF is a font format supported for web pages :contentReference[oaicite:17]{index=17}",
+        "WOFF is a font format supported for web pages",
     },
     {
       question: "Which HTML tag creates a form?",
-      choices: ["a) <form>", "b) <input>", "c) <select>", "d) <textarea>"],
+      choices: [" <form>", "<input>", "<select>", "<textarea>"],
       answer: "a",
       explanation:
-        "<form> defines a form for user input :contentReference[oaicite:18]{index=18}",
+        "<form> defines a form for user input",
     },
     {
       question:
         "Which CSS property controls the space between border and content in a table?",
-      choices: ["a) border", "b) padding", "c) margin", "d) resize"],
+      choices: [" border", "padding", "margin", "resize"],
       answer: "b",
       explanation:
-        "Padding controls space between border and content :contentReference[oaicite:19]{index=19}",
+        "Padding controls space between border and content",
     },
     {
       question: "Which CSS property controls how an element is positioned?",
-      choices: ["a) fix", "b) set", "c) static", "d) position"],
+      choices: [" fix", "set", "static", "position"],
       answer: "d",
       explanation:
-        "The position property controls element positioning :contentReference[oaicite:20]{index=20}",
+        "The position property controls element positioning",
     },
     {
       question:
         "Which CSS property can set an image as a border instead of border style?",
       choices: [
-        "a) border-image-source",
-        "b) background-image-source",
-        "c) border-image",
-        "d) background-image",
+        " border-image-source",
+        "background-image-source",
+        "border-image",
+        "background-image",
       ],
       answer: "a",
       explanation:
-        "border-image-source specifies an image to be used as border :contentReference[oaicite:21]{index=21}",
+        "border-image-source specifies an image to be used as border",
     },
     {
       question: "Which property defines labels for a list of items?",
       choices: [
-        "a) list-style-type",
-        "b) list-style-image",
-        "c) list-stylelist-style-type",
-        "d) none",
+        " list-style-type",
+        "list-style-image",
+        "list-stylelist-style-type",
+        "none",
       ],
       answer: "a",
       explanation:
-        "list-style-type defines marker style for lists :contentReference[oaicite:22]{index=22}",
+        "list-style-type defines marker style for lists",
     },
     {
       question: "What is a filepath?",
       choices: [
-        "a) Directory structure of website",
-        "b) A file transfer protocol",
-        "c) Domain of website",
-        "d) A global attribute",
+        " Directory structure of website",
+        "A file transfer protocol",
+        "Domain of website",
+        "A global attribute",
       ],
       answer: "a",
       explanation:
-        "A filepath defines directory structure ending in a filename :contentReference[oaicite:23]{index=23}",
+        "A filepath defines directory structure ending in a filename",
     },
     {
       question: "Can an image be a filename?",
-      choices: ["a) Yes", "b) No"],
+      choices: [" Yes", "No"],
       answer: "a",
       explanation:
-        "Every file—including images—on the web has its own URL :contentReference[oaicite:24]{index=24}",
+        "Every file—including images—on the web has its own URL",
     },
     {
       question: "Which part of the URL identifies how a file is transmitted?",
-      choices: ["a) Domain", "b) Filepath", "c) Name of website", "d) Scheme"],
+      choices: [" Domain", "Filepath", "Name of website", "Scheme"],
       answer: "d",
       explanation:
-        "The scheme (like http:// or https://) specifies the protocol :contentReference[oaicite:25]{index=25}",
+        "The scheme (like http:// or https://) specifies the protocol",
     },
     {
       question: "What happens when no filename is provided in a URL?",
       choices: [
-        "a) Returns a similar file",
-        "b) Creates a duplicate file",
-        "c) Looks for a default file",
-        "d) Provides a random file",
+        " Returns a similar file",
+        "Creates a duplicate file",
+        "Looks for a default file",
+        "Provides a random file",
       ],
       answer: "c",
       explanation:
-        "The server returns a default file (e.g., index.html) :contentReference[oaicite:26]{index=26}",
+        "The server returns a default file (e.g., index.html)",
     },
     {
       question: "What is DNS?",
       choices: [
-        "a) Creates duplicate websites",
-        "b) Converts IP to domain",
-        "c) Converts domain to IP",
-        "d) Identifies wrong IP",
+        " Creates duplicate websites",
+        "Converts IP to domain",
+        "Converts domain to IP",
+        "Identifies wrong IP",
       ],
       answer: "c",
       explanation:
-        "DNS maps domain names to IP addresses :contentReference[oaicite:27]{index=27}",
+        "DNS maps domain names to IP addresses",
     },
     {
       question: "What is absolute URL?",
       choices: [
-        "a) Contains full path to a file",
-        "b) Contains only subtopic",
-        "c) Converts URL to IP",
-        "d) Contains only main topic",
+        " Contains full path to a file",
+        "Contains only subtopic",
+        "Converts URL to IP",
+        "Contains only main topic",
       ],
       answer: "a",
       explanation:
-        "An absolute URL includes scheme, domain, path, etc. :contentReference[oaicite:28]{index=28}",
+        "An absolute URL includes scheme, domain, path, etc.",
     },
     {
       question: "What is relative URL?",
       choices: [
-        "a) Indicates resource not in relation",
-        "b) Indicates file presence",
-        "c) Incorrect resource",
-        "d) Indicates location relative to current page",
+        " Indicates resource not in relation",
+        "Indicates file presence",
+        "Incorrect resource",
+        "Indicates location relative to current page",
       ],
       answer: "d",
       explanation:
-        "Relative URLs are relative to the current page’s location :contentReference[oaicite:29]{index=29}",
+        "Relative URLs are relative to the current page’s location",
     },
     {
       question: "To access parent directory, which syntax is used?",
       choices: [
-        "a) page.html",
-        "b) nameofdirectory/page.html",
-        "c) ../page.html",
-        "d) /page.html",
+        " page.html",
+        "nameofdirectory/page.html",
+        "../page.html",
+        "/page.html",
       ],
       answer: "c",
       explanation:
-        "../ denotes parent directory :contentReference[oaicite:30]{index=30}",
+        "../ denotes parent directory",
     },
   ],
  
@@ -325,56 +325,56 @@ export const questions = {
     {
       question:
         "Which of the following is an HTML specification used to add more information to HTML tags?",
-      choices: ["a) Modifydata", "b) Minidata", "c) Macrodata", "d) Microdata"],
+      choices: [" Modifydata", "Minidata", "Macrodata", "Microdata"],
       answer: "d",
       explanation:
         "The Microdata spec provides a standardized syntax for additional semantic markup to your web pages.",
     },
     {
       question: "Which HTML element is used for YouTube videos?",
-      choices: ["a) <samp>", "b) <small>", "c) <frame>", "d) <iframe>"],
+      choices: [" <samp>", "<small>", "<frame>", "<iframe>"],
       answer: "d",
       explanation: "The <iframe> tag is used to embed YouTube videos.",
     },
     {
       question:
         "Which of the following HTML element is used for canvas graphics?",
-      choices: ["a) <css>", "b) <paint>", "c) <canvas>", "d) <graphic>"],
+      choices: [" <css>", "<paint>", "<canvas>", "<graphic>"],
       answer: "c",
       explanation:
         "The <canvas> element is used for drawing graphics via scripting (usually JavaScript).",
     },
     {
       question: "Which feature was already introduced before HTML5?",
-      choices: ["a) Canvas/SVG", "b) Video", "c) Geolocation", "d) Frames"],
+      choices: [" Canvas/SVG", "Video", "Geolocation", "Frames"],
       answer: "a",
       explanation: "Canvas and SVG existed before HTML5.",
     },
     {
       question:
         "Which of the following is not a semantic element for text in HTML5?",
-      choices: ["a) <mark>", "b) <time>", "c) <wbr>", "d) <article>"],
+      choices: [" <mark>", "<time>", "<wbr>", "<article>"],
       answer: "d",
       explanation:
         "<article> is for structuring content, not for inline text semantic purposes.",
     },
     {
       question: "Which tag supports non‑English language?",
-      choices: ["a) <input>", "b) <audio>", "c) <embed>", "d) <bdo>"],
+      choices: [" <input>", "<audio>", "<embed>", "<bdo>"],
       answer: "d",
       explanation:
         "<bdo>, <rp>, <rt>, and <ruby> support non‑English language.",
     },
     {
       question: "Which element was not removed by HTML5?",
-      choices: ["a) <strike>", "b) <center>", "c) <small>", "d) <big>"],
+      choices: [" <strike>", "<center>", "<small>", "<big>"],
       answer: "c",
       explanation: "<small> remains valid; others were deprecated in HTML5.",
     },
     {
       question:
         "Which one of the following is an open source JavaScript library that enables styling for HTML5 elements in IE before IE9?",
-      choices: ["a) HTML5", "b) HTML5 Shiv", "c) HTML5 Shim", "d) HTML5 Sham"],
+      choices: [" HTML5", "HTML5 Shiv", "HTML5 Shim", "HTML5 Sham"],
       answer: "b",
       explanation: "HTML5 Shiv/polyfill enables HTML5 styling in older IE.",
     },
@@ -382,10 +382,10 @@ export const questions = {
       question:
         "__________ is a resource loader (CSS and JavaScript) made to work with Modernizr.",
       choices: [
-        "a) HasEvent()",
-        "b) Navigator.userAgent",
-        "c) Modernizr.load",
-        "d) Modernizer.geolocation",
+        " HasEvent()",
+        "Navigator.userAgent",
+        "Modernizr.load",
+        "Modernizer.geolocation",
       ],
       answer: "c",
       explanation: "Modernizr.load helps load polyfills alongside Modernizr.",
@@ -393,7 +393,7 @@ export const questions = {
     {
       question:
         "In case we want to implement a JavaScript fallback, do we need a conditional statement using Modernizr?",
-      choices: ["a) True", "b) False"],
+      choices: [" True", "False"],
       answer: "a",
       explanation:
         "Modernizr detects features and allows conditional fallbacks.",
@@ -401,34 +401,34 @@ export const questions = {
     {
       question:
         "Which element represents a section of a document that links to other documents?",
-      choices: ["a) navigation", "b) anchor tag", "c) nav", "d) option"],
+      choices: [" navigation", "anchor tag", "nav", "option"],
       answer: "c",
       explanation: "The <nav> element defines navigation links.",
     },
     {
       question:
         "Which element marks the ruby text component of a ruby annotation?",
-      choices: ["a) r", "b) rt", "c) ruby", "d) rubytxt"],
+      choices: [" r", "rt", "ruby", "rubytxt"],
       answer: "b",
       explanation: "<rt> defines the ruby text in annotations.",
     },
     {
       question:
         "Subtitle and caption tracks for audio/video are added using which element?",
-      choices: ["a) sink", "b) track", "c) stable", "d) caption"],
+      choices: [" sink", "track", "stable", "caption"],
       answer: "b",
       explanation: "The <track> element specifies timed text tracks.",
     },
     {
       question: "File paths are not used for linking in __________.",
-      choices: ["a) JavaScripts", "b) PHP", "c) Style Sheets", "d) Images"],
+      choices: [" JavaScripts", "PHP", "Style Sheets", "Images"],
       answer: "b",
       explanation:
         "PHP doesn’t use file paths for linking like client‑side files.",
     },
     {
       question: "For defining bookmarks in a page we use __________.",
-      choices: ["a) href", "b) id", "c) target", "d) <a>"],
+      choices: [" href", "id", "target", "<a>"],
       answer: "b",
       explanation: "The id attribute defines bookmarks; href links to them.",
     },
@@ -436,10 +436,10 @@ export const questions = {
       question:
         "All elements are identified by their __________ and use start/end or self‑closing tags.",
       choices: [
-        "a) attribute name",
-        "b) tag name",
-        "c) class name",
-        "d) none of the mentioned",
+        " attribute name",
+        "tag name",
+        "class name",
+        "none of the mentioned",
       ],
       answer: "b",
       explanation: "Elements are marked up using their tag names.",
@@ -447,66 +447,66 @@ export const questions = {
     {
       question:
         "Which HTML specification adds semantic markup for machine readability?",
-      choices: ["a) Macrodata", "b) Microdata", "c) Minidata", "d) Modifydata"],
+      choices: [" Macrodata", "Microdata", "Minidata", "Modifydata"],
       answer: "b",
       explanation: "Microdata standardizes semantic markup for machines.",
     },
     {
       question: "Which tag is used to underline text in HTML?",
-      choices: ["a) <p>", "b) <u>", "c) <i>", "d) <ul>"],
+      choices: [" <p>", "<u>", "<i>", "<ul>"],
       answer: "b",
       explanation: "The <u> tag underlines text.",
     },
     {
       question:
         "Which attribute specifies a unique alphanumeric identifier for an element?",
-      choices: ["a) type", "b) article", "c) id", "d) class"],
+      choices: [" type", "article", "id", "class"],
       answer: "c",
       explanation: "The id attribute assigns a unique identifier.",
     },
     {
       question: "Which attribute specifies the MIME type for HTML5 audio?",
-      choices: ["a) src", "b) type", "c) controls", "d) autoplay"],
+      choices: [" src", "type", "controls", "autoplay"],
       answer: "b",
       explanation: "The type attribute specifies the audio MIME type.",
     },
     {
       question: "Which HTML tag is used to create a hyperlink?",
-      choices: ["a) <link>", "b) <href>", "c) <a>", "d) <hyperlink>"],
+      choices: [" <link>", "<href>", "<a>", "<hyperlink>"],
       answer: "c",
       explanation: "The <a> tag defines a hyperlink via the href attribute.",
     },
     {
       question: "Which element defines table data cell?",
-      choices: ["a) <td>", "b) <tr>", "c) <th>", "d) <table>"],
+      choices: [" <td>", "<tr>", "<th>", "<table>"],
       answer: "a",
       explanation: "<td> stands for table data cell.",
     },
     {
       question: "Which element gives a caption to a table?",
-      choices: ["a) <caption>", "b) <headline>", "c) <title>", "d) <heading>"],
+      choices: [" <caption>", "<headline>", "<title>", "<heading>"],
       answer: "a",
       explanation: "<caption> defines a title for the table.",
     },
     {
       question: "Which tag is used to create an ordered list?",
-      choices: ["a) <ol>", "b) <ul>", "c) <li>", "d) both <ol> & <ul>"],
+      choices: [" <ol>", "<ul>", "<li>", "both <ol> & <ul>"],
       answer: "a",
-      explanation: "<ol> defines an ordered (numbered) list.",
+      explanation: "<ol> defines an ordered (numberelist.",
     },
     {
       question: "Which CSS property controls the width of an element?",
-      choices: ["a) padding", "b) margin", "c) height", "d) width"],
+      choices: [" padding", "margin", "height", "width"],
       answer: "d",
       explanation: "The width property sets horizontal dimensions.",
     },
     {
       question: "What does DOM stand for in HTML context?",
       choices: [
-        "a) Application programming interface",
-        "b) Hierarchy of objects",
-        "c) Convention for representing interacting with objects in HTML documents",
-        "d) Language dependent application programming",
+        " Application programming interface",
+        "Hierarchy of objects",
+        "Convention for representing interacting with objects in HTML documents",
+        "Language dependent application programming",
       ],
       answer: "c",
       explanation:
@@ -515,10 +515,10 @@ export const questions = {
     {
       question: "What is Web Technology?",
       choices: [
-        "a) A collection of tools & techniques for the web",
-        "b) A type of software to access the internet",
-        "c) A network of interconnected computers",
-        "d) A system for storing/retrieving information",
+        " A collection of tools & techniques for the web",
+        "A type of software to access the internet",
+        "A network of interconnected computers",
+        "A system for storing/retrieving information",
       ],
       answer: "a",
       explanation:
@@ -526,14 +526,14 @@ export const questions = {
     },
     {
       question: "Which HTML tag is used to create a form?",
-      choices: ["a) <form>", "b) <input>", "c) <select>", "d) <textarea>"],
+      choices: [" <form>", "<input>", "<select>", "<textarea>"],
       answer: "a",
       explanation: "<form> defines a user input form.",
     },
     {
       question:
         "Which CSS property controls space between border and content in a table?",
-      choices: ["a) border", "b) padding", "c) margin", "d) resize"],
+      choices: [" border", "padding", "margin", "resize"],
       answer: "b",
       explanation: "Padding defines spacing inside the border.",
     },
@@ -543,198 +543,198 @@ export const questions = {
     {
       question: "CSS stands for __________",
       choices: [
-        "a) Color Style Sheets",
-        "b) Cascade Sheets Style",
-        "c) Cascade Style Sheet",
-        "d) Cascading Style Sheets",
+        " Color Style Sheets",
+        "Cascade Sheets Style",
+        "Cascade Style Sheet",
+        "Cascading Style Sheets",
       ],
       answer: "d",
       explanation:
-        "CSS stands for Cascading Style Sheets. :contentReference[oaicite:1]{index=1}",
+        "CSS stands for Cascading Style Sheets.",
     },
     {
       question:
         "Which of the following tag is used to embed CSS in an HTML page?",
-      choices: ["a) <css>", "b) <!DOCTYPE html>", "c) <script>", "d) <style>"],
+      choices: [" <css>", "<!DOCTYPE html>", "<script>", "<style>"],
       answer: "d",
       explanation:
-        "The <style> tag is used to embed CSS within an HTML document. :contentReference[oaicite:2]{index=2}",
+        "The <style> tag is used to embed CSS within an HTML document.",
     },
     {
       question:
         "Which of the following CSS selectors are used to specify a group of elements?",
-      choices: ["a) tag", "b) id", "c) class", "d) both class and tag"],
+      choices: [" tag", "id", "class", "both class and tag"],
       answer: "c",
       explanation:
-        "Class selectors bind style rules to a group of elements. :contentReference[oaicite:3]{index=3}",
+        "Class selectors bind style rules to a group of elements.",
     },
     {
       question:
         "Which of the following CSS property is used to make the text bold?",
       choices: [
-        "a) text-decoration: bold",
-        "b) font-weight: bold",
-        "c) font-style: bold",
-        "d) text-align: bold",
+        " text-decoration: bold",
+        "font-weight: bold",
+        "font-style: bold",
+        "text-align: bold",
       ],
       answer: "b",
       explanation:
-        "font-weight: bold sets text to bold. :contentReference[oaicite:4]{index=4}",
+        "font-weight: bold sets text to bold.",
     },
     {
       question: "Which CSS property specifies the size of the mask?",
       choices: [
-        "a) box-sizing",
-        "b) box-shadow",
-        "c) box-reflect",
-        "d) none of the mentioned",
+        " box-sizing",
+        "box-shadow",
+        "box-reflect",
+        "none of the mentioned",
       ],
       answer: "c",
       explanation:
-        "-webkit-box-reflect uses box-reflect to size the mask. :contentReference[oaicite:5]{index=5}",
+        "-webkit-box-reflect uses box-reflect to size the mask.",
     },
     {
       question:
         "An @_____ rule is used to define a page block for printed styles.",
-      choices: ["a) @important", "b) @page", "c) @css", "d) @html"],
+      choices: [" @important", "@page", "@css", "@html"],
       answer: "b",
       explanation:
-        "@page defines print-specific page blocks. :contentReference[oaicite:6]{index=6}",
+        "@page defines print-specific page blocks.",
     },
     {
       question: "Which of the following represents a comment in CSS?",
       choices: [
-        "a) /!– comments –!/",
-        "b) /! comments !/",
-        "c) /* comments */",
-        "d) None of the mentioned",
+        " /!– comments –!/",
+        "/! comments !/",
+        "/* comments */",
+        "None of the mentioned",
       ],
       answer: "c",
       explanation:
-        "CSS uses /* comment */ syntax. :contentReference[oaicite:7]{index=7}",
+        "CSS uses /* comment */ syntax.",
     },
     {
       question:
         "Which property allows us to include padding and border in an element’s total width and height?",
       choices: [
-        "a) margin",
-        "b) box-sizing",
-        "c) padding",
-        "d) none of the mentioned",
+        " margin",
+        "box-sizing",
+        "padding",
+        "none of the mentioned",
       ],
       answer: "b",
       explanation:
-        "box-sizing: border-box includes padding and border in width/height. :contentReference[oaicite:8]{index=8}",
+        "box-sizing: border-box includes padding and border in width/height.",
     },
     {
       question:
         "The __________ property specifies the background color of an element.",
-      choices: ["a) background-color", "b) border", "c) color", "d) display"],
+      choices: [" background-color", "border", "color", "display"],
       answer: "a",
       explanation:
-        "background-color sets element's background. :contentReference[oaicite:9]{index=9}",
+        "background-color sets element's background.",
     },
     {
       question:
         "The __________ property specifies if/how an element is displayed.",
-      choices: ["a) background-color", "b) border", "c) color", "d) display"],
+      choices: [" background-color", "border", "color", "display"],
       answer: "d",
       explanation:
-        "display controls element’s display type. :contentReference[oaicite:10]{index=10}",
+        "display controls element’s display type.",
     },
     {
       question: "Which property defines the space between cells in a table?",
       choices: [
-        "a) border",
-        "b) border-spacing",
-        "c) border-style",
-        "d) none of the mentioned",
+        " border",
+        "border-spacing",
+        "border-style",
+        "none of the mentioned",
       ],
       answer: "b",
       explanation:
-        "border-spacing sets spacing between table cells. :contentReference[oaicite:11]{index=11}",
+        "border-spacing sets spacing between table cells.",
     },
     {
       question:
         "Which property defines whether table cell borders are connected or separate?",
       choices: [
-        "a) border-color",
-        "b) border",
-        "c) border-style",
-        "d) none of the mentioned",
+        " border-color",
+        "border",
+        "border-style",
+        "none of the mentioned",
       ],
       answer: "d",
       explanation:
-        "border-collapse defines if cell borders are collapsed or separate. :contentReference[oaicite:12]{index=12}",
+        "border-collapse defines if cell borders are collapsed or separate.",
     },
     {
       question:
         "Which property sets the mode for an overline decoration to affect spaces?",
       choices: [
-        "a) text-decoration",
-        "b) text-mode-overflow",
-        "c) text-mode",
-        "d) text-overline-mode",
+        " text-decoration",
+        "text-mode-overflow",
+        "text-mode",
+        "text-overline-mode",
       ],
       answer: "b",
       explanation:
-        "text-mode-overflow controls overline behavior on spaces. :contentReference[oaicite:13]{index=13}",
+        "text-mode-overflow controls overline behavior on spaces.",
     },
     {
       question:
         "Which property specifies what parts of content are skipped when applying text decoration?",
       choices: [
-        "a) @font-text",
-        "b) font-style",
-        "c) text-skip",
-        "d) text-decoration-skip",
+        " @font-text",
+        "font-style",
+        "text-skip",
+        "text-decoration-skip",
       ],
       answer: "d",
       explanation:
-        "text-decoration-skip skips decoration over specific parts. :contentReference[oaicite:14]{index=14}",
+        "text-decoration-skip skips decoration over specific parts.",
     },
     {
       question: "Which property applies drop shadows to text?",
       choices: [
-        "a) text-shadow",
-        "b) text-effect",
-        "c) text-format",
-        "d) text-decoration-shadow",
+        " text-shadow",
+        "text-effect",
+        "text-format",
+        "text-decoration-shadow",
       ],
       answer: "a",
       explanation:
-        "text-shadow adds shadows to text. :contentReference[oaicite:15]{index=15}",
+        "text-shadow adds shadows to text.",
     },
     {
       question: "Which measurement defines a length in centimeters?",
-      choices: ["a) c", "b) cm", "c) centi", "d) centimeter"],
+      choices: [" c", "cm", "centi", "centimeter"],
       answer: "b",
       explanation:
-        "cm unit denotes centimeters. :contentReference[oaicite:16]{index=16}",
+        "cm unit denotes centimeters.",
     },
     {
       question: "Which measurement is relative to the font's x-height?",
-      choices: ["a) e", "b) xh", "c) ex", "d) rxh"],
+      choices: [" e", "xh", "ex", "rxh"],
       answer: "c",
       explanation: "ex is relative to the font's x-height. ",
     },
     {
       question:
         "Which measurement is relative to 1% of the viewport's larger dimension?",
-      choices: ["a) vw", "b) vmax", "c) vmin", "d) ch"],
+      choices: [" vw", "vmax", "vmin", "ch"],
       answer: "b",
       explanation: "vmax is relative to the larger viewport dimension. ",
     },
     {
       question: "Which measurement is relative to 1% of the viewport's width?",
-      choices: ["a) vw", "b) vmax", "c) vmin", "d) ch"],
+      choices: [" vw", "vmax", "vmin", "ch"],
       answer: "a",
       explanation: "vw is relative to viewport width. ",
     },
     {
       question:
         "Which measurement is relative to the root element's font-size?",
-      choices: ["a) rem", "b) kd", "c) rr", "d) hx"],
+      choices: [" rem", "kd", "rr", "hx"],
       answer: "a",
       explanation: "rem is relative to root font-size. ",
     },
@@ -742,10 +742,10 @@ export const questions = {
       question:
         "Which of the following selector selects all elements whose attribute ends with a value?",
       choices: [
-        "a) E[attr^=value]",
-        "b) E[attr$=value]",
-        "c) E[attr*=value]",
-        "d) none of the mentioned",
+        " E[attr^=value]",
+        "E[attr$=value]",
+        "E[attr*=value]",
+        "none of the mentioned",
       ],
       answer: "b",
       explanation:
@@ -754,27 +754,27 @@ export const questions = {
     {
       question: "Which pseudo-class selects checked elements?",
       choices: [
-        "a) E ~ F",
-        "b) ::after",
-        "c) :checked",
-        "d) none of the mentioned",
+        " E ~ F",
+        "::after",
+        ":checked",
+        "none of the mentioned",
       ],
       answer: "c",
       explanation: ":checked selects checked form elements. ",
     },
     {
       question: "Which selector matches elements with no children?",
-      choices: ["a) :empty", "b) :nochild", "c) :inheritance", "d) :no-child"],
+      choices: [" :empty", ":nochild", ":inheritance", ":no-child"],
       answer: "a",
       explanation: ":empty selects elements without children. ",
     },
     {
       question: "Which selector matches the first child of its type?",
       choices: [
-        "a) :first-of-type",
-        "b) :last-child",
-        "c) ::first-line",
-        "d) ::first-letter",
+        " :first-of-type",
+        ":last-child",
+        "::first-line",
+        "::first-letter",
       ],
       answer: "a",
       explanation:
@@ -783,10 +783,10 @@ export const questions = {
     {
       question: "Which selector negates another selector?",
       choices: [
-        "a) :!(s)",
-        "b) :nth-child(s)",
-        "c) :not(s)",
-        "d) none of the mentioned",
+        " :!(s)",
+        ":nth-child(s)",
+        ":not(s)",
+        "none of the mentioned",
       ],
       answer: "c",
       explanation: ":not(s) excludes matching selector s. ",
@@ -794,7 +794,7 @@ export const questions = {
     {
       question:
         "Which selector applies styles to the target of a referring URI (e.g., #section)?",
-      choices: ["a) :target", "b) :selection", "c) ::selection", "d) :URI"],
+      choices: [" :target", ":selection", "::selection", ":URI"],
       answer: "a",
       explanation:
         ":target styles the element referenced by the URL fragment. ",
@@ -802,10 +802,10 @@ export const questions = {
     {
       question: "Which property defines a linear gradient?",
       choices: [
-        "a) gradient()",
-        "b) linear-gradient()",
-        "c) grayscale()",
-        "d) image()",
+        " gradient()",
+        "linear-gradient()",
+        "grayscale()",
+        "image()",
       ],
       answer: "b",
       explanation: "linear-gradient() creates linear gradient CSS images. ",
@@ -814,10 +814,10 @@ export const questions = {
       question:
         "Which property specifies the path to an image used as a border?",
       choices: [
-        "a) background-image-source",
-        "b) background-image",
-        "c) border-image-source",
-        "d) border-image",
+        " background-image-source",
+        "background-image",
+        "border-image-source",
+        "border-image",
       ],
       answer: "c",
       explanation: "border-image-source defines the border image path. ",
@@ -828,494 +828,493 @@ export const questions = {
     {
       question: "What is JavaScript?",
       choices: [
-        "a) JavaScript is a scripting language used to make the website interactive",
-        "b) JavaScript is an assembly language used to make the website interactive",
-        "c) JavaScript is a compiled language used to make the website interactive",
-        "d) None of the mentioned",
+        " JavaScript is a scripting language used to make the website interactive",
+        "JavaScript is an assembly language used to make the website interactive",
+        "JavaScript is a compiled language used to make the website interactive",
+        "None of the mentioned",
       ],
       answer: "a",
       explanation:
-        "JavaScript is indeed a scripting language used to make websites interactive. :contentReference[oaicite:1]{index=1}",
+        "JavaScript is indeed a scripting language used to make websites interactive.",
     },
     {
       question: "Which method tests a string for a match against a pattern?",
       choices: [
-        "a) text.check(pattern)",
-        "b) pattern.test(text)",
-        "c) text == pattern",
-        "d) text.equals(pattern)",
+        " text.check(pattern)",
+        "pattern.test(text)",
+        "text == pattern",
+        "text.equals(pattern)",
       ],
       answer: "b",
       explanation:
-        "The test() method checks a string for a match against a regex pattern. :contentReference[oaicite:2]{index=2}",
+        "The test() method checks a string for a match against a regex pattern.",
     },
     {
       question: "JavaScript is a _______________ language.",
       choices: [
-        "a) Object-Oriented",
-        "b) High-level",
-        "c) Assembly-language",
-        "d) Object-Based",
+        " Object-Oriented",
+        "High-level",
+        "Assembly-language",
+        "Object-Based",
       ],
       answer: "b",
       explanation:
-        "JavaScript is considered a high-level language. :contentReference[oaicite:3]{index=3}",
+        "JavaScript is considered a high-level language.",
     },
     {
       question:
         "In a switch-case without break statements, what happens when a case matches?",
       choices: [
-        "a) Only that case executes",
-        "b) No case executes",
-        "c) That case and all following cases execute",
-        "d) An error occurs",
+        " Only that case executes",
+        "No case executes",
+        "That case and all following cases execute",
+        "An error occurs",
       ],
       answer: "c",
       explanation:
-        "Without breaks, switch 'falls through' subsequent cases. :contentReference[oaicite:4]{index=4}",
+        "Without breaks, switch 'falls through' subsequent cases.",
     },
     {
       question:
-        "What is the output of the code: `if (a === b) ... else document.write(c);` when a=4, b=1, c=0?",
-      choices: ["a) 4", "b) 1", "c) Error", "d) 0"],
+        "What is the output of the code: `if (a === ... else document.write(c);` when a=4, b=1, c=0?",
+      choices: [" 4", "1", "Error", "0"],
       answer: "d",
       explanation:
-        "Both conditions fail, so c (0) is written. :contentReference[oaicite:5]{index=5}",
+        "Both conditions fail, so c (0) is written.",
     },
     {
       question: "What will `pattern.test(text)` return if no match is found?",
-      choices: ["a) true", "b) false", "c) undefined", "d) error"],
+      choices: [" true", "false", "undefined", "error"],
       answer: "b",
       explanation:
-        "test() returns false when there's no match. :contentReference[oaicite:6]{index=6}",
+        "test() returns false when there's no match.",
     },
     {
       question:
         "In `const object1 = {}; Object.defineProperties(object1, {property1: {value: 10}}); console.log(object1.property1);`, what is logged?",
-      choices: ["a) 0", "b) 10", "c) undefined", "d) error"],
+      choices: [" 0", "10", "undefined", "error"],
       answer: "b",
       explanation:
-        "defineProperties sets property1 to 10. :contentReference[oaicite:7]{index=7}",
+        "defineProperties sets property1 to 10.",
     },
     {
       question:
         "What will `Object.getPrototypeOf(object1) === prototype1` output when object1 = Object.create(prototype1)?",
-      choices: ["a) true", "b) false", "c) error", "d) 0"],
+      choices: [" true", "false", "error", "0"],
       answer: "a",
       explanation:
-        "getPrototypeOf returns the prototype object. :contentReference[oaicite:8]{index=8}",
+        "getPrototypeOf returns the prototype object.",
     },
     {
       question:
         "What happens when you `seal` an object and then delete a property?",
-      choices: ["a) No deletion", "b) Deletion", "c) Error", "d) undefined"],
+      choices: [" No deletion", "Deletion", "Error", "undefined"],
       answer: "c",
       explanation:
-        "Sealed objects do not allow property deletion, triggering error. :contentReference[oaicite:9]{index=9}",
+        "Sealed objects do not allow property deletion, triggering error.",
     },
     {
       question: "What does `parseInt('123', radix)` do?",
       choices: [
-        "a) Corresponds to numeral system not to be used",
-        "b) Specifies numeral system to be used",
-        "c) Conversion mode",
-        "d) Parsing mode",
+        " Corresponds to numeral system not to be used",
+        "Specifies numeral system to be used",
+        "Conversion mode",
+        "Parsing mode",
       ],
       answer: "b",
       explanation:
-        "Radix parameter defines the numeral system base. :contentReference[oaicite:10]{index=10}",
+        "Radix parameter defines the numeral system base.",
     },
     {
       question: "Which error is thrown by `JSON.parse()` on invalid JSON?",
       choices: [
-        "a) SyntaxError",
-        "b) ArrayOutOfBoundException",
-        "c) Both",
-        "d) Compilation error",
+        " SyntaxError",
+        "ArrayOutOfBoundException",
+        "Both",
+        "Compilation error",
       ],
       answer: "a",
       explanation:
-        "JSON.parse throws SyntaxError for invalid input. :contentReference[oaicite:11]{index=11}",
+        "JSON.parse throws SyntaxError for invalid input.",
     },
     {
       question: "Which of these is a JS compressor/minifier?",
-      choices: ["a) Esprima", "b) UglifyJS", "c) Acron", "d) Compressify"],
+      choices: [" Esprima", "UglifyJS", "Acron", "Compressify"],
       answer: "b",
       explanation:
-        "UglifyJS is used for minifying JS. :contentReference[oaicite:12]{index=12}",
+        "UglifyJS is used for minifying JS.",
     },
     {
       question: "Which parser is noted as the fastest among JS parsers?",
-      choices: ["a) JSLint", "b) Esprima", "c) Acorn", "d) Traceur"],
+      choices: [" JSLint", "Esprima", "Acorn", "Traceur"],
       answer: "c",
       explanation:
-        "Acorn is praised for its performance (~96.9ms). :contentReference[oaicite:13]{index=13}",
+        "Acorn is praised for its performance (~96.9ms).",
     },
     {
       question: "What is the purpose of `UglifyJS`?",
       choices: [
-        "a) Exposes a simple API",
-        "b) Minification",
-        "c) Both Exposes API and Minification",
-        "d) Compilation",
+        " Exposes a simple API",
+        "Minification",
+        "Both Exposes API and Minification",
+        "Compilation",
       ],
       answer: "c",
       explanation:
-        "UglifyJS provides both a simple API and minification. :contentReference[oaicite:14]{index=14}",
+        "UglifyJS provides both a simple API and minification.",
     },
     {
       question:
         "In the code `var count = [1,,3];`, what does the omitted value become?",
-      choices: ["a) undefined", "b) error", "c) exception", "d) integer"],
+      choices: [" undefined", "error", "exception", "integer"],
       answer: "a",
       explanation:
-        "Omitted array positions are assigned undefined. :contentReference[oaicite:15]{index=15}",
+        "Omitted array positions are assigned undefined.",
     },
     {
       question:
         "`var a1 = [,,,]; var a2 = new Array(3); 0 in a1 0 in a2` yields?",
       choices: [
-        "a) true false",
-        "b) false true",
-        "c) true true",
-        "d) false false",
+        " true false",
+        "false true",
+        "true true",
+        "false false",
       ],
       answer: "a",
       explanation:
-        "Literal with commas creates slots; new Array doesn't assign. :contentReference[oaicite:16]{index=16}",
+        "Literal with commas creates slots; new Array doesn't assign.",
     },
     {
       question: "`pop()` on an array does what?",
       choices: [
-        "a) decrements length by 1",
-        "b) increments length",
-        "c) prints first element",
-        "d) updates the element",
+        " decrements length by 1",
+        "increments length",
+        "prints first element",
+        "updates the element",
       ],
       answer: "a",
       explanation:
-        "pop() removes last element and reduces length. :contentReference[oaicite:17]{index=17}",
+        "pop() removes last element and reduces length.",
     },
     {
       question: "What does `!a[i]` test inside `if (!a[i]) continue;`?",
       choices: [
-        "a) defined elements",
-        "b) existent elements",
-        "c) null/undefined elements",
-        "d) defined & existent elements",
+        " defined elements",
+        "existent elements",
+        "null/undefined elements",
+        "defined & existent elements",
       ],
       answer: "c",
       explanation:
-        "Negation skips null, undefined or non-existent entries. :contentReference[oaicite:18]{index=18}",
+        "Negation skips null, undefined or non-existent entries.",
     },
     {
       question: "What is result of `a.reverse().join()`?",
       choices: [
-        "a) reversed array in memory",
-        "b) reversed and concatenated string",
-        "c) just reversed",
-        "d) original order",
+        " reversed array in memory",
+        "reversed and concatenated string",
+        "just reversed",
+        "original order",
       ],
       answer: "a",
       explanation:
-        "reverse() mutates array, join returns string, storing reversed. :contentReference[oaicite:19]{index=19}",
+        "reverse() mutates array, join returns string, storing reversed.",
     },
     {
       question: "What does `slice(0,3)` on `[1,2,3,4,5]` return?",
-      choices: ["a) [1,2,3]", "b) [4,5]", "c) [1,2,3,4]", "d) full array"],
+      choices: [" [1,2,3]", "[4,5]", "[1,2,3,4]", "full array"],
       answer: "a",
       explanation:
-        "slice returns first three elements. :contentReference[oaicite:20]{index=20}",
+        "slice returns first three elements.",
     },
     {
       question:
         "What does `shift()` return after several unshift/shift operations ending with `[4,5]`?",
-      choices: ["a) 1", "b) [4,5]", "c) [3,4,5]", "d) error"],
+      choices: [" 1", "[4,5]", "[3,4,5]", "error"],
       answer: "a",
       explanation:
-        "Series of operations yields 1. :contentReference[oaicite:21]{index=21}",
+        "Series of operations yields 1.",
     },
     {
       question: "What does `map()` do?",
       choices: [
-        "a) maps into itself",
-        "b) passes each element to function and returns mapped array",
-        "c) maps elements into another array",
-        "d) pass into another array",
+        " maps into itself",
+        "passes each element to function and returns mapped array",
+        "maps elements into another array",
+        "pass into another array",
       ],
       answer: "b",
       explanation:
-        "map() returns new array by applying function to each element. :contentReference[oaicite:22]{index=22}",
+        "map() returns new array by applying function to each element.",
     },
     {
       question: "`reduce` and `reduceRight` are examples of what operation?",
       choices: [
-        "a) filter and fold",
-        "b) inject and fold",
-        "c) finger and fold",
-        "d) fold",
+        " filter and fold",
+        "inject and fold",
+        "finger and fold",
+        "fold",
       ],
       answer: "b",
       explanation:
-        "They perform inject/fold operations. :contentReference[oaicite:23]{index=23}",
+        "They perform inject/fold operations.",
     },
     {
       question: "Operator to identify data type?",
-      choices: ["a) isarrayType()", "b) ==", "c) ===", "d) typeof"],
+      choices: [" isarrayType()", "==", "===", "typeof"],
       answer: "d",
       explanation:
-        "typeof returns the operand’s data type. :contentReference[oaicite:24]{index=24}",
+        "typeof returns the operand’s data type.",
     },
     {
       question: "What does `concat()` do on two arrays?",
       choices: [
-        "a) outputs first",
-        "b) error",
-        "c) combines both",
-        "d) concatenates as string",
+        " outputs first",
+        "error",
+        "combines both",
+        "concatenates as string",
       ],
       answer: "c",
       explanation:
-        "concat merges two arrays into one. :contentReference[oaicite:25]{index=25}",
+        "concat merges two arrays into one.",
     },
     {
       question: "What does `slice(1)` do on `[1,2,3,4]`?",
-      choices: ["a) [1,2,3,4]", "b) [2,3,4]", "c) [1,3,4]", "d) error"],
+      choices: [" [1,2,3,4]", "[2,3,4]", "[1,3,4]", "error"],
       answer: "b",
       explanation:
-        "slice(1) returns array excluding first element. :contentReference[oaicite:26]{index=26}",
+        "slice(1) returns array excluding first element.",
     },
     {
       question: "What's the result of summing `[10,15,20,30]` using `forEach`?",
-      choices: ["a) 70", "b) 75", "c) 10", "d) error"],
+      choices: [" 70", "75", "10", "error"],
       answer: "b",
-      explanation: "Sum adds up to 75. :contentReference[oaicite:27]{index=27}",
+      explanation: "Sum adds up to 75.",
     },
     {
       question: "What does `shift()` return from `['one','two','Three']`?",
-      choices: ["a) one", "b) two", "c) three", "d) error"],
+      choices: [" one", "two", "three", "error"],
       answer: "a",
       explanation:
-        "shift() removes and returns first element. :contentReference[oaicite:28]{index=28}",
+        "shift() removes and returns first element.",
     },
     {
       question: "What does `NEGATIVE_INFINITY` property represent?",
-      choices: ["a) -1000", "b) -infinity", "c) infinity", "d) undefined"],
+      choices: [" -1000", "-infinity", "infinity", "undefined"],
       answer: "b",
       explanation:
-        "NEGATIVE_INFINITY represents negative infinity. :contentReference[oaicite:29]{index=29}",
+        "NEGATIVE_INFINITY represents negative infinity.",
     },
     {
       question: "Accessing `num.toExponential()` with num=5.56789 gives?",
-      choices: ["a) 5.56789e+0", "b) 5.57e+0", "c) 5.568e+0", "d) error"],
+      choices: [" 5.56789e+0", "5.57e+0", "5.568e+0", "error"],
       answer: "a",
       explanation:
-        "toExponential() formats number in exponential form. :contentReference[oaicite:30]{index=30}",
+        "toExponential() formats number in exponential form.",
     },
     {
       question: "Which function is excluded from Crockford’s JS subset?",
-      choices: ["a) eval()", "b) coeval()", "c) equal()", "d) equivalent()"],
+      choices: [" eval()", "coeval()", "equal()", "equivalent()"],
       answer: "a",
       explanation:
-        "Douglas Crockford disallows use of eval(). :contentReference[oaicite:31]{index=31}",
+        "Douglas Crockford disallows use of eval().",
     },
   ],
 
-  
 
   "react": [
     {
       question: "What is React.js?",
       choices: [
-        "a) A free and open-source JavaScript front‑end library",
-        "b) A JavaScript back‑end framework",
-        "c) A Java library",
-        "d) None of the mentioned",
+        " A free and open-source JavaScript front‑end library",
+        "A JavaScript back‑end framework",
+        "A Java library",
+        "None of the mentioned",
       ],
       answer: "a",
       explanation:
-        "React.js is a free and open‑source JavaScript frontend library for building user interfaces. :contentReference[oaicite:2]{index=2}",
+        "React.js is a free and open‑source JavaScript frontend library for building user interfaces.",
     },
     {
       question: "What does JSX stand for?",
       choices: [
-        "a) JavaScript XML",
-        "b) Java Structured XML",
-        "c) JavaScript Extra",
-        "d) None of the mentioned",
+        " JavaScript XML",
+        "Java Structured XML",
+        "JavaScript Extra",
+        "None of the mentioned",
       ],
       answer: "a",
       explanation:
-        "JSX stands for JavaScript XML — a syntax extension allowing HTML‑like code within JavaScript. :contentReference[oaicite:3]{index=3}",
+        "JSX stands for JavaScript XML — a syntax extension allowing HTML‑like code within JavaScript.",
     },
     {
       question: "React.js is primarily used for:",
       choices: [
-        "a) Backend development",
-        "b) Frontend development",
-        "c) Database management",
-        "d) Mobile app development",
+        " Backend development",
+        "Frontend development",
+        "Database management",
+        "Mobile app development",
       ],
       answer: "b",
       explanation:
-        "React.js is designed for building user interfaces on the frontend. :contentReference[oaicite:4]{index=4}",
+        "React.js is designed for building user interfaces on the frontend.",
     },
     {
       question: "Which acts as the input to a class‑based component?",
       choices: [
-        "a) Class",
-        "b) Props",
-        "c) Factory",
-        "d) None of the mentioned",
+        " Class",
+        "Props",
+        "Factory",
+        "None of the mentioned",
       ],
       answer: "b",
       explanation:
-        "Props are used to pass data into a React component. :contentReference[oaicite:5]{index=5}",
+        "Props are used to pass data into a React component.",
     },
     {
       question: "How many elements can a valid React component return?",
       choices: [
-        "a) React returns nothing",
-        "b) One element",
-        "c) More than one element",
-        "d) None of the mentioned",
+        " React returns nothing",
+        "One element",
+        "More than one element",
+        "None of the mentioned",
       ],
       answer: "b",
       explanation:
-        "A component must return a single root element. :contentReference[oaicite:6]{index=6}",
+        "A component must return a single root element.",
     },
     {
       question: "Which command installs create‑react‑app globally?",
       choices: [
-        "a) npm install create‑react‑app",
-        "b) npm install ‑f create‑react‑app",
-        "c) npm install ‑g create‑react‑app",
-        "d) install ‑g create‑react‑app",
+        " npm install create‑react‑app",
+        "npm install ‑f create‑react‑app",
+        "npm install ‑g create‑react‑app",
+        "install ‑g create‑react‑app",
       ],
       answer: "c",
       explanation:
-        "Use `npm install ‑g create‑react‑app` to install the CLI globally. :contentReference[oaicite:7]{index=7}",
+        "Use `npm install ‑g create‑react‑app` to install the CLI globally.",
     },
     {
       question: "Which hook is used to manage state in functional components?",
-      choices: ["a) useState", "b) useReducer", "c) useEffect", "d) useRef"],
+      choices: [" useState", "useReducer", "useEffect", "useRef"],
       answer: "a",
       explanation:
-        "`useState` allows adding state to functional components. :contentReference[oaicite:8]{index=8}",
+        "`useState` allows adding state to functional components.",
     },
     {
       question: "Which method is **not** part of ReactDOM?",
       choices: [
-        "a) ReactDOM.hydrate()",
-        "b) ReactDOM.destroy()",
-        "c) ReactDOM.createPortal()",
-        "d) ReactDOM.findDOMNode()",
+        " ReactDOM.hydrate()",
+        "ReactDOM.destroy()",
+        "ReactDOM.createPortal()",
+        "ReactDOM.findDOMNode()",
       ],
       answer: "b",
       explanation:
-        "`ReactDOM.destroy()` is not a valid method; others are from the API. :contentReference[oaicite:9]{index=9}",
+        "`ReactDOM.destroy()` is not a valid method; others are from the API.",
     },
     {
       question: "Props in React are:",
-      choices: ["a) Mutable", "b) Immutable", "c) Both", "d) None"],
+      choices: [" Mutable", "Immutable", "Both", "None"],
       answer: "b",
       explanation:
-        "Props are immutable and cannot be changed by the component itself. :contentReference[oaicite:10]{index=10}",
+        "Props are immutable and cannot be changed by the component itself.",
     },
     {
       question: "What is the Virtual DOM?",
       choices: [
-        "a) A server‑side copy",
-        "b) A lightweight copy of the actual DOM",
-        "c) A browser feature",
-        "d) None of the mentioned",
+        " A server‑side copy",
+        "A lightweight copy of the actual DOM",
+        "A browser feature",
+        "None of the mentioned",
       ],
       answer: "b",
       explanation:
-        "The virtual DOM optimizes updates by diffing before rendering. :contentReference[oaicite:11]{index=11}",
+        "The virtual DOM optimizes updates by diffing before rendering.",
     },
     {
       question: "How do you pass dynamic values in JSX?",
       choices: [
-        "a) Using props",
-        "b) With JavaScript expressions in { }",
-        "c) Using state",
-        "d) Plain text",
+        " Using props",
+        "With JavaScript expressions in { }",
+        "Using state",
+        "Plain text",
       ],
       answer: "b",
       explanation:
-        "JSX supports JavaScript expressions wrapped in curly braces. :contentReference[oaicite:12]{index=12}",
+        "JSX supports JavaScript expressions wrapped in curly braces.",
     },
     {
       question: "Which React lifecycle method is called before unmounting?",
       choices: [
-        "a) componentDidMount()",
-        "b) componentDidUpdate()",
-        "c) componentWillUnmount()",
-        "d) shouldComponentUpdate()",
+        " componentDidMount()",
+        "componentDidUpdate()",
+        "componentWillUnmount()",
+        "shouldComponentUpdate()",
       ],
       answer: "c",
       explanation:
-        "`componentWillUnmount` is used for cleanup before a component is removed. :contentReference[oaicite:13]{index=13}",
+        "`componentWillUnmount` is used for cleanup before a component is removed.",
     },
     {
       question: "What does `setState()` do in class components?",
       choices: [
-        "a) Resets state",
-        "b) Updates state and rerenders",
-        "c) Deletes state",
-        "d) Does nothing",
+        " Resets state",
+        "Updates state and rerenders",
+        "Deletes state",
+        "Does nothing",
       ],
       answer: "b",
       explanation:
-        "`setState()` schedules an update to component state and triggers rerendering. :contentReference[oaicite:14]{index=14}",
+        "`setState()` schedules an update to component state and triggers rerendering.4}",
     },
     {
       question: "What is the purpose of React.Fragment?",
       choices: [
-        "a) State management",
-        "b) Group elements without extra DOM node",
-        "c) Error boundary",
-        "d) Performance optimization",
+        " State management",
+        "Group elements without extra DOM node",
+        "Error boundary",
+        "Performance optimization",
       ],
       answer: "b",
       explanation:
-        "Fragments let you return multiple elements without extra wrapper nodes. :contentReference[oaicite:15]{index=15}",
+        "Fragments let you return multiple elements without extra wrapper nodes.",
     },
     {
       question:
         "Which hook memoizes values to avoid unnecessary recalculations?",
-      choices: ["a) useMemo", "b) useCallback", "c) useEffect", "d) useRef"],
+      choices: [" useMemo", "useCallback", "useEffect", "useRef"],
       answer: "a",
       explanation:
-        "`useMemo` caches computed values based on dependencies. :contentReference[oaicite:16]{index=16}",
+        "`useMemo` caches computed values based on dependencies.",
     },
     {
       question: "Which hook provides global-like state access?",
-      choices: ["a) useContext", "b) useState", "c) useRef", "d) useEffect"],
+      choices: [" useContext", "useState", "useRef", "useEffect"],
       answer: "a",
       explanation:
-        "`useContext` accesses values from React Context API. :contentReference[oaicite:17]{index=17}",
+        "`useContext` accesses values from React Context API.",
     },
     {
       question: "What is React Router used for?",
       choices: [
-        "a) State management",
-        "b) Routing/navigation",
-        "c) Lifecycle methods",
-        "d) Effects",
+        " State management",
+        "Routing/navigation",
+        "Lifecycle methods",
+        "Effects",
       ],
       answer: "b",
       explanation:
-        "React Router enables client‑side routing in React applications. :contentReference[oaicite:18]{index=18}",
+        "React Router enables client‑side routing in React applications.",
     },
     {
       question: "Which of these is NOT a common styling method in React?",
       choices: [
-        "a) Inline styles",
-        "b) External CSS files",
-        "c) Styled-components",
-        "d) JavaScript functions",
+        " Inline styles",
+        "External CSS files",
+        "Styled-components",
+        "JavaScript functions",
       ],
       answer: "d",
       explanation: "Styling via pure JS functions is not a standard pattern. ",
@@ -1324,258 +1323,258 @@ export const questions = {
     {
       question: "When `setState()` is called inside `render()`, what happens?",
       choices: [
-        "a) Component crashes",
-        "b) Infinite loop of renders",
-        "c) No render occurs",
-        "d) Only that state updates",
+        " Component crashes",
+        "Infinite loop of renders",
+        "No render occurs",
+        "Only that state updates",
       ],
       answer: "b",
       explanation:
-        "Calling `setState()` in `render()` triggers another render, resulting in an infinite loop. :contentReference[oaicite:1]{index=1}",
+        "Calling `setState()` in `render()` triggers another render, resulting in an infinite loop.",
     },
     {
       question:
         "Which hook should NOT be called inside loops or conditional statements?",
       choices: [
-        "a) useState",
-        "b) useEffect",
-        "c) useContext",
-        "d) All of the above",
+        " useState",
+        "useEffect",
+        "useContext",
+        "All of the above",
       ],
       answer: "d",
       explanation:
-        "React Hooks must be called in the same order on every render, so you can’t call them inside loops or conditions. :contentReference[oaicite:2]{index=2}",
+        "React Hooks must be called in the same order on every render, so you can’t call them inside loops or conditions.",
     },
     {
       question: "`key` prop in lists helps React to:",
       choices: [
-        "a) Add extra markup",
-        "b) Identify changed items",
-        "c) Style list items",
-        "d) None of the above",
+        " Add extra markup",
+        "Identify changed items",
+        "Style list items",
+        "None of the above",
       ],
       answer: "b",
       explanation:
-        "`key` lets React track which items have changed/added/removed efficiently. :contentReference[oaicite:3]{index=3}",
+        "`key` lets React track which items have changed/added/removed efficiently.",
     },
     {
       question: "What does `React.StrictMode` do?",
       choices: [
-        "a) Improves performance",
-        "b) Adds type checking",
-        "c) Runs extra checks and warns during development",
-        "d) Blocks deprecated APIs",
+        " Improves performance",
+        "Adds type checking",
+        "Runs extra checks and warns during development",
+        "Blocks deprecated APIs",
       ],
       answer: "c",
       explanation:
-        "`StrictMode` activates additional checks in development to highlight potential issues. :contentReference[oaicite:4]{index=4}",
+        "`StrictMode` activates additional checks in development to highlight potential issues.4]{index=4}",
     },
     {
       question: "Which hook is used for side effects?",
       choices: [
-        "a) useState",
-        "b) useEffect",
-        "c) useContext",
-        "d) useReducer",
+        " useState",
+        "useEffect",
+        "useContext",
+        "useReducer",
       ],
       answer: "b",
       explanation:
-        "`useEffect` runs after render — useful for data fetching, subscriptions, etc. :contentReference[oaicite:5]{index=5}",
+        "`useEffect` runs after render — useful for data fetching, subscriptions, etc.",
     },
     {
       question: "What is a Higher-Order Component (HOC)?",
       choices: [
-        "a) A type of functional component",
-        "b) A function that returns another component",
-        "c) A reducer function",
-        "d) React’s routing component",
+        " A type of functional component",
+        "A function that returns another component",
+        "A reducer function",
+        "React’s routing component",
       ],
       answer: "b",
       explanation:
-        "An HOC is a function that takes a component and returns a new component, e.g., `withRouter`. :contentReference[oaicite:6]{index=6}",
+        "An HOC is a function that takes a component and returns a new component, e.g., `withRouter`.",
     },
     {
       question: "Which command creates a new React app using npm?",
       choices: [
-        "a) npm install react-app",
-        "b) npm create-react-app",
-        "c) npx create-react-app my-app",
-        "d) npm init react-app",
+        " npm install react-app",
+        "npm create-react-app",
+        "npx create-react-app my-app",
+        "npm init react-app",
       ],
       answer: "c",
       explanation:
-        "Use `npx create-react-app my-app` to scaffold a new React application. :contentReference[oaicite:7]{index=7}",
+        "Use `npx create-react-app my-app` to scaffold a new React application.",
     },
     {
       question: "What does `useReducer` hook help manage?",
       choices: [
-        "a) Simple state",
-        "b) Complex state logic",
-        "c) Context",
-        "d) Props",
+        " Simple state",
+        "Complex state logic",
+        "Context",
+        "Props",
       ],
       answer: "b",
       explanation:
-        "`useReducer` is more suitable for state logic involving multiple sub-values. :contentReference[oaicite:8]{index=8}",
+        "`useReducer` is more suitable for state logic involving multiple sub-values.",
     },
     {
       question:
         "Which directory is conventionally used to store React components?",
       choices: [
-        "a) components/js/",
-        "b) js/components/",
-        "c) src/components/",
-        "d) vendor/js/components/",
+        " components/js/",
+        "js/components/",
+        "src/components/",
+        "vendor/js/components/",
       ],
       answer: "b",
       explanation:
-        "InterviewBit suggests components are typically saved in `js/components/`. :contentReference[oaicite:9]{index=9}",
+        "InterviewBit suggests components are typically saved in `js/components/`.",
     },
     {
       question: "The `Route` component is used to:",
       choices: [
-        "a) Manage state",
-        "b) Define routing paths",
-        "c) Handle API calls",
-        "d) Render animations",
+        " Manage state",
+        "Define routing paths",
+        "Handle API calls",
+        "Render animations",
       ],
       answer: "b",
       explanation:
-        "`Route` from React Router defines which component renders at a given path. :contentReference[oaicite:10]{index=10}",
+        "`Route` from React Router defines which component renders at a given path.",
     },
     {
       question: "What distinguishes controlled vs uncontrolled components?",
       choices: [
-        "a) Controlled uses state for form values",
-        "b) Uncontrolled uses refs",
-        "c) Controlled allows more predictability",
-        "d) All of the above",
+        " Controlled uses state for form values",
+        "Uncontrolled uses refs",
+        "Controlled allows more predictability",
+        "All of the above",
       ],
       answer: "d",
       explanation:
-        "Controlled components use state and handlers; uncontrolled rely on DOM refs. :contentReference[oaicite:11]{index=11}",
+        "Controlled components use state and handlers; uncontrolled rely on DOM refs.1}",
     },
     {
       question: "`componentDidMount()` lifecycle occurs when?",
       choices: [
-        "a) Before mounting",
-        "b) After first render",
-        "c) Before update",
-        "d) On unmount",
+        " Before mounting",
+        "After first render",
+        "Before update",
+        "On unmount",
       ],
       answer: "b",
       explanation:
-        "It's called immediately after a component mounts. :contentReference[oaicite:12]{index=12}",
+        "It's called immediately after a component mounts.",
     },
     {
       question: "To avoid unnecessary renders, which React feature can help?",
       choices: [
-        "a) `shouldComponentUpdate`",
-        "b) React.memo",
-        "c) useMemo & useCallback",
-        "d) All of the above",
+        " `shouldComponentUpdate`",
+        "React.memo",
+        "useMemo & useCallback",
+        "All of the above",
       ],
       answer: "d",
       explanation:
-        "All these techniques help avoid needless re-renders. :contentReference[oaicite:13]{index=13}",
+        "All these techniques help avoid needless re-renders.",
     },
     {
       question: "What is prop drilling?",
       choices: [
-        "a) Direct mutation of props",
-        "b) Passing props through nested components",
-        "c) Using context incorrectly",
-        "d) Deep cloning of props",
+        " Direct mutation of props",
+        "Passing props through nested components",
+        "Using context incorrectly",
+        "Deep cloning of props",
       ],
       answer: "b",
       explanation:
-        "Prop drilling refers to passing data through multiple intermediate components. :contentReference[oaicite:14]{index=14}",
+        "Prop drilling refers to passing data through multiple intermediate components.4]{index=14}",
     },
     {
       question: "Which file bundler is commonly used in React apps?",
-      choices: ["a) Rollup", "b) Webpack", "c) Parcel", "d) Gulp"],
+      choices: [" Rollup", "Webpack", "Parcel", "Gulp"],
       answer: "b",
       explanation:
-        "Webpack is the default bundler for Create React App and many React projects. :contentReference[oaicite:15]{index=15}",
+        "Webpack is the default bundler for Create React App and many React projects.5}",
     },
     {
       question: "What is code splitting in React?",
       choices: [
-        "a) Writing smaller components",
-        "b) Breaking bundle into chunks for lazy loading",
-        "c) Splitting CSS files",
-        "d) Component styling",
+        " Writing smaller components",
+        "Breaking bundle into chunks for lazy loading",
+        "Splitting CSS files",
+        "Component styling",
       ],
       answer: "b",
       explanation:
-        "Code splitting reduces initial load by loading chunks dynamically. :contentReference[oaicite:16]{index=16}",
+        "Code splitting reduces initial load by loading chunks dynamically.",
     },
     {
       question: "`useContext` hook provides?",
       choices: [
-        "a) Local state",
-        "b) Global-like state access",
-        "c) DOM manipulation",
-        "d) Async operations",
+        " Local state",
+        "Global-like state access",
+        "DOM manipulation",
+        "Async operations",
       ],
       answer: "b",
       explanation:
-        "`useContext` retrieves the current value of a Context, offering shared state. :contentReference[oaicite:17]{index=17}",
+        "`useContext` retrieves the current value of a Context, offering shared state.7}",
     },
     {
       question: "A Pure Component is:",
       choices: [
-        "a) Stateless function",
-        "b) Optimized class component with shallow prop/state compare",
-        "c) A functional component wrapped with React.memo",
-        "d) A component without side effects",
+        " Stateless function",
+        "Optimized class component with shallow prop/state compare",
+        "A functional component wrapped with React.memo",
+        "A component without side effects",
       ],
       answer: "b",
       explanation:
-        "PureComponent uses shallow comparison to reduce unnecessary renders. :contentReference[oaicite:18]{index=18}",
+        "PureComponent uses shallow comparison to reduce unnecessary renders.",
     },
     {
       question: "`dangerouslySetInnerHTML` allows:",
       choices: [
-        "a) Safe HTML injection",
-        "b) Direct HTML injection with XSS risk",
-        "c) DOM updates",
-        "d) Sanitized data binding",
+        " Safe HTML injection",
+        "Direct HTML injection with XSS risk",
+        "DOM updates",
+        "Sanitized data binding",
       ],
       answer: "b",
       explanation:
-        "It dangerously sets raw HTML into components — pay attention to XSS. :contentReference[oaicite:19]{index=19}",
+        "It dangerously sets raw HTML into components — pay attention to XSS.",
     },
     {
       question: "How do you define inline event handlers in JSX?",
       choices: [
-        'a) onclick="handle()"',
-        "b) onClick={handle}",
-        'c) onClick="handle()"',
-        "d) onclick={handle}",
+        ' onclick="handle()"',
+        "onClick={handle}",
+        'onClick="handle()"',
+        "onclick={handle}",
       ],
       answer: "b",
       explanation:
-        "JSX uses camelCase props and function references: `onClick={handle}`. :contentReference[oaicite:20]{index=20}",
+        "JSX uses camelCase props and function references: `onClick={handle}`.",
     },
     {
       question: "What is the correct use of `className` in JSX?",
       choices: [
-        "a) To set an element’s id",
-        "b) To link external JS",
-        "c) To apply CSS classes",
-        "d) To bind events",
+        " To set an element’s id",
+        "To link external JS",
+        "To apply CSS classes",
+        "To bind events",
       ],
       answer: "c",
       explanation:
-        "JSX uses `className` instead of `class` to apply CSS classes. :contentReference[oaicite:21]{index=21}",
+        "JSX uses `className` instead of `class` to apply CSS classes.",
     },
     {
       question: "Forms in React are uncontrolled by default:",
-      choices: ["a) True", "b) False"],
+      choices: [" True", "False"],
       answer: "a",
       explanation:
-        "Form inputs are uncontrolled unless you explicitly handle them via state. :contentReference[oaicite:22]{index=22}",
+        "Form inputs are uncontrolled unless you explicitly handle them via state.",
     },
   ],
 
@@ -1583,315 +1582,315 @@ export const questions = {
     {
       question: "What does the `container` utility do in Tailwind CSS?",
       choices: [
-        "a) Adds a fixed-width container with responsive max-widths",
-        "b) Centers text",
-        "c) Adds padding",
-        "d) Applies a border",
+        " Adds a fixed-width container with responsive max-widths",
+        "Centers text",
+        "Adds padding",
+        "Applies a border",
       ],
       answer: "a",
       explanation:
-        "The `container` utility sets a responsive fixed-width container that adjusts at each breakpoint. :contentReference[oaicite:1]{index=1}",
+        "The `container` utility sets a responsive fixed-width container that adjusts at each breakpoint.",
     },
     {
       question: "How would you target a named container for responsive styles?",
       choices: [
-        "a) Using `@container/{name}` with breakpoint variants",
-        "b) Using ID selectors",
-        "c) Using inline styles",
-        "d) Only via JavaScript",
+        " Using `@container/{name}` with breakpoint variants",
+        "Using ID selectors",
+        "Using inline styles",
+        "Only via JavaScript",
       ],
       answer: "a",
       explanation:
-        "Tailwind’s Container Queries feature uses `@container/{name}` plus breakpoint variants. :contentReference[oaicite:2]{index=2}",
+        "Tailwind’s Container Queries feature uses `@container/{name}` plus breakpoint variants.2]{index=2}",
     },
     {
       question: "Which utility applies horizontal spacing between flex items?",
-      choices: ["a) space-x-4", "b) margin-x-4", "c) gap-x-4", "d) px-4"],
+      choices: [" space-x-4", "margin-x-4", "gap-x-4", "px-4"],
       answer: "a",
       explanation:
-        "`space-x-4` adds horizontal spacing between direct children. :contentReference[oaicite:3]{index=3}",
+        "`space-x-4` adds horizontal spacing between direct children.",
     },
     {
       question:
         "What directive applies Tailwind’s utility classes in a CSS file?",
       choices: [
-        "a) @tailwind utilities;",
-        "b) @tailwind base;",
-        "c) @tailwind components;",
-        "d) All of the above",
+        " @tailwind utilities;",
+        "@tailwind base;",
+        "@tailwind components;",
+        "All of the above",
       ],
       answer: "d",
       explanation:
-        "You use `@tailwind base;`, `@tailwind components;` and `@tailwind utilities;` in your CSS. :contentReference[oaicite:4]{index=4}",
+        "You use `@tailwind base;`, `@tailwind components;` and `@tailwind utilities;` in your CSS.",
     },
     {
       question: "What does `grid-cols-3` do?",
       choices: [
-        "a) 3 columns in flex",
-        "b) 3 rows",
-        "c) Grid layout with 3 columns",
-        "d) none",
+        " 3 columns in flex",
+        "3 rows",
+        "Grid layout with 3 columns",
+        "none",
       ],
       answer: "c",
       explanation:
-        "`grid-cols-3` creates a grid with three columns. :contentReference[oaicite:5]{index=5}",
+        "`grid-cols-3` creates a grid with three columns.",
     },
     {
       question: "Which class makes an element absolutely positioned?",
-      choices: ["a) position: absolute", "b) absolute", "c) pos-abs", "d) abs"],
+      choices: [" position: absolute", "absolute", "pos-abs", "abs"],
       answer: "b",
       explanation:
-        "`absolute` sets the element's `position: absolute;`. :contentReference[oaicite:6]{index=6}",
+        "`absolute` sets the element's `position: absolute;`.",
     },
     {
       question: "Which utility creates a flex container?",
-      choices: ["a) display-flex", "b) flex", "c) flexbox", "d) d-flex"],
+      choices: [" display-flex", "flex", "flexbox", "d-flex"],
       answer: "b",
       explanation:
-        "`flex` applies `display: flex;`. :contentReference[oaicite:7]{index=7}",
+        "`flex` applies `display: flex;`.",
     },
     {
       question: "Which class adds `padding: 1rem`?",
-      choices: ["a) p4", "b) padding-4", "c) p-4", "d) pad-4"],
+      choices: [" p4", "padding-4", "p-4", "pad-4"],
       answer: "c",
       explanation:
-        "`p-4` applies padding of 1rem (based on default spacing scale). :contentReference[oaicite:8]{index=8}",
+        "`p-4` applies padding of 1rem (based on default spacing scale).",
     },
     {
       question: "How do you make an image responsive?",
       choices: [
-        "a) img-fluid",
-        "b) w-full h-auto",
-        "c) responsive-img",
-        "d) img-responsive",
+        " img-fluid",
+        "w-full h-auto",
+        "responsive-img",
+        "img-responsive",
       ],
       answer: "b",
       explanation:
-        "`w-full h-auto` ensures the image scales with its container. :contentReference[oaicite:9]{index=9}",
+        "`w-full h-auto` ensures the image scales with its container.",
     },
     {
       question: "Which class sets the background color to blue?",
       choices: [
-        "a) bg-blue",
-        "b) background-blue-500",
-        "c) bg-blue-500",
-        "d) blue-bg-500",
+        " bg-blue",
+        "background-blue-500",
+        "bg-blue-500",
+        "blue-bg-500",
       ],
       answer: "c",
       explanation:
-        "`bg-blue-500` applies a medium-blue background color. :contentReference[oaicite:10]{index=10}",
+        "`bg-blue-500` applies a medium-blue background color.",
     },
     {
       question: "How do you center a `container` using Tailwind?",
       choices: [
-        'a) `<div class="container" align="mx-auto">`',
-        'b) `<div class="container mx-auto"></div>`',
-        'c) `<div class="mx-auto" container="auto"></div>`',
-        'd) `<div class="container" align="mx-auto"></div>`',
+        ' `<div class="container" align="mx-auto">`',
+        '`<div class="container mx-auto"></div>`',
+        '`<div class="mx-auto" container="auto"></div>`',
+        '`<div class="container" align="mx-auto"></div>`',
       ],
       answer: "b",
       explanation:
-        "You center containers using `mx-auto` for horizontal centering. :contentReference[oaicite:11]{index=11}",
+        "You center containers using `mx-auto` for horizontal centering.",
     },
     {
       question:
         "Which file is used to customize Tailwind’s default configuration?",
       choices: [
-        "a) tailwind.config.js",
-        "b) tailwind.js",
-        "c) config.tailwind.js",
-        "d) tailwind.config.json",
+        " tailwind.config.js",
+        "tailwind.js",
+        "config.tailwind.js",
+        "tailwind.config.json",
       ],
       answer: "a",
       explanation:
-        "Configuration is managed in `tailwind.config.js`. :contentReference[oaicite:12]{index=12}",
+        "Configuration is managed in `tailwind.config.js`.",
     },
     {
       question: "Which of the following describes Tailwind CSS?",
       choices: [
-        "a) Predefined components",
-        "b) Utility-first CSS framework",
-        "c) JavaScript runtime",
-        "d) Backend framework",
+        " Predefined components",
+        "Utility-first CSS framework",
+        "JavaScript runtime",
+        "Backend framework",
       ],
       answer: "b",
       explanation:
-        "Tailwind is a utility-first CSS framework that offers low-level utility classes. :contentReference[oaicite:13]{index=13}",
+        "Tailwind is a utility-first CSS framework that offers low-level utility classes.3]{index=13}",
     },
     {
       question: "How does Tailwind optimize production builds?",
       choices: [
-        "a) Loads all classes",
-        "b) Only includes used classes",
-        "c) Uses inline styles",
-        "d) Minifies HTML",
+        " Loads all classes",
+        "Only includes used classes",
+        "Uses inline styles",
+        "Minifies HTML",
       ],
       answer: "b",
       explanation:
-        "Tailwind generates only the classes you use (via Purge/JIT). :contentReference[oaicite:14]{index=14}",
+        "Tailwind generates only the classes you use (via Purge/JIT).",
     },
     {
       question: "What directive lets you define custom layers in Tailwind?",
-      choices: ["a) @apply", "b) @layer", "c) @variants", "d) @responsive"],
+      choices: [" @apply", "@layer", "@variants", "@responsive"],
       answer: "b",
       explanation:
-        "`@layer` is used to define layers like base, components, or utilities. :contentReference[oaicite:15]{index=15}",
+        "`@layer` is used to define layers like base, components, or utilities.",
     },
     {
       question: "What does the `@apply` directive do?",
       choices: [
-        "a) Imports external CSS",
-        "b) Applies multiple utilities in custom rules",
-        "c) Adds a breakpoint",
-        "d) Compiles JS",
+        " Imports external CSS",
+        "Applies multiple utilities in custom rules",
+        "Adds a breakpoint",
+        "Compiles JS",
       ],
       answer: "b",
       explanation:
-        "`@apply` injects Tailwind utility classes into your custom CSS rules. :contentReference[oaicite:16]{index=16}",
+        "`@apply` injects Tailwind utility classes into your custom CSS rules.",
     },
     {
       question:
         "Which utility creates a responsive grid of 4 columns on large screens?",
       choices: [
-        "a) grid-cols-4",
-        "b) lg:grid-cols-4",
-        "c) grid-4",
-        "d) col-4-lg",
+        " grid-cols-4",
+        "lg:grid-cols-4",
+        "grid-4",
+        "col-4-lg",
       ],
       answer: "b",
       explanation:
-        "`lg:grid-cols-4` applies a four-column grid on `lg` (large) screens and up. :contentReference[oaicite:17]{index=17}",
+        "`lg:grid-cols-4` applies a four-column grid on `lg` (large) screens and up.",
     },
     {
       question: "What does `sm:flex-row` do?",
       choices: [
-        "a) Always applies a flex row",
-        "b) Applies flex row on small screens and up",
-        "c) Only on mobile",
-        "d) Only on large screens",
+        " Always applies a flex row",
+        "Applies flex row on small screens and up",
+        "Only on mobile",
+        "Only on large screens",
       ],
       answer: "b",
       explanation:
-        "`sm:flex-row` applies `flex-row` starting at the `sm` breakpoint. :contentReference[oaicite:18]{index=18}",
+        "`sm:flex-row` applies `flex-row` starting at the `sm` breakpoint.",
     },
     {
       question: "What is JIT mode in Tailwind?",
       choices: [
-        "a) Generates all possible classes then purges",
-        "b) Generates classes on-the-fly as needed",
-        "c) A performance profiler",
-        "d) A JavaScript compiler",
+        " Generates all possible classes then purges",
+        "Generates classes on-the-fly as needed",
+        "A performance profiler",
+        "A JavaScript compiler",
       ],
       answer: "b",
       explanation:
-        "JIT mode generates only the classes your project uses during build time. :contentReference[oaicite:19]{index=19}",
+        "JIT mode generates only the classes your project uses during build time.",
     },
     {
       question: "What are utility classes in Tailwind?",
       choices: [
-        "a) High-level component styles",
-        "b) Low-level single-purpose CSS classes",
-        "c) JavaScript utilities",
-        "d) Only color utilities",
+        " High-level component styles",
+        "Low-level single-purpose CSS classes",
+        "JavaScript utilities",
+        "Only color utilities",
       ],
       answer: "b",
       explanation:
-        "Utility classes target specific styles (e.g., `m-4`, `bg-yellow-200`). :contentReference[oaicite:20]{index=20}",
+        "Utility classes target specific styles (e.g., `m-4`, `bg-yellow-200`).",
     },
     {
       question: "What does `m-4` apply to an element?",
       choices: [
-        "a) Margin: 0.25rem",
-        "b) Margin: 1rem",
-        "c) Padding: 1rem",
-        "d) Margin-bottom only",
+        " Margin: 0.25rem",
+        "Margin: 1rem",
+        "Padding: 1rem",
+        "Margin-bottom only",
       ],
       answer: "b",
       explanation:
-        "`m-4` applies `margin: 1rem;` (based on default scale). :contentReference[oaicite:21]{index=21}",
+        "`m-4` applies `margin: 1rem;` (based on default scale).",
     },
     {
       question: "What does `rounded-lg` apply?",
       choices: [
-        "a) 0.125rem border-radius",
-        "b) 0.25rem border-radius",
-        "c) 0.5rem border-radius",
-        "d) 0.75rem border-radius",
+        " 0.125rem border-radius",
+        "0.25rem border-radius",
+        "0.5rem border-radius",
+        "0.75rem border-radius",
       ],
       answer: "c",
       explanation:
-        "`rounded-lg` sets a 0.5rem border-radius. :contentReference[oaicite:22]{index=22}",
+        "`rounded-lg` sets a 0.5rem border-radius.",
     },
     {
       question: "Which file extension does Tailwind use for config?",
-      choices: ["a) .json", "b) .js", "c) .ts", "d) .config"],
+      choices: [" .json", ".js", ".ts", ".config"],
       answer: "b",
       explanation:
-        "The configuration file is `tailwind.config.js`. :contentReference[oaicite:23]{index=23}",
+        "The configuration file is `tailwind.config.js`.",
     },
     {
       question: "How do you apply a utility only on hover?",
       choices: [
-        "a) hover-bg-blue-500",
-        "b) hover:bg-blue-500",
-        "c) bg-blue-500: hover",
-        "d) hoverBlue",
+        " hover-bg-blue-500",
+        "hover:bg-blue-500",
+        "bg-blue-500: hover",
+        "hoverBlue",
       ],
       answer: "b",
       explanation:
-        "Use the `hover:` prefix, e.g., `hover:bg-blue-500`. :contentReference[oaicite:24]{index=24}",
+        "Use the `hover:` prefix, e.g., `hover:bg-blue-500`.",
     },
     {
       question: "Which variant applies styles on focus?",
-      choices: ["a) focus:", "b) hover:", "c) active:", "d) responsive:"],
+      choices: [" focus:", "hover:", "active:", "responsive:"],
       answer: "a",
       explanation:
-        "`focus:` applies utilities when the element receives focus. :contentReference[oaicite:25]{index=25}",
+        "`focus:` applies utilities when the element receives focus.",
     },
     {
       question: "What is the default programming language for Tailwind?",
-      choices: ["a) PHP", "b) JavaScript", "c) Python", "d) Ruby"],
+      choices: [" PHP", "JavaScript", "Python", "Ruby"],
       answer: "b",
       explanation:
-        "Tailwind is written in JavaScript (Node.js). :contentReference[oaicite:26]{index=26}",
+        "Tailwind is written in JavaScript (Node.js).",
     },
     {
       question: "What license does Tailwind use?",
-      choices: ["a) GPL", "b) MIT", "c) Apache", "d) BSD"],
+      choices: [" GPL", "MIT", "Apache", "BSD"],
       answer: "b",
       explanation:
-        "Tailwind CSS is released under the MIT License. :contentReference[oaicite:27]{index=27}",
+        "Tailwind CSS is released under the MIT License.",
     },
     {
       question: "When was Tailwind CSS first released?",
-      choices: ["a) 2017", "b) 2018", "c) 2019", "d) 2020"],
+      choices: [" 2017", "2018", "2019", "2020"],
       answer: "c",
       explanation:
-        "Tailwind CSS 1.0 was released on May 13, 2019. :contentReference[oaicite:28]{index=28}",
+        "Tailwind CSS 1.0 was released on May 13, 2019.",
     },
     {
       question: "How do you purge unused CSS in Tailwind v3?",
       choices: [
-        "a) Manual CSS removal",
-        "b) JIT mode runs by default",
-        "c) Tailwind purge API",
-        "d) No need to purge",
+        " Manual CSS removal",
+        "JIT mode runs by default",
+        "Tailwind purge API",
+        "No need to purge",
       ],
       answer: "b",
       explanation:
-        "Tailwind v3 enables JIT by default, removing unused classes automatically. :contentReference[oaicite:29]{index=29}",
+        "Tailwind v3 enables JIT by default, removing unused classes automatically.",
     },
     {
       question: "How is JIT different from the old purge method?",
       choices: [
-        "a) JIT compiles during runtime",
-        "b) JIT only generates needed classes on-the-fly",
-        "c) JIT generates all classes then removes extras",
-        "d) They’re the same",
+        " JIT compiles during runtime",
+        "JIT only generates needed classes on-the-fly",
+        "JIT generates all classes then removes extras",
+        "They’re the same",
       ],
       answer: "b",
       explanation:
-        "JIT generates only the used classes instantly instead of generating all first. :contentReference[oaicite:30]{index=30}",
+        "JIT generates only the used classes instantly instead of generating all first.0]{index=30}",
     },
   ],
 
@@ -1899,1461 +1898,1461 @@ export const questions = {
     {
       question: "What is TypeScript primarily used for?",
       choices: [
-        "a) Memory Management",
-        "b) Dynamic Typing",
-        "c) Static Typing",
-        "d) Asynchronous operations",
+        " Memory Management",
+        "Dynamic Typing",
+        "Static Typing",
+        "Asynchronous operations",
       ],
       answer: "c",
       explanation:
-        "TypeScript adds static typing on top of JavaScript. :contentReference[oaicite:2]{index=2}",
+        "TypeScript adds static typing on top of JavaScript.",
     },
     {
       question: "Which of the following is NOT a valid TypeScript data type?",
-      choices: ["a) void", "b) any", "c) dynamic", "d) tuple"],
+      choices: [" void", "any", "dynamic", "tuple"],
       answer: "c",
       explanation:
-        "TypeScript does not have a 'dynamic' type. :contentReference[oaicite:3]{index=3}",
+        "TypeScript does not have a 'dynamic' type.",
     },
     {
       question: "How do you denote a variable as readonly in TypeScript?",
-      choices: ["a) const", "b) static", "c) readonly", "d) fixed"],
+      choices: [" const", "static", "readonly", "fixed"],
       answer: "c",
       explanation:
-        "`readonly` ensures a property cannot be reassigned. :contentReference[oaicite:4]{index=4}",
+        "`readonly` ensures a property cannot be reassigned.",
     },
     {
       question:
         "How do you specify that a function does not return anything in TypeScript?",
       choices: [
-        "a) function myFunc(): undefined",
-        "b) function myFunc(): void",
-        "c) function myFunc(): null",
-        "d) function myFunc(): None",
+        " function myFunc(): undefined",
+        "function myFunc(): void",
+        "function myFunc(): null",
+        "function myFunc(): None",
       ],
       answer: "b",
       explanation:
-        "`void` indicates no return value. :contentReference[oaicite:5]{index=5}",
+        "`void` indicates no return value.",
     },
     {
       question: "How do you define a custom type in TypeScript?",
-      choices: ["a) interface", "b) typedef", "c) type", "d) Both A and C"],
+      choices: [" interface", "typedef", "type", "Both A and C"],
       answer: "d",
       explanation:
-        "Custom types can be defined using `interface` or `type`. :contentReference[oaicite:6]{index=6}",
+        "Custom types can be defined using `interface` or `type`.",
     },
     {
       question: "What is the primary purpose of TypeScript interfaces?",
       choices: [
-        "a) To create new classes",
-        "b) To describe the shape of an object",
-        "c) To generate HTML templates",
-        "d) To manage asynchronous code",
+        " To create new classes",
+        "To describe the shape of an object",
+        "To generate HTML templates",
+        "To manage asynchronous code",
       ],
       answer: "b",
       explanation:
-        "Interfaces define object structures. :contentReference[oaicite:7]{index=7}",
+        "Interfaces define object structures.",
     },
     {
       question: "What is a union type in TypeScript?",
       choices: [
-        "a) A type that can be any value",
-        "b) A type that can be one of several types",
-        "c) A type that can be both a string and a number simultaneously",
-        "d) A type that can be an object",
+        " A type that can be any value",
+        "A type that can be one of several types",
+        "A type that can be both a string and a number simultaneously",
+        "A type that can be an object",
       ],
       answer: "b",
       explanation:
-        "Union types allow variables to be one of multiple types. :contentReference[oaicite:8]{index=8}",
+        "Union types allow variables to be one of multiple types.",
     },
     {
       question:
         "Which TypeScript feature allows for checking the type of a variable at runtime?",
       choices: [
-        "a) Type guard",
-        "b) Runtime type",
-        "c) Dynamic type",
-        "d) Typeof",
+        " Type guard",
+        "Runtime type",
+        "Dynamic type",
+        "Typeof",
       ],
       answer: "a",
       explanation:
-        "Type guards narrow variable types at runtime. :contentReference[oaicite:9]{index=9}",
+        "Type guards narrow variable types at runtime.",
     },
     {
       question: "What TypeScript compiler option ensures strict type checking?",
       choices: [
-        "a) --strict",
-        "b) --strictTypes",
-        "c) --typeCheck",
-        "d) --enforceTypes",
+        " --strict",
+        "--strictTypes",
+        "--typeCheck",
+        "--enforceTypes",
       ],
       answer: "a",
       explanation:
-        "`--strict` enables enhanced compile-time checks. :contentReference[oaicite:10]{index=10}",
+        "`--strict` enables enhanced compile-time checks.",
     },
     {
       question:
         "How do you define an optional parameter in the TypeScript function?",
       choices: [
-        "a) function foo(param: string?)",
-        "b) function foo(param?: string)",
-        "c) function foo(param string=)",
-        "d) function foo(param string?)",
+        " function foo(param: string?)",
+        "function foo(param?: string)",
+        "function foo(param string=)",
+        "function foo(param string?)",
       ],
       answer: "b",
       explanation:
-        "Use `?` after the parameter name. :contentReference[oaicite:11]{index=11}",
+        "Use `?` after the parameter name.",
     },
     {
       question:
         "Which command will transpile a TypeScript file (example.ts) to JavaScript?",
       choices: [
-        "a) typescript example.ts",
-        "b) ts-compile example.ts",
-        "c) tsc example.ts",
-        "d) ts example.ts",
+        " typescript example.ts",
+        "ts-compile example.ts",
+        "tsc example.ts",
+        "ts example.ts",
       ],
       answer: "c",
       explanation:
-        "Use `tsc` to compile TypeScript. :contentReference[oaicite:12]{index=12}",
+        "Use `tsc` to compile TypeScript.",
     },
     {
       question:
         "How do you declare a variable that can be either a string or null in TypeScript?",
       choices: [
-        "a) let variable: string || null;",
-        "b) let variable: string | null;",
-        "c) let variable: string & null;",
-        "d) let variable: string && null;",
+        " let variable: string || null;",
+        "let variable: string | null;",
+        "let variable: string & null;",
+        "let variable: string && null;",
       ],
       answer: "b",
       explanation:
-        "Use a union type to allow multiple types. :contentReference[oaicite:13]{index=13}",
+        "Use a union type to allow multiple types.",
     },
     {
       question: "What is the purpose of the never type in TypeScript?",
       choices: [
-        "a) To indicate any type",
-        "b) To represent absence of values",
-        "c) For functions that never return",
-        "d) For missing type declarations",
+        " To indicate any type",
+        "To represent absence of values",
+        "For functions that never return",
+        "For missing type declarations",
       ],
       answer: "c",
       explanation:
-        "`never` represents unreachable code or exceptions. :contentReference[oaicite:14]{index=14}",
+        "`never` represents unreachable code or exceptions.",
     },
     {
       question:
         "How can you allow an object to have any number of properties of a given type?",
       choices: [
-        "a) { [key: any]: string; }",
-        "b) { [key: string]: any; }",
-        "c) { [property: string]: string; }",
-        "d) { [value: string]: string; }",
+        " { [key: any]: string; }",
+        "{ [key: string]: any; }",
+        "{ [property: string]: string; }",
+        "{ [value: string]: string; }",
       ],
       answer: "b",
       explanation:
-        "Index signatures define dynamic keys. :contentReference[oaicite:15]{index=15}",
+        "Index signatures define dynamic keys.",
     },
     {
       question:
         "Which TypeScript feature provides static typings for dynamic properties in objects and arrays?",
       choices: [
-        "a) Generics",
-        "b) Type guards",
-        "c) Dynamic types",
-        "d) Index signatures",
+        " Generics",
+        "Type guards",
+        "Dynamic types",
+        "Index signatures",
       ],
       answer: "d",
       explanation:
-        "Index signatures allow typing dynamic object keys. :contentReference[oaicite:16]{index=16}",
+        "Index signatures allow typing dynamic object keys.",
     },
     {
       question:
         "Which keyword allows for a child class to override a method of its parent class?",
-      choices: ["a) override", "b) super", "c) over", "d) extends"],
+      choices: [" override", "super", "over", "extends"],
       answer: "b",
       explanation:
-        "`super` is used to access parent class methods. :contentReference[oaicite:17]{index=17}",
+        "`super` is used to access parent class methods.",
     },
     {
       question: "How do you define an array of strings in TypeScript?",
       choices: [
-        "a) Array<string>",
-        "b) string[]",
-        "c) Both A and B",
-        "d) List<string>",
+        " Array<string>",
+        "string[]",
+        "Both A and B",
+        "List<string>",
       ],
       answer: "c",
       explanation:
-        "Both syntaxes define string arrays. :contentReference[oaicite:18]{index=18}",
+        "Both syntaxes define string arrays.",
     },
     {
       question:
         "How can you enforce a variable to be of a specific type at compile time?",
       choices: [
-        "a) Using force keyword",
-        "b) Using type keyword",
-        "c) Using type annotations",
-        "d) By casting the variable",
+        " Using force keyword",
+        "Using type keyword",
+        "Using type annotations",
+        "By casting the variable",
       ],
       answer: "c",
       explanation:
-        "Type annotations instruct the compiler about types. :contentReference[oaicite:19]{index=19}",
+        "Type annotations instruct the compiler about types.",
     },
     {
       question:
         "In TypeScript, how can a subclass access a method from its superclass?",
       choices: [
-        "a) Using the extends keyword",
-        "b) Using the inherits keyword",
-        "c) Using the super keyword",
-        "d) Using the base keyword",
+        " Using the extends keyword",
+        "Using the inherits keyword",
+        "Using the super keyword",
+        "Using the base keyword",
       ],
       answer: "c",
       explanation:
-        "Use `super` to call parent class constructors/methods. :contentReference[oaicite:20]{index=20}",
+        "Use `super` to call parent class constructors/methods.",
     },
     {
       question: "How do you declare a class in TypeScript?",
       choices: [
-        "a) def ClassName:",
-        "b) class ClassName {}",
-        "c) new Class ClassName {}",
-        "d) object ClassName {}",
+        " def ClassName:",
+        "class ClassName {}",
+        "new Class ClassName {}",
+        "object ClassName {}",
       ],
       answer: "b",
       explanation:
-        "The `class` keyword defines classes. :contentReference[oaicite:21]{index=21}",
+        "The `class` keyword defines classes.",
     },
     {
       question: "How do you create an instance of a TypeScript class?",
       choices: [
-        "a) new MyClass()",
-        "b) MyClass.new()",
-        "c) MyClass.create()",
-        "d) instance MyClass()",
+        " new MyClass()",
+        "MyClass.new()",
+        "MyClass.create()",
+        "instance MyClass()",
       ],
       answer: "a",
       explanation:
-        "Use `new` to instantiate classes. :contentReference[oaicite:22]{index=22}",
+        "Use `new` to instantiate classes.",
     },
     {
       question: "What does the extends keyword do in TypeScript?",
       choices: [
-        "a) Imports a module",
-        "b) Creates type alias",
-        "c) Enables class inheritance",
-        "d) Extends an array",
+        " Imports a module",
+        "Creates type alias",
+        "Enables class inheritance",
+        "Extends an array",
       ],
       answer: "c",
       explanation:
-        "`extends` allows subclassing. :contentReference[oaicite:23]{index=23}",
+        "`extends` allows subclassing.",
     },
     {
       question: "What is the purpose of a constructor in TypeScript classes?",
       choices: [
-        "a) To create a static method",
-        "b) To initialize object properties",
-        "c) To destroy an object",
-        "d) To run asynchronous code",
+        " To create a static method",
+        "To initialize object properties",
+        "To destroy an object",
+        "To run asynchronous code",
       ],
       answer: "b",
       explanation:
-        "Constructor initializes class instance properties. :contentReference[oaicite:24]{index=24}",
+        "Constructor initializes class instance properties.",
     },
     {
       question:
         "Which of the following describes TypeScript’s file extension for definition files?",
-      choices: ["a) .d.ty", "b) .d.tp", "c) .d.ts", "d) .d.td"],
+      choices: [" .d.ty", ".d.tp", ".d.ts", ".d.td"],
       answer: "c",
       explanation:
-        ".d.ts files define types for JS libraries. :contentReference[oaicite:25]{index=25}",
+        ".d.ts files define types for JS libraries.",
     },
     {
       question:
         "TypeScript supports Object-Oriented Programming concepts like classes, interfaces, inheritance:",
-      choices: ["a) TRUE", "b) FALSE"],
+      choices: [" TRUE", "FALSE"],
       answer: "a",
       explanation:
-        "TS supports OOP with classes, interfaces, inheritance. :contentReference[oaicite:26]{index=26}",
+        "TS supports OOP with classes, interfaces, inheritance.",
     },
     {
       question: "Extension for TypeScript source files is:",
-      choices: ["a) .js", "b) .ts", "c) .jsx", "d) .tsx"],
+      choices: [" .js", ".ts", ".jsx", ".tsx"],
       answer: "b",
       explanation:
-        "TypeScript files use the `.ts` extension. :contentReference[oaicite:27]{index=27}",
+        "TypeScript files use the `.ts` extension.",
     },
     {
       question: "Which keyword is used to declare a variable in TypeScript?",
-      choices: ["a) var", "b) let", "c) const", "d) All of the above"],
+      choices: [" var", "let", "const", "All of the above"],
       answer: "d",
       explanation:
-        "TS supports `var`, `let`, and `const`. :contentReference[oaicite:28]{index=28}",
+        "TS supports `var`, `let`, and `const`.",
     },
     {
       question: "What is Type Inference in TypeScript?",
       choices: [
-        "a) Manually defining types",
-        "b) Allowing TS to auto-determine type",
-        "c) A compile process",
-        "d) A debugger feature",
+        " Manually defining types",
+        "Allowing TS to auto-determine type",
+        "A compile process",
+        "A debugger feature",
       ],
       answer: "b",
       explanation:
-        "TS infers types when they’re not explicitly defined. :contentReference[oaicite:29]{index=29}",
+        "TS infers types when they’re not explicitly defined.",
     },
     {
       question: "What is the default access modifier in TypeScript?",
-      choices: ["a) private", "b) protected", "c) public", "d) readonly"],
+      choices: [" private", "protected", "public", "readonly"],
       answer: "c",
       explanation:
-        "Class members are `public` by default. :contentReference[oaicite:30]{index=30}",
+        "Class members are `public` by default.",
     },
   ],
 
-  "node.js": [
+  "node-js": [
     {
       question: "What is Node.js primarily used for?",
       choices: [
-        "a) Client-side interfaces",
-        "b) Database management",
-        "c) Server-side applications",
-        "d) Styling web pages",
+        " Client-side interfaces",
+        "Database management",
+        "Server-side applications",
+        "Styling web pages",
       ],
       answer: "c",
       explanation:
-        "Node.js is a server-side JavaScript runtime used for building backend applications. :contentReference[oaicite:1]{index=1}",
+        "Node.js is a server-side JavaScript runtime used for building backend applications.1]{index=1}",
     },
     {
       question: "Which engine powers Node.js?",
-      choices: ["a) SpiderMonkey", "b) V8", "c) JavaScriptCore", "d) Chakra"],
+      choices: [" SpiderMonkey", "V8", "JavaScriptCore", "Chakra"],
       answer: "b",
       explanation:
-        "Node.js uses Google's V8 engine to execute JavaScript. :contentReference[oaicite:2]{index=2}",
+        "Node.js uses Google's V8 engine to execute JavaScript.",
     },
     {
       question: "Node.js uses a _______________ architecture.",
       choices: [
-        "a) Blocking I/O",
-        "b) Non-blocking I/O",
-        "c) Procedural",
-        "d) Functional",
+        " Blocking I/O",
+        "Non-blocking I/O",
+        "Procedural",
+        "Functional",
       ],
       answer: "b",
       explanation:
-        "Node.js is built on an event-driven, non-blocking I/O model. :contentReference[oaicite:3]{index=3}",
+        "Node.js is built on an event-driven, non-blocking I/O model.",
     },
     {
       question: "Which module is used to create a HTTP server?",
-      choices: ["a) fs", "b) http", "c) path", "d) url"],
+      choices: [" fs", "http", "path", "url"],
       answer: "b",
       explanation:
-        "The built-in `http` module helps create server instances. :contentReference[oaicite:4]{index=4}",
+        "The built-in `http` module helps create server instances.",
     },
     {
       question: "Which command installs dependencies from package.json?",
       choices: [
-        "a) npm update",
-        "b) npm add",
-        "c) npm install",
-        "d) npm require",
+        " npm update",
+        "npm add",
+        "npm install",
+        "npm require",
       ],
       answer: "c",
       explanation:
-        "`npm install` installs all listed dependencies. :contentReference[oaicite:5]{index=5}",
+        "`npm install` installs all listed dependencies.",
     },
     {
       question: "Which module supports file system operations?",
-      choices: ["a) http", "b) fs", "c) path", "d) url"],
+      choices: [" http", "fs", "path", "url"],
       answer: "b",
       explanation:
-        "The `fs` module provides file I/O functionality. :contentReference[oaicite:6]{index=6}",
+        "The `fs` module provides file I/O functionality.",
     },
     {
       question: "How do you import modules in Node.js?",
-      choices: ["a) import()", "b) include()", "c) require()", "d) module()"],
+      choices: [" import()", "include()", "require()", "module()"],
       answer: "c",
       explanation:
-        "`require()` is used to import both core and external modules. :contentReference[oaicite:7]{index=7}",
+        "`require()` is used to import both core and external modules.",
     },
     {
       question: "Which object manages modules in Node.js?",
-      choices: ["a) global", "b) module", "c) process", "d) exports"],
+      choices: [" global", "module", "process", "exports"],
       answer: "b",
       explanation:
-        "The `module` object represents the current module, controlling exports. :contentReference[oaicite:8]{index=8}",
+        "The `module` object represents the current module, controlling exports.",
     },
     {
       question: "What does `module.exports === exports` log?",
-      choices: ["a) true", "b) false", "c) undefined", "d) null"],
+      choices: [" true", "false", "undefined", "null"],
       answer: "a",
       explanation:
-        "Initially `exports` is an alias for `module.exports`. :contentReference[oaicite:9]{index=9}",
+        "Initially `exports` is an alias for `module.exports`.",
     },
     {
       question: "What is the output of fs.readFileSync('file.txt')?",
-      choices: ["a) Promise", "b) Buffer", "c) Error", "d) string"],
+      choices: [" Promise", "Buffer", "Error", "string"],
       answer: "b",
       explanation:
-        "Synchronous fs methods return raw Buffer data. :contentReference[oaicite:10]{index=10}",
+        "Synchronous fs methods return raw Buffer data.",
     },
     {
       question: "Which method deletes a file in Node.js?",
       choices: [
-        "a) fs.delete()",
-        "b) fs.unlink()",
-        "c) fs.remove()",
-        "d) fs.erase()",
+        " fs.delete()",
+        "fs.unlink()",
+        "fs.remove()",
+        "fs.erase()",
       ],
       answer: "b",
       explanation:
-        "`fs.unlink()` removes a file asynchronously. :contentReference[oaicite:11]{index=11}",
+        "`fs.unlink()` removes a file asynchronously.",
     },
     {
       question: "Which method appends data to a file?",
       choices: [
-        "a) fs.appendFile",
-        "b) fs.writeFile",
-        "c) fs.addData",
-        "d) fs.insert",
+        " fs.appendFile",
+        "fs.writeFile",
+        "fs.addData",
+        "fs.insert",
       ],
       answer: "a",
       explanation:
-        "`fs.appendFile()` adds data to the end of a file. :contentReference[oaicite:12]{index=12}",
+        "`fs.appendFile()` adds data to the end of a file.",
     },
     {
       question: "What module is often used for APIs?",
-      choices: ["a) fs", "b) mongoose", "c) express", "d) random"],
+      choices: [" fs", "mongoose", "express", "random"],
       answer: "c",
       explanation:
-        "Express is a popular Node.js framework for building REST APIs. :contentReference[oaicite:13]{index=13}",
+        "Express is a popular Node.js framework for building REST APIs.",
     },
     {
       question: "What is middleware in Express.js?",
       choices: [
-        "a) DB connection",
-        "b) Request–response handler",
-        "c) Message queue",
-        "d) Authentication token",
+        " DB connection",
+        "Request–response handler",
+        "Message queue",
+        "Authentication token",
       ],
       answer: "b",
       explanation:
-        "Middleware are functions that have access to req, res, and next. :contentReference[oaicite:14]{index=14}",
+        "Middleware are functions that have access to req, res, and next.",
     },
     {
       question: "The `next` parameter in Express middleware:",
       choices: [
-        "a) Terminates",
-        "b) Passes control",
-        "c) Sets status code",
-        "d) Logs errors",
+        " Terminates",
+        "Passes control",
+        "Sets status code",
+        "Logs errors",
       ],
       answer: "b",
       explanation:
-        "`next` passes control to the next middleware function. :contentReference[oaicite:15]{index=15}",
+        "`next` passes control to the next middleware function.",
     },
     {
       question: "How do you handle errors in Express?",
       choices: [
-        "a) Try-catch",
-        "b) Error middleware",
-        "c) Crash server",
-        "d) Ignore",
+        " Try-catch",
+        "Error middleware",
+        "Crash server",
+        "Ignore",
       ],
       answer: "b",
       explanation:
-        "Express supports error-handling middleware to catch issues. :contentReference[oaicite:16]{index=16}",
+        "Express supports error-handling middleware to catch issues.",
     },
     {
       question: "Node.js runtime is written in _______________?",
-      choices: ["a) JavaScript", "b) C/C++", "c) Java", "d) Python"],
+      choices: [" JavaScript", "C/C++", "Java", "Python"],
       answer: "b",
       explanation:
-        "Node.js core is written in C/C++, leveraging libuv. :contentReference[oaicite:17]{index=17}",
+        "Node.js core is written in C/C++, leveraging libuv.",
     },
     {
       question: "What is the event loop?",
       choices: [
-        "a) HTTP server",
-        "b) Thread pool",
-        "c) Callback queue mechanism",
-        "d) Performance monitor",
+        " HTTP server",
+        "Thread pool",
+        "Callback queue mechanism",
+        "Performance monitor",
       ],
       answer: "c",
       explanation:
-        "The event loop manages async callbacks from I/O operations. :contentReference[oaicite:18]{index=18}",
+        "The event loop manages async callbacks from I/O operations.",
     },
     {
       question: "Which operations are non-blocking?",
       choices: [
-        "a) fs.readFileSync",
-        "b) fs.writeFileSync",
-        "c) fs.readFile",
-        "d) None",
+        " fs.readFileSync",
+        "fs.writeFileSync",
+        "fs.readFile",
+        "None",
       ],
       answer: "c",
       explanation:
-        "`fs.readFile()` is asynchronous and non-blocking. :contentReference[oaicite:19]{index=19}",
+        "`fs.readFile()` is asynchronous and non-blocking.",
     },
     {
       question: "What are streams in Node.js?",
       choices: [
-        "a) Data pipelines",
-        "b) DB connectors",
-        "c) Template engines",
-        "d) File locks",
+        " Data pipelines",
+        "DB connectors",
+        "Template engines",
+        "File locks",
       ],
       answer: "a",
       explanation:
-        "Streams allow processing data in chunks (read/write/transform). :contentReference[oaicite:20]{index=20}",
+        "Streams allow processing data in chunks (read/write/transform).",
     },
     {
       question: "What is REPL?",
       choices: [
-        "a) Module loader",
-        "b) Debugger",
-        "c) Read–Eval–Print Loop",
-        "d) File watcher",
+        " Module loader",
+        "Debugger",
+        "Read–Eval–Print Loop",
+        "File watcher",
       ],
       answer: "c",
       explanation:
-        "REPL is the interactive shell for executing Node code live. :contentReference[oaicite:21]{index=21}",
+        "REPL is the interactive shell for executing Node code live.",
     },
     {
       question: "What is CommonJS?",
       choices: [
-        "a) Package manager",
-        "b) Module system",
-        "c) Framework",
-        "d) Testing tool",
+        " Package manager",
+        "Module system",
+        "Framework",
+        "Testing tool",
       ],
       answer: "b",
       explanation:
-        "CommonJS is Node.js’s synchronous module system. :contentReference[oaicite:22]{index=22}",
+        "CommonJS is Node.js’s synchronous module system.",
     },
     {
       question: "Async/await in Node.js:",
       choices: [
-        "a) Only for events",
-        "b) For backward compatibility",
-        "c) For clean async code",
-        "d) Deprecated",
+        " Only for events",
+        "For backward compatibility",
+        "For clean async code",
+        "Deprecated",
       ],
       answer: "c",
       explanation:
-        "Async/await allows writing promise-based asynchronous code more cleanly. :contentReference[oaicite:23]{index=23}",
+        "Async/await allows writing promise-based asynchronous code more cleanly.",
     },
     {
       question: "process.env.NODE_ENV is used to:",
       choices: [
-        "a) Set DB type",
-        "b) Identify environment",
-        "c) Configure router",
-        "d) Manage streams",
+        " Set DB type",
+        "Identify environment",
+        "Configure router",
+        "Manage streams",
       ],
       answer: "b",
       explanation:
-        "`NODE_ENV` distinguishes environments like development or production. :contentReference[oaicite:24]{index=24}",
+        "`NODE_ENV` distinguishes environments like development or production.",
     },
     {
       question: "Which module provides cryptographic functionality?",
-      choices: ["a) crypto", "b) fs", "c) url", "d) http"],
+      choices: [" crypto", "fs", "url", "http"],
       answer: "a",
       explanation:
-        "The built-in `crypto` module supports encryption and hashing. :contentReference[oaicite:25]{index=25}",
+        "The built-in `crypto` module supports encryption and hashing.",
     },
     {
       question: "Which database works well with Node.js?",
       choices: [
-        "a) MongoDB",
-        "b) Oracle",
-        "c) SQL Server",
-        "d) All of the above",
+        " MongoDB",
+        "Oracle",
+        "SQL Server",
+        "All of the above",
       ],
       answer: "d",
       explanation:
-        "Node.js is compatible with many databases including MongoDB, MySQL, and more. :contentReference[oaicite:26]{index=26}",
+        "Node.js is compatible with many databases including MongoDB, MySQL, and more.6}",
     },
     {
       question: "Fork() vs spawn():",
       choices: [
-        "a) Same",
-        "b) fork creates new V8",
-        "c) spawn creates new V8",
-        "d) Neither create processes",
+        " Same",
+        "fork creates new V8",
+        "spawn creates new V8",
+        "Neither create processes",
       ],
       answer: "b",
       explanation:
-        "`fork()` spawns a new Node process with a separate V8 instance. :contentReference[oaicite:27]{index=27}",
+        "`fork()` spawns a new Node process with a separate V8 instance.",
     },
     {
       question: "What is piping?",
       choices: [
-        "a) Data stream chaining",
-        "b) HTTP piping",
-        "c) CLI command",
-        "d) None",
+        " Data stream chaining",
+        "HTTP piping",
+        "CLI command",
+        "None",
       ],
       answer: "a",
       explanation:
-        "Piping connects streams, sending output of one as input to another. :contentReference[oaicite:28]{index=28}",
+        "Piping connects streams, sending output of one as input to another.",
     },
     {
       question: "How do you check if a file exists synchronously?",
       choices: [
-        "a) fs.exists('file')",
-        "b) fs.existsSync('file')",
-        "c) fs.fileExists()",
-        "d) fs.stat",
+        " fs.exists('file')",
+        "fs.existsSync('file')",
+        "fs.fileExists()",
+        "fs.stat",
       ],
       answer: "b",
       explanation:
-        "`fs.existsSync()` checks file existence synchronously. :contentReference[oaicite:29]{index=29}",
+        "`fs.existsSync()` checks file existence synchronously.",
     },
     {
       question: "In Node.js, callbacks are used to:",
       choices: [
-        "a) Load modules",
-        "b) Handle async results",
-        "c) Set env variables",
-        "d) Manage processes",
+        " Load modules",
+        "Handle async results",
+        "Set env variables",
+        "Manage processes",
       ],
       answer: "b",
       explanation:
-        "Callbacks manage results from async operations like I/O. :contentReference[oaicite:30]{index=30}",
+        "Callbacks manage results from async operations like I/O.",
     },
   ],
 
   "php": [
     {
       question: "Which keyword begins a PHP user–defined function?",
-      choices: ["a) func", "b) function", "c) def", "d) lambda"],
+      choices: [" func", "function", "def", "lambda"],
       answer: "b",
       explanation:
-        "User‑defined functions in PHP always start with the keyword function. :contentReference[oaicite:1]{index=1}",
+        "User‑defined functions in PHP always start with the keyword function.",
     },
     {
       question:
         'What will this PHP code output? `$x = 10; $y = 20; if ($x > $y && 1 || 1) print "1000 PHP MCQ";`',
       choices: [
-        "a) no output",
-        "b) Welcome to Sanfoundry",
-        "c) 1000 PHP MCQ",
-        "d) error",
+        " no output",
+        "Welcome to Sanfoundry",
+        "1000 PHP MCQ",
+        "error",
       ],
       answer: "c",
       explanation:
-        "Expression evaluates true, so it prints “1000 PHP MCQ”. :contentReference[oaicite:2]{index=2}",
+        "Expression evaluates true, so it prints “1000 PHP MCQ”.",
     },
     {
       question: "Which is the right way of declaring a variable in PHP?",
-      choices: ["a) $3hello", "b) $_hello", "c) $this", "d) $5_Hello"],
+      choices: [" $3hello", "$_hello", "$this", "$5_Hello"],
       answer: "b",
       explanation:
-        "Variables cannot start with a number, and `$this` is reserved. :contentReference[oaicite:3]{index=3}",
+        "Variables cannot start with a number, and `$this` is reserved.",
     },
     {
       question:
         'What does `pos($php)` return if `$php=array("Array","Function","Strings","File")`?',
-      choices: ["a) Function", "b) File", "c) Strings", "d) Array"],
+      choices: [" Function", "File", "Strings", "Array"],
       answer: "d",
       explanation:
-        '`pos()` returns the current element, which is the first: "Array". :contentReference[oaicite:4]{index=4}',
+        '`pos()` returns the current element, which is the first: "Array".',
     },
     {
       question: "What is the result of `($a == 12) ? 5 : 1` when `$a = 12`?",
-      choices: ["a) 1", "b) 5", "c) 12", "d) Error"],
+      choices: [" 1", "5", "12", "Error"],
       answer: "b",
       explanation:
-        "Ternary operator returns 5 because the condition is true. :contentReference[oaicite:5]{index=5}",
+        "Ternary operator returns 5 because the condition is true.",
     },
     {
       question:
-        'What will `strlen($a)` evaluate to in `if ((int)$a && $b)` where `$a="1"`, `$b="0"`?',
-      choices: ["a) hello", "b) no output", "c) hi", "d) error"],
+        'What will `strlen($` evaluate to in `if ((int)$a && $b)` where `$a="1"`, `$b="0"`?',
+      choices: [" hello", "no output", "hi", "error"],
       answer: "a",
       explanation:
-        "Casts and evaluations trigger the 'hello' branch. :contentReference[oaicite:6]{index=6}",
+        "Casts and evaluations trigger the 'hello' branch.",
     },
     {
       question: "Which of these is not a valid preg PHP function?",
       choices: [
-        "a) preg_match",
-        "b) preg_match_all",
-        "c) preg_matchall",
-        "d) preg_split",
+        " preg_match",
+        "preg_match_all",
+        "preg_matchall",
+        "preg_split",
       ],
       answer: "c",
       explanation:
-        "`preg_matchall` (without underscore) is not a valid function. :contentReference[oaicite:7]{index=7}",
+        "`preg_matchall` (without underscore) is not a valid function.",
     },
     {
       question: "`preg_match_all()` was introduced in which PHP version?",
-      choices: ["a) PHP 4.0", "b) PHP 4.1", "c) PHP 4.2", "d) PHP 4.3"],
+      choices: [" PHP 4.0", "PHP 4.1", "PHP 4.2", "PHP 4.3"],
       answer: "d",
       explanation:
-        "Parameter flags and preg_match_all were added in PHP 4.3. :contentReference[oaicite:8]{index=8}",
+        "Parameter flags and preg_match_all were added in PHP 4.3.",
     },
     {
       question: "Which operator usage returns 1 if both operands are true?",
-      choices: ["a) x||y", "b) x&&y", "c) x&y", "d) either"],
+      choices: [" x||y", "x&&y", "x&y", "either"],
       answer: "b",
       explanation:
-        "`x && y` returns 1 if both are true. :contentReference[oaicite:9]{index=9}",
+        "`x && y` returns 1 if both are true.",
     },
     {
       question: 'What does `echo "$color";` print if `$color = red;`?',
-      choices: ["a) red", "b) $color", "c) \\red", "d) Error"],
+      choices: [" red", "$color", "\\red", "Error"],
       answer: "b",
       explanation:
-        "Escape prevents variable interpolation, printing `$color`. :contentReference[oaicite:10]{index=10}",
+        "Escape prevents variable interpolation, printing `$color`.",
     },
     {
       question:
         "What happens if you nest PHP tags like `<?php <?php echo...?> ?>`?",
-      choices: ["a) HELLO WORLD", "b) Hello world", "c) Nothing", "d) Error"],
+      choices: [" HELLO WORLD", "Hello world", "Nothing", "Error"],
       answer: "d",
       explanation:
-        "Nested PHP tags produce a parse error. :contentReference[oaicite:11]{index=11}",
+        "Nested PHP tags produce a parse error.",
     },
     {
       question: "What does `array_intersect()` do?",
       choices: [
-        "a) returns preserved-key array of shared values",
-        "b) merges two arrays",
-        "c) returns keys only",
-        "d) returns errors",
+        " returns preserved-key array of shared values",
+        "merges two arrays",
+        "returns keys only",
+        "returns errors",
       ],
       answer: "a",
       explanation:
-        "It returns array of values present in both arrays, preserving keys. :contentReference[oaicite:12]{index=12}",
+        "It returns array of values present in both arrays, preserving keys.",
     },
     {
       question:
         "Which function checks if a session exists at the start of a page?",
       choices: [
-        "a) session_start()",
-        "b) session_destroy()",
-        "c) check session",
-        "d) check whether a valid session exists",
+        " session_start()",
+        "session_destroy()",
+        "check session",
+        "check whether a valid session exists",
       ],
       answer: "d",
       explanation:
-        "The first task of a session-enabled page is checking session validity. :contentReference[oaicite:13]{index=13}",
+        "The first task of a session-enabled page is checking session validity.",
     },
     {
       question: "What is the default PHP session name?",
       choices: [
-        "a) PHPSESSID",
-        "b) PHPSESID",
-        "c) PHPSESSIONID",
-        "d) PHPIDSESS",
+        " PHPSESSID",
+        "PHPSESID",
+        "PHPSESSIONID",
+        "PHPIDSESS",
       ],
       answer: "a",
       explanation:
-        "`PHPSESSID` is the standard session cookie name. :contentReference[oaicite:14]{index=14}",
+        "`PHPSESSID` is the standard session cookie name.",
     },
     {
       question: "Which directive configures session storage handler?",
       choices: [
-        "a) save_data",
-        "b) session.save",
-        "c) session.save_data",
-        "d) session.save_handler",
+        " save_data",
+        "session.save",
+        "session.save_data",
+        "session.save_handler",
       ],
       answer: "d",
       explanation:
-        "`session.save_handler` sets how session data is stored. :contentReference[oaicite:15]{index=15}",
+        "`session.save_handler` sets how session data is stored.",
     },
     {
       question: "Which function starts a PHP session?",
       choices: [
-        "a) start_session()",
-        "b) session_start()",
-        "c) session_begin()",
-        "d) begin_session()",
+        " start_session()",
+        "session_start()",
+        "session_begin()",
+        "begin_session()",
       ],
       answer: "b",
       explanation:
-        "`session_start()` initializes the session. :contentReference[oaicite:16]{index=16}",
+        "`session_start()` initializes the session.",
     },
     {
       question: "Which returns the session id if called without args?",
-      choices: ["a) Current ID", "b) Previous ID", "c) Last ID", "d) Error"],
+      choices: [" Current ID", "Previous ID", "Last ID", "Error"],
       answer: "a",
       explanation:
-        "`session_id()` returns current session ID. :contentReference[oaicite:17]{index=17}",
+        "`session_id()` returns current session ID.",
     },
     {
       question:
         "Which function clears all session variables but doesn't destroy the session?",
       choices: [
-        "a) session_destroy()",
-        "b) session_change()",
-        "c) session_remove()",
-        "d) session_unset()",
+        " session_destroy()",
+        "session_change()",
+        "session_remove()",
+        "session_unset()",
       ],
       answer: "d",
       explanation:
-        "`session_unset()` frees all registered session variables. :contentReference[oaicite:18]{index=18}",
+        "`session_unset()` frees all registered session variables.",
     },
     {
       question: "Which function completely destroys a session?",
       choices: [
-        "a) session_destroy()",
-        "b) session_unset()",
-        "c) session_delete()",
-        "d) session_remove()",
+        " session_destroy()",
+        "session_unset()",
+        "session_delete()",
+        "session_remove()",
       ],
       answer: "a",
       explanation:
-        "`session_destroy()` fully terminates the session. :contentReference[oaicite:19]{index=19}",
+        "`session_destroy()` fully terminates the session.",
     },
     {
       question: "SessionHandler::gc in PHP is used to:",
       choices: [
-        "a) delete sessions",
-        "b) garbage collect expired sessions",
-        "c) change session settings",
-        "d) unset sessions",
+        " delete sessions",
+        "garbage collect expired sessions",
+        "change session settings",
+        "unset sessions",
       ],
       answer: "b",
       explanation:
-        "It performs garbage collection of expired sessions. :contentReference[oaicite:20]{index=20}",
+        "It performs garbage collection of expired sessions.",
     },
     {
       question:
         "Which replaces needing `__autoload()` to allow multiple autoloaders?",
       choices: [
-        "a) spl_autoload()",
-        "b) __autoload()",
-        "c) spl_autoload_register()",
-        "d) autoloader()",
+        " spl_autoload()",
+        "__autoload()",
+        "spl_autoload_register()",
+        "autoloader()",
       ],
       answer: "c",
       explanation:
-        "`spl_autoload_register()` enables multiple autoload functions. :contentReference[oaicite:21]{index=21}",
+        "`spl_autoload_register()` enables multiple autoload functions.",
     },
     {
       question: "How many times can you define __autoload in a process?",
-      choices: ["a) once", "b) twice", "c) thrice", "d) unlimited"],
+      choices: [" once", "twice", "thrice", "unlimited"],
       answer: "a",
       explanation:
-        "__autoload() can be defined only once per process. :contentReference[oaicite:22]{index=22}",
+        "__autoload() can be defined only once per process.",
     },
     {
       question: "Which function checks if a class exists in PHP?",
       choices: [
-        "a) class_exist()",
-        "b) class_exists()",
-        "c) exist()",
-        "d) exists_class()",
+        " class_exist()",
+        "class_exists()",
+        "exist()",
+        "exists_class()",
       ],
       answer: "b",
       explanation:
-        "`class_exists()` verifies if a class is defined. :contentReference[oaicite:23]{index=23}",
+        "`class_exists()` verifies if a class is defined.",
     },
     {
       question:
-        "Which operator returns true when comparing string length in puzzles like `strlen($a)`?",
-      choices: ["a) if‑else", "b) switch", "c) while", "d) infinite loop"],
+        "Which operator returns true when comparing string length in puzzles like `strlen($`?",
+      choices: [" if‑else", "switch", "while", "infinite loop"],
       answer: "a",
       explanation:
-        "`strlen($a)` returns length which triggers the if‑else. :contentReference[oaicite:24]{index=24}",
+        "`strlen($` returns length which triggers the if‑else.",
     },
     {
       question:
         "What will this loop print: `while (++$i){ while ($i --> 0) print $i; }` when starting `$i=2`?",
-      choices: ["a) 210", "b) 10", "c) no output", "d) infinite loop"],
+      choices: [" 210", "10", "no output", "infinite loop"],
       answer: "a",
       explanation:
-        "This tricky loop outputs 2,1,0. :contentReference[oaicite:25]{index=25}",
+        "This tricky loop outputs 2,1,0.",
     },
     {
       question:
         "In a loop `while (++$i){ while (--$i > 0) print $i; }`, same start, what happens?",
-      choices: ["a) 210", "b) 10", "c) no output", "d) infinite loop"],
+      choices: [" 210", "10", "no output", "infinite loop"],
       answer: "d",
       explanation:
-        "The inner expression never ends, so it causes infinite loop. :contentReference[oaicite:26]{index=26}",
+        "The inner expression never ends, so it causes infinite loop.",
     },
     {
       question: "What is PDO in PHP?",
       choices: [
-        "a) PHP Data Object",
-        "b) PHP Data Operation",
-        "c) PHP DOM Object",
-        "d) None",
+        " PHP Data Object",
+        "PHP Data Operation",
+        "PHP DOM Object",
+        "None",
       ],
       answer: "a",
       explanation:
-        "PDO stands for PHP Data Object. :contentReference[oaicite:27]{index=27}",
+        "PDO stands for PHP Data Object.",
     },
     {
       question: "Which superglobals retrieve HTML form data?",
       choices: [
-        "a) $GET & $SET",
-        "b) $_GET & $_SET",
-        "c) $__GET & $__SET",
-        "d) GET & SET",
+        " $GET & $SET",
+        "$_GET & $_SET",
+        "$__GET & $__SET",
+        "GET & SET",
       ],
       answer: "b",
       explanation:
-        "Superglobals $_GET and $_SET (but likely $_POST) are used for form data. :contentReference[oaicite:28]{index=28}",
+        "Superglobals $_GET and $_SET (but likely $_POST) are used for form data.",
     },
   ],
 
-  "Data Structures": [
+  "data-structures": [
     {
       question: "What is a data structure?",
       choices: [
-        "a) A programming language",
-        "b) A collection of algorithms",
-        "c) A way to store and organize data",
-        "d) A type of computer hardware"
+        " A programming language",
+        "A collection of algorithms",
+        "A way to store and organize data",
+        "A type of computer hardware"
       ],
       answer: "c",
-      explanation: "A data structure is a way to store and organize data efficiently, enhancing access and manipulation. :contentReference[oaicite:2]{index=2}"
+      explanation: "A data structure is a way to store and organize data efficiently, enhancing access and manipulation.}"
     },
     {
       question: "What are the disadvantages of arrays?",
       choices: [
-        "a) Index value of an array can be negative",
-        "b) Elements are sequentially accessed",
-        "c) Data structure like queue or stack cannot be implemented",
-        "d) Memory wastage when unused elements exist"
+        " Index value of an array can be negative",
+        "Elements are sequentially accessed",
+        "Data structure like queue or stack cannot be implemented",
+        "Memory wastage when unused elements exist"
       ],
       answer: "d",
-      explanation: "Arrays are fixed-size, so unused elements lead to wasted memory. :contentReference[oaicite:3]{index=3}"
+      explanation: "Arrays are fixed-size, so unused elements lead to wasted memory.}"
     },
     {
       question: "Which data structure is used for implementing recursion?",
-      choices: ["a) Stack", "b) Queue", "c) List", "d) Array"],
+      choices: [" Stack", "Queue", "List", "Array"],
       answer: "a",
-      explanation: "Stacks are used to implement recursion (function call stack). :contentReference[oaicite:4]{index=4}"
+      explanation: "Stacks are used to implement recursion (function call stack).}"
     },
     {
       question: "The data structure required to check for balanced parentheses is?",
-      choices: ["a) Queue", "b) Stack", "c) Tree", "d) Array"],
+      choices: [" Queue", "Stack", "Tree", "Array"],
       answer: "b",
-      explanation: "A stack is used to match opening and closing parentheses via LIFO. :contentReference[oaicite:5]{index=5}"
+      explanation: "A stack is used to match opening and closing parentheses via LIFO.}"
     },
     {
       question: "Which is not an application of a stack?",
       choices: [
-        "a) Async data transfer",
-        "b) Compiler syntax analysis",
-        "c) Tracking local variables at runtime",
-        "d) Parenthesis checking"
+        " Async data transfer",
+        "Compiler syntax analysis",
+        "Tracking local variables at runtime",
+        "Parenthesis checking"
       ],
       answer: "a",
-      explanation: "Asynchronous data transfer uses a queue, not a stack. :contentReference[oaicite:6]{index=6}"
+      explanation: "Asynchronous data transfer uses a queue, not a stack.}"
     },
     {
       question: "Which data structure is needed to convert infix to postfix notation?",
-      choices: ["a) Tree", "b) Branch", "c) Stack", "d) Queue"],
+      choices: [" Tree", "Branch", "Stack", "Queue"],
       answer: "c",
-      explanation: "Stack reverses operator order during infix-to-postfix conversion. :contentReference[oaicite:7]{index=7}"
+      explanation: "Stack reverses operator order during infix-to-postfix conversion.}"
     },
     {
       question: "Value of postfix expression 6 3 2 4 + – *?",
-      choices: ["a) 74", "b) -18", "c) 22", "d) 40"],
+      choices: [" 74", "-18", "22", "40"],
       answer: "b",
-      explanation: "Evaluates to -18: 6 * (3 - (2 + 4)) = -18. :contentReference[oaicite:8]{index=8}"
+      explanation: "Evaluates to -18: 6 * (3 - (2 + 4)) = -18.}"
     },
     {
       question: "What data structure is used in non-recursive implementation of recursion?",
-      choices: ["a) Stack", "b) Linked List", "c) Tree", "d) Queue"],
+      choices: [" Stack", "Linked List", "Tree", "Queue"],
       answer: "a",
-      explanation: "Explicit stacks mimic the call stack in recursion. :contentReference[oaicite:9]{index=9}"
+      explanation: "Explicit stacks mimic the call stack in recursion.}"
     },
     {
       question: "Which statement about stacks is NOT correct?",
       choices: [
-        "a) Top always contains the latest node",
-        "b) Stack follows FIFO",
-        "c) Null link at bottom",
-        "d) Implementable via linked lists"
+        " Top always contains the latest node",
+        "Stack follows FIFO",
+        "Null link at bottom",
+        "Implementable via linked lists"
       ],
       answer: "b",
-      explanation: "Stacks follow LIFO, not FIFO. :contentReference[oaicite:10]{index=10}"
+      explanation: "Stacks follow LIFO, not FIFO.}"
     },
     {
       question: "Data structure required for BFS on a graph is?",
-      choices: ["a) Array", "b) Stack", "c) Tree", "d) Queue"],
+      choices: [" Array", "Stack", "Tree", "Queue"],
       answer: "d",
-      explanation: "BFS uses a queue to traverse breadth-first. :contentReference[oaicite:11]{index=11}"
+      explanation: "BFS uses a queue to traverse breadth-first.}"
     },
     {
       question: "Prefix of A-B/(C*D^E) is?",
-      choices: ["a) -A/B*C^DE", "b) -A/BC*^DE", "c) -ABCD*^DE", "d) -/*^ACBDE"],
+      choices: [" -A/B*C^DE", "-A/BC*^DE", "-ABCD*^DE", "-/*^ACBDE"],
       answer: "a",
-      explanation: "Correct prefix: -A/B*C^DE. :contentReference[oaicite:12]{index=12}"
+      explanation: "Correct prefix: -A/B*C^DE.}"
     },
     {
       question: "Which is not true about linked lists vs arrays?",
       choices: [
-        "a) No random access in lists",
-        "b) Linked lists faster access",
-        "c) Arrays have better cache locality",
-        "d) Easy insertion/deletion in lists"
+        " No random access in lists",
+        "Linked lists faster access",
+        "Arrays have better cache locality",
+        "Easy insertion/deletion in lists"
       ],
       answer: "b",
-      explanation: "Linked lists are slower for access compared to arrays. :contentReference[oaicite:13]{index=13}"
+      explanation: "Linked lists are slower for access compared to arrays.}"
     },
     {
       question: "Data structure following LIFO is?",
-      choices: ["a) Tree", "b) Linked List", "c) Stack", "d) Queue"],
+      choices: [" Tree", "Linked List", "Stack", "Queue"],
       answer: "c",
-      explanation: "Stack operates on LIFO principle. :contentReference[oaicite:14]{index=14}"
+      explanation: "Stack operates on LIFO principle.}"
     },
     {
       question: "Circular linked list application is?",
       choices: [
-        "a) Recursive calls",
-        "b) Undo in editors",
-        "c) Hash tables",
-        "d) Round-robin CPU allocation"
+        " Recursive calls",
+        "Undo in editors",
+        "Hash tables",
+        "Round-robin CPU allocation"
       ],
       answer: "d",
-      explanation: "Round-robin scheduling uses circular linked list. :contentReference[oaicite:15]{index=15}"
+      explanation: "Round-robin scheduling uses circular linked list.}"
     },
     {
       question: "What is a bit array?",
       choices: [
-        "a) Stores bits compactly",
-        "b) Array of records",
-        "c) Sparse array",
-        "d) Array with same-value elements"
+        " Stores bits compactly",
+        "Array of records",
+        "Sparse array",
+        "Array with same-value elements"
       ],
       answer: "a",
-      explanation: "Bit arrays compactly store bits and support bit-level ops. :contentReference[oaicite:16]{index=16}"
+      explanation: "Bit arrays compactly store bits and support bit-level ops.}"
     },
     {
       question: "Which tree is not a balanced binary tree?",
       choices: [
-        "a) Splay tree",
-        "b) B-tree",
-        "c) AVL tree",
-        "d) Red-black tree"
+        " Splay tree",
+        "B-tree",
+        "AVL tree",
+        "Red-black tree"
       ],
       answer: "b",
-      explanation: "B-tree can have multiple children, not strictly binary. :contentReference[oaicite:17]{index=17}"
+      explanation: "B-tree can have multiple children, not strictly binary.}"
     },
     {
       question: "Which is not a type of queue?",
       choices: [
-        "a) Priority queue",
-        "b) Circular queue",
-        "c) Single-ended queue",
-        "d) Ordinary queue"
+        " Priority queue",
+        "Circular queue",
+        "Single-ended queue",
+        "Ordinary queue"
       ],
       answer: "c",
-      explanation: "Queues inherently have two ends; single-ended doesn't exist. :contentReference[oaicite:18]{index=18}"
+      explanation: "Queues inherently have two ends; single-ended doesn't exist.}"
     },
     {
       question: "Which structure matches parentheses?",
       choices: [
-        "a) n-ary tree",
-        "b) queue",
-        "c) priority queue",
-        "d) stack"
+        " n-ary tree",
+        "queue",
+        "priority queue",
+        "stack"
       ],
       answer: "d",
-      explanation: "Stack matches parentheses by pushing and popping. :contentReference[oaicite:19]{index=19}"
+      explanation: "Stack matches parentheses by pushing and popping.}"
     },
     {
       question: "Algorithm type for ‘top tree’ data structure?",
       choices: [
-        "a) Backtracking",
-        "b) Divide and Conquer",
-        "c) Branch",
-        "d) Greedy"
+        " Backtracking",
+        "Divide and Conquer",
+        "Branch",
+        "Greedy"
       ],
       answer: "b",
-      explanation: "Top tree uses divide-and-conquer algorithms. :contentReference[oaicite:20]{index=20}"
+      explanation: "Top tree uses divide-and-conquer algorithms.}"
     },
     {
       question: "Need for circular queue?",
       choices: [
-        "a) Easier computation",
-        "b) LIFO in queue",
-        "c) Efficient memory usage",
-        "d) Priority deletion"
+        " Easier computation",
+        "LIFO in queue",
+        "Efficient memory usage",
+        "Priority deletion"
       ],
       answer: "c",
-      explanation: "Circular queues reuse freed memory effectively. :contentReference[oaicite:21]{index=21}"
+      explanation: "Circular queues reuse freed memory effectively.}"
     },
     {
       question: "Most used external memory data structure?",
       choices: [
-        "a) B-tree",
-        "b) Red-black tree",
-        "c) AVL tree",
-        "d) Both AVL and red-black"
+        " B-tree",
+        "Red-black tree",
+        "AVL tree",
+        "Both AVL and red-black"
       ],
       answer: "a",
-      explanation: "B-trees are optimized for read/write blocks on disk. :contentReference[oaicite:22]{index=22}"
+      explanation: "B-trees are optimized for read/write blocks on disk.}"
     },
     {
       question: "Rope data structure is also known as?",
-      choices: ["a) Linked List", "b) Array", "c) String", "d) Cord"],
+      choices: [" Linked List", "Array", "String", "Cord"],
       answer: "d",
-      explanation: "Cord (rope) is used for efficient string manipulation. :contentReference[oaicite:23]{index=23}"
+      explanation: "Cord (rope) is used for efficient string manipulation.}"
     },
     {
       question: "Output of pushing 'san foundry' into a stack and popping?",
       choices: [
-        "a) yrdnuof nas",
-        "b) foundry nas",
-        "c) sanfoundry",
-        "d) san foundry"
+        " yrdnuof nas",
+        "foundry nas",
+        "sanfoundry",
+        "san foundry"
       ],
       answer: "a",
-      explanation: "Results in reverse: 'yrdnuof nas'. :contentReference[oaicite:24]{index=24}"
+      explanation: "Results in reverse: 'yrdnuof nas'.}"
     },
     {
       question: "Which provides efficient lookup even in worst case?",
       choices: [
-        "a) BST",
-        "b) Unordered list",
-        "c) 2-3 tree",
-        "d) Treap"
+        " BST",
+        "Unordered list",
+        "2-3 tree",
+        "Treap"
       ],
       answer: "c",
-      explanation: "2-3 trees guarantee O(log n) lookup in worst case. :contentReference[oaicite:25]{index=25}"
+      explanation: "2-3 trees guarantee O(log n) lookup in worst case.}"
     },
     {
       question: "What is an AVL tree?",
       choices: [
-        "a) Unbalanced height-balanced tree",
-        "b) Balanced height-balanced tree",
-        "c) Tree with max 3 children",
-        "d) Tree with three children"
+        " Unbalanced height-balanced tree",
+        "Balanced height-balanced tree",
+        "Tree with max 3 children",
+        "Tree with three children"
       ],
       answer: "b",
-      explanation: "AVL is a self-balancing tree with height diff ≤ 1. :contentReference[oaicite:26]{index=26}"
+      explanation: "AVL is a self-balancing tree with height diff ≤ 1.}"
     },
     {
       question: "Time complexity for search in Van Emde Boas tree?",
       choices: [
-        "a) O(M!)",
-        "b) O(log M!)",
-        "c) O(log log M)",
-        "d) O(M²)"
+        " O(M!)",
+        "O(log M!)",
+        "O(log log M)",
+        "O(M²)"
       ],
       answer: "c",
-      explanation: "VEB tree supports O(log log M) operations. :contentReference[oaicite:27]{index=27}"
+      explanation: "VEB tree supports O(log log M) operations.}"
     },
     {
       question: "Optimal DS for Tower of Hanoi?",
-      choices: ["a) Tree", "b) Heap", "c) Priority queue", "d) Stack"],
+      choices: [" Tree", "Heap", "Priority queue", "Stack"],
       answer: "d",
-      explanation: "Stack models the disk moves in Tower of Hanoi. :contentReference[oaicite:28]{index=28}"
+      explanation: "Stack models the disk moves in Tower of Hanoi.}"
     },
     {
       question: "Use of bin data structure?",
       choices: [
-        "a) Efficient traversal",
-        "b) Efficient region query",
-        "c) Efficient deletion",
-        "d) Efficient insertion"
+        " Efficient traversal",
+        "Efficient region query",
+        "Efficient deletion",
+        "Efficient insertion"
       ],
       answer: "b",
-      explanation: "Bin structures support efficient region queries. :contentReference[oaicite:29]{index=29}"
+      explanation: "Bin structures support efficient region queries.}"
     },
     {
       question: "Most appropriate DS for reversing a word?",
-      choices: ["a) Stack", "b) Queue", "c) Graph", "d) Tree"],
+      choices: [" Stack", "Queue", "Graph", "Tree"],
       answer: "a",
-      explanation: "Stack reverses sequences using LIFO. :contentReference[oaicite:30]{index=30}"
+      explanation: "Stack reverses sequences using LIFO.}"
     },
     {
       question: "What does this display() code do (traverses linked list)?",
       choices: [
-        "a) Display list",
-        "b) Reverse list",
-        "c) Reverse excluding top",
-        "d) Display excluding top"
+        " Display list",
+        "Reverse list",
+        "Reverse excluding top",
+        "Display excluding top"
       ],
       answer: "a",
-      explanation: "Traverses from head and prints each node. :contentReference[oaicite:31]{index=31}"
+      explanation: "Traverses from head and prints each node.}"
     }
   ], 
 
-  "dev ops": [
+  "dev-ops": [
     {
       question: "What is DevOps?",
       choices: [
-        "a) A testing framework",
-        "b) A hardware management system",
-        "c) A methodology combining development and operations to deliver software faster",
-        "d) A programming language"
+        " A testing framework",
+        "A hardware management system",
+        "A methodology combining development and operations to deliver software faster",
+        "A programming language"
       ],
       answer: "c",
-      explanation: "DevOps is a set of practices that combines development and IT operations to shorten the development lifecycle and deliver software continuously :contentReference[oaicite:1]{index=1}"
+      explanation: "DevOps is a set of practices that combines development and IT operations to shorten the development lifecycle and deliver software continuously}"
     },
     {
       question: "What is the full form of DevOps?",
-      choices: ["a) Development, Operations, and Security", "b) Development Operations", "c) Development of Operations", "d) Development and Operations"],
+      choices: [" Development, Operations, and Security", "Development Operations", "Development of Operations", "Development and Operations"],
       answer: "d",
-      explanation: "DevOps stands for Development and Operations :contentReference[oaicite:2]{index=2}"
+      explanation: "DevOps stands for Development and Operations}"
     },
     {
       question: "Which are key components of DevOps?",
       choices: [
-        "a) Development, Deployment, Security",
-        "b) Development, Testing, Deployment, Operations",
-        "c) Development, Testing, Operations",
-        "d) Development, Security, Operations"
+        " Development, Deployment, Security",
+        "Development, Testing, Deployment, Operations",
+        "Development, Testing, Operations",
+        "Development, Security, Operations"
       ],
       answer: "b",
-      explanation: "DevOps brings together development, testing, deployment, and operations :contentReference[oaicite:3]{index=3}"
+      explanation: "DevOps brings together development, testing, deployment, and operations3]{index=3}"
     },
     {
       question: "What is Continuous Integration (CI)?",
       choices: [
-        "a) Regularly merging code changes into a shared repository",
-        "b) Delivering software continuously to production",
-        "c) Automating server provisioning",
-        "d) Testing application performance in production"
+        " Regularly merging code changes into a shared repository",
+        "Delivering software continuously to production",
+        "Automating server provisioning",
+        "Testing application performance in production"
       ],
       answer: "a",
-      explanation: "CI is the practice of frequently merging code into a shared repository to detect errors early :contentReference[oaicite:4]{index=4}"
+      explanation: "CI is the practice of frequently merging code into a shared repository to detect errors early}"
     },
     {
       question: "What is a key principle of DevOps?",
       choices: [
-        "a) Siloed teams",
-        "b) Automation of manual processes",
-        "c) Focus solely on development",
-        "d) Ignoring feedback from operations"
+        " Siloed teams",
+        "Automation of manual processes",
+        "Focus solely on development",
+        "Ignoring feedback from operations"
       ],
       answer: "b",
-      explanation: "Automating manual processes is fundamental to improving speed and reliability :contentReference[oaicite:5]{index=5}"
+      explanation: "Automating manual processes is fundamental to improving speed and reliability5]{index=5}"
     },
     {
       question: "What is Infrastructure as Code (IaC)?",
       choices: [
-        "a) Using physical hardware for deployment",
-        "b) Manually configuring infrastructure",
-        "c) Writing scripts to automate the provisioning and management of infrastructure",
-        "d) Creating visual diagrams of the infrastructure"
+        " Using physical hardware for deployment",
+        "Manually configuring infrastructure",
+        "Writing scripts to automate the provisioning and management of infrastructure",
+        "Creating visual diagrams of the infrastructure"
       ],
       answer: "c",
-      explanation: "IaC uses code to automate infrastructure provisioning and management :contentReference[oaicite:6]{index=6}"
+      explanation: "IaC uses code to automate infrastructure provisioning and management6}"
     },
     {
       question: "What is the purpose of CI/CD pipelines?",
       choices: [
-        "a) To automate software development, testing, and deployment processes",
-        "b) To configure servers automatically",
-        "c) To monitor application logs",
-        "d) To create backups of application code"
+        " To automate software development, testing, and deployment processes",
+        "To configure servers automatically",
+        "To monitor application logs",
+        "To create backups of application code"
       ],
       answer: "a",
-      explanation: "CI/CD pipelines streamline integration, testing, and deployment :contentReference[oaicite:7]{index=7}"
+      explanation: "CI/CD pipelines streamline integration, testing, and deployment}"
     },
     {
       question: "What is Terraform used for in DevOps?",
       choices: [
-        "a) Managing source code",
-        "b) Orchestrating CI/CD pipelines",
-        "c) Provisioning infrastructure as code",
-        "d) Building and running containers"
+        " Managing source code",
+        "Orchestrating CI/CD pipelines",
+        "Provisioning infrastructure as code",
+        "Building and running containers"
       ],
       answer: "c",
-      explanation: "Terraform is a tool for defining and provisioning infrastructure using code :contentReference[oaicite:8]{index=8}"
+      explanation: "Terraform is a tool for defining and provisioning infrastructure using code8]{index=8}"
     },
     {
       question: "Which tool is commonly used for containerization in DevOps?",
-      choices: ["a) Terraform", "b) Ansible", "c) Docker", "d) Jenkins"],
+      choices: [" Terraform", "Ansible", "Docker", "Jenkins"],
       answer: "c",
-      explanation: "Docker is a leading containerization platform used in DevOps :contentReference[oaicite:9]{index=9}"
+      explanation: "Docker is a leading containerization platform used in DevOps}"
     },
     {
       question: "What is Docker?",
       choices: [
-        "a) A Hypervisor",
-        "b) An Operating System",
-        "c) A Virtual Machine",
-        "d) A Containerization platform"
+        " A Hypervisor",
+        "An Operating System",
+        "A Virtual Machine",
+        "A Containerization platform"
       ],
       answer: "d",
-      explanation: "Docker packages applications and dependencies into isolated containers :contentReference[oaicite:10]{index=10}"
+      explanation: "Docker packages applications and dependencies into isolated containers0]{index=10}"
     },
     {
       question: "Which command shows the Docker version?",
       choices: [
-        "a) docker details",
-        "b) docker info",
-        "c) docker version",
-        "d) docker –version"
+        " docker details",
+        "docker info",
+        "docker version",
+        "docker –version"
       ],
       answer: "d",
-      explanation: "The correct command to see Docker's version is `docker –version` :contentReference[oaicite:11]{index=11}"
+      explanation: "The correct command to see Docker's version is `docker –version`}"
     },
     {
       question: "What is a Docker Container?",
       choices: [
-        "a) A network service",
-        "b) A lightweight executable package",
-        "c) An Operating System kernel",
-        "d) A Virtual Machine"
+        " A network service",
+        "A lightweight executable package",
+        "An Operating System kernel",
+        "A Virtual Machine"
       ],
       answer: "b",
-      explanation: "A Docker container is a lightweight, standalone, executable package :contentReference[oaicite:12]{index=12}"
+      explanation: "A Docker container is a lightweight, standalone, executable package2]{index=12}"
     },
     {
       question: "Which component is the core of Docker?",
       choices: [
-        "a) Docker CLI",
-        "b) Docker Engine",
-        "c) Docker Server",
-        "d) Docker Hypervisor"
+        " Docker CLI",
+        "Docker Engine",
+        "Docker Server",
+        "Docker Hypervisor"
       ],
       answer: "b",
-      explanation: "Docker Engine is the core component responsible for running containers :contentReference[oaicite:13]{index=13}"
+      explanation: "Docker Engine is the core component responsible for running containers3]{index=13}"
     },
     {
       question: "Which tool automates configuration management?",
-      choices: ["a) Docker", "b) Jenkins", "c) Ansible", "d) Git"],
+      choices: [" Docker", "Jenkins", "Ansible", "Git"],
       answer: "c",
-      explanation: "Ansible is widely used for automating provisioning and config management :contentReference[oaicite:14]{index=14}"
+      explanation: "Ansible is widely used for automating provisioning and config management4]{index=14}"
     },
     {
       question: "What is Jenkins commonly used for?",
-      choices: ["a) Infrastructure as Code", "b) CI/CD automation", "c) Containerization", "d) Monitoring"],
+      choices: [" Infrastructure as Code", "CI/CD automation", "Containerization", "Monitoring"],
       answer: "b",
-      explanation: "Jenkins is a popular automation server for building CI/CD pipelines :contentReference[oaicite:15]{index=15}"
+      explanation: "Jenkins is a popular automation server for building CI/CD pipelines5]{index=15}"
     },
     {
       question: "What does CI in CI/CD stand for?",
-      choices: ["a) Continuous Integration", "b) Continuous Improvement", "c) Continuous Inspection", "d) Continuous Innovation"],
+      choices: [" Continuous Integration", "Continuous Improvement", "Continuous Inspection", "Continuous Innovation"],
       answer: "a",
-      explanation: "CI refers to continuously integrating code changes into a shared repository :contentReference[oaicite:16]{index=16}"
+      explanation: "CI refers to continuously integrating code changes into a shared repository6]{index=16}"
     },
     {
       question: "What does CD in CI/CD represent?",
-      choices: ["a) Continuous Delivery", "b) Continuous Debugging", "c) Continuous Deployment", "d) Both a and c"],
+      choices: [" Continuous Delivery", "Continuous Debugging", "Continuous Deployment", "Both a and c"],
       answer: "d",
-      explanation: "CD can mean both Continuous Delivery and Continuous Deployment :contentReference[oaicite:17]{index=17}"
+      explanation: "CD can mean both Continuous Delivery and Continuous Deployment}"
     },
     {
       question: "Which practice helps detect defects early in development?",
-      choices: ["a) Manual testing", "b) Continuous Integration", "c) Price negotiation", "d) Code obfuscation"],
+      choices: [" Manual testing", "Continuous Integration", "Price negotiation", "Code obfuscation"],
       answer: "b",
-      explanation: "CI enables early detection of bugs by frequent integration :contentReference[oaicite:18]{index=18}"
+      explanation: "CI enables early detection of bugs by frequent integration}"
     },
     {
       question: "What tool uses declarative configs for provisioning cloud resources?",
-      choices: ["a) Docker", "b) Terraform", "c) Ansible", "d) Puppet"],
+      choices: [" Docker", "Terraform", "Ansible", "Puppet"],
       answer: "b",
-      explanation: "Terraform uses declarative definitions to provision infrastructure :contentReference[oaicite:19]{index=19}"
+      explanation: "Terraform uses declarative definitions to provision infrastructure9}"
     },
     {
       question: "What type of environment does Docker provide?",
-      choices: ["a) VM-like", "b) Kernel-level", "c) Containerized", "d) Serverless"],
+      choices: [" VM-like", "Kernel-level", "Containerized", "Serverless"],
       answer: "c",
-      explanation: "Docker provides containerized environments for apps and dependencies :contentReference[oaicite:20]{index=20}"
+      explanation: "Docker provides containerized environments for apps and dependencies0]{index=20}"
     },
     {
       question: "Which of these is NOT a DevOps practice?",
       choices: [
-        "a) Continuous Integration",
-        "b) Infrastructure as Code",
-        "c) Waterfall-only deployment",
-        "d) Automated testing"
+        " Continuous Integration",
+        "Infrastructure as Code",
+        "Waterfall-only deployment",
+        "Automated testing"
       ],
       answer: "c",
-      explanation: "Waterfall-only deployment is not aligned with DevOps practices :contentReference[oaicite:21]{index=21}"
+      explanation: "Waterfall-only deployment is not aligned with DevOps practices}"
     },
     {
       question: "What do CI/CD pipelines NOT typically handle?",
       choices: [
-        "a) Code builds",
-        "b) Dependency management",
-        "c) Manual hand-offs",
-        "d) Automated tests"
+        " Code builds",
+        "Dependency management",
+        "Manual hand-offs",
+        "Automated tests"
       ],
       answer: "c",
-      explanation: "CI/CD aims to reduce manual steps through automation :contentReference[oaicite:22]{index=22}"
+      explanation: "CI/CD aims to reduce manual steps through automation}"
     },
     {
       question: "Which tool is best for writing infrastructure as code?",
-      choices: ["a) Jenkins", "b) Terraform", "c) Docker", "d) Nagios"],
+      choices: [" Jenkins", "Terraform", "Docker", "Nagios"],
       answer: "b",
-      explanation: "Terraform is designed for IaC to provision cloud infrastructure :contentReference[oaicite:23]{index=23}"
+      explanation: "Terraform is designed for IaC to provision cloud infrastructure}"
     },
     {
       question: "What is container orchestration?",
       choices: [
-        "a) Automating container networking",
-        "b) Managing multiple containers lifecycle and deployment",
-        "c) Writing container images",
-        "d) Monitoring logs"
+        " Automating container networking",
+        "Managing multiple containers lifecycle and deployment",
+        "Writing container images",
+        "Monitoring logs"
       ],
       answer: "b",
-      explanation: "Container orchestration automates deployment, scaling, and management of containers :contentReference[oaicite:24]{index=24}"
+      explanation: "Container orchestration automates deployment, scaling, and management of containers}"
     },
     {
       question: "Which orchestrator is most commonly paired with Docker?",
-      choices: ["a) Ansible", "b) Kubernetes", "c) Terraform", "d) Chef"],
+      choices: [" Ansible", "Kubernetes", "Terraform", "Chef"],
       answer: "b",
-      explanation: "Kubernetes is the leading container orchestration tool used with Docker :contentReference[oaicite:25]{index=25}"
+      explanation: "Kubernetes is the leading container orchestration tool used with Docker5]{index=25}"
     },
     {
       question: "Which DevOps tool uses YAML for pipeline as code?",
-      choices: ["a) Puppet", "b) Jenkins", "c) Docker", "d) Nagios"],
+      choices: [" Puppet", "Jenkins", "Docker", "Nagios"],
       answer: "b",
-      explanation: "Jenkins pipelines can be defined using Jenkinsfile in YAML or declarative syntax :contentReference[oaicite:26]{index=26}"
+      explanation: "Jenkins pipelines can be defined using Jenkinsfile in YAML or declarative syntax}"
     },
     {
       question: "What ensures environment consistency across stages?",
       choices: [
-        "a) Manual transfers",
-        "b) Containerization",
-        "c) Server scaling",
-        "d) Ad-hoc scripting"
+        " Manual transfers",
+        "Containerization",
+        "Server scaling",
+        "Ad-hoc scripting"
       ],
       answer: "b",
-      explanation: "Containers ensure the same environment runs across dev, test, and prod :contentReference[oaicite:27]{index=27}"
+      explanation: "Containers ensure the same environment runs across dev, test, and prod7]{index=27}"
     },
     {
       question: "Which practice helps rollback faulty deployments?",
       choices: [
-        "a) Immutable infrastructure",
-        "b) Manual fixes in production",
-        "c) Version control of infra",
-        "d) Both a and c"
+        " Immutable infrastructure",
+        "Manual fixes in production",
+        "Version control of infra",
+        "Both a and c"
       ],
       answer: "d",
-      explanation: "Immutable infrastructure and versioned configs facilitate rollbacks :contentReference[oaicite:28]{index=28}"
+      explanation: "Immutable infrastructure and versioned configs facilitate rollbacks8]{index=28}"
     },
     {
       question: "Which tool is used for configuration management in DevOps?",
-      choices: ["a) Docker", "b) Git", "c) Ansible", "d) Kubernetes"],
+      choices: [" Docker", "Git", "Ansible", "Kubernetes"],
       answer: "c",
-      explanation: "Ansible automates configuration of servers and services :contentReference[oaicite:29]{index=29}"
+      explanation: "Ansible automates configuration of servers and services}"
     },
     {
       question: "What does immutable infrastructure imply?",
       choices: [
-        "a) Infrastructure never changes",
-        "b) Servers get replaced, not updated in place",
-        "c) Only containers are used",
-        "d) It is locked down and unchangeable"
+        " Infrastructure never changes",
+        "Servers get replaced, not updated in place",
+        "Only containers are used",
+        "It is locked down and unchangeable"
       ],
       answer: "b",
-      explanation: "Immutable infra replaces components rather than patching them :contentReference[oaicite:30]{index=30}"
+      explanation: "Immutable infra replaces components rather than patching them}"
     },
     {
       question: "What tool often monitors logs in DevOps setups?",
-      choices: ["a) Prometheus", "b) Grafana", "c) ELK Stack", "d) Terraform"],
+      choices: [" Prometheus", "Grafana", "ELK Stack", "Terraform"],
       answer: "c",
-      explanation: "ELK Stack (Elasticsearch, Logstash, Kibana) is commonly used for log monitoring :contentReference[oaicite:31]{index=31}"
+      explanation: "ELK Stack (Elasticsearch, Logstash, Kiban is commonly used for log monitoring}"
     }
   ] 
 
