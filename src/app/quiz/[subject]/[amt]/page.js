@@ -104,7 +104,7 @@ const quizData = {
   localStorage.setItem("quizData", JSON.stringify(quizData));
   router.push("/results");
   
-  console.log(`You got ${correct} out of ${quizQuestions.length} correct!`);
+  // console.log(`You got ${correct} out of ${quizQuestions.length} correct!`);
 
   };
 
