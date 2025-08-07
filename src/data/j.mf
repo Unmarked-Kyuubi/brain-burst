@@ -1,0 +1,312 @@
+"web-technology": [
+    {
+      question: "What is web technology?",
+      choices: [
+        " A collection of tools and techniques used to create and deliver content on the World Wide Web",
+        "A type of software that enables users to access and interact with information on the internet",
+        "A network of interconnected computers that share information and services",
+        "A system for storing and retrieving information on the internet",
+      ],
+      answer: "a",
+      explanation:
+        "Web technology encompasses tools, techniques, and standards for delivering content on the Web",
+    },
+    {
+      question: "Which HTML tag is used to create a hyperlink?",
+      choices: [" <link>", "<href>", "<a>", "<hyperlink>"],
+      answer: "c",
+      explanation:
+        "The <a> tag defines a hyperlink via the href attribute",
+    },
+    {
+      question: "Which of the following is not a web component element?",
+      choices: [" <shadow>", "<menu>", "<content>", "<element>"],
+      answer: "b",
+      explanation:
+        "web component elements include <shadow>, <content>, <element>, not <menu>",
+    },
+ "html": [
+    {
+      question:
+        "Which of the following is an HTML specification used to add more information to HTML tags?",
+      choices: [" Modifydata", "Minidata", "Macrodata", "Microdata"],
+      answer: "d",
+      explanation:
+        "The Microdata spec provides a standardized syntax for additional semantic markup to your web pages.",
+    },
+    {
+      question: "Which HTML element is used for YouTube videos?",
+      choices: [" <samp>", "<small>", "<frame>", "<iframe>"],
+      answer: "d",
+      explanation: "The <iframe> tag is used to embed YouTube videos.",
+    },
+    {
+      question:
+        "Which of the following HTML element is used for canvas graphics?",
+      choices: [" <css>", "<paint>", "<canvas>", "<graphic>"],
+      answer: "c",
+      explanation:
+        "The <canvas> element is used for drawing graphics via scripting (usually JavaScript).",
+    },
+    {
+      question: "Which feature was already introduced before HTML5?",
+      choices: [" Canvas/SVG", "Video", "Geolocation", "Frames"],
+      answe
+"css": [
+    {
+      question: "CSS stands for __________",
+      choices: [
+        " Color Style Sheets",
+        "Cascade Sheets Style",
+        "Cascade Style Sheet",
+        "Cascading Style Sheets",
+      ],
+      answer: "d",
+      explanation:
+        "CSS stands for Cascading Style Sheets.",
+    },
+    {
+      question:
+        "Which of the following tag is used to embed CSS in an HTML page?",
+      choices: [" <css>", "<!DOCTYPE html>", "<script>", "<style>"],
+      answer: "d",
+      explanation:
+        "The <style> tag is used to embed CSS within an HTML document.",
+    },
+    {
+      question:
+        "Which of the following CSS selectors are used to specify a group of elements?",
+      choices: [" tag", "id", "class", "both class and tag"],
+      answer: "c",
+      explanation:
+        "Class selectors bind style rules to a group of elements.",
+    },
+"javascript": [
+    {
+      question: "What is JavaScript?",
+      choices: [
+        " JavaScript is a scripting language used to make the website interactive",
+        "JavaScript is an assembly language used to make the website interactive",
+        "JavaScript is a compiled language used to make the website interactive",
+        "None of the mentioned",
+      ],
+      answer: "a",
+      explanation:
+        "JavaScript is indeed a scripting language used to make websites interactive.",
+    },
+    {
+      question: "Which method tests a string for a match against a pattern?",
+      choices: [
+        " text.check(pattern)",
+        "pattern.test(text)",
+        "text == pattern",
+        "text.equals(pattern)",
+      ],
+      answer: "b",
+      explanation:
+        "The test() method checks a string for a match against a regex pattern.",
+    },
+    {
+      question: "JavaScript is a _______________ language.",
+      choices: [
+        " Object-
+"react": [
+    {
+      question: "What is React.js?",
+      choices: [
+        " A free and open-source JavaScript front‑end library",
+        "A JavaScript back‑end framework",
+        "A Java library",
+        "None of the mentioned",
+      ],
+      answer: "a",
+      explanation:
+        "React.js is a free and open‑source JavaScript frontend library for building user interfaces.",
+    },
+    {
+      question: "What does JSX stand for?",
+      choices: [
+        " JavaScript XML",
+        "Java Structured XML",
+        "JavaScript Extra",
+        "None of the mentioned",
+      ],
+      answer: "a",
+      explanation:
+        "JSX stands for JavaScript XML — a syntax extension allowing HTML‑like code within JavaScript.",
+    },
+    {
+      question: "React.js is primarily used for:",
+      choice
+"tailwind": [
+    {
+      question: "What does the `container` utility do in Tailwind CSS?",
+      choices: [
+        " Adds a fixed-width container with responsive max-widths",
+        "Centers text",
+        "Adds padding",
+        "Applies a border",
+      ],
+      answer: "a",
+      explanation:
+        "The `container` utility sets a responsive fixed-width container that adjusts at each breakpoint.",
+    },
+    {
+      question: "How would you target a named container for responsive styles?",
+      choices: [
+        " Using `@container/{name}` with breakpoint variants",
+        "Using ID selectors",
+        "Using inline styles",
+        "Only via JavaScript",
+      ],
+      answer: "a",
+      explanation:
+        "Tailwind’s Container Queries feature uses `@container/{name}` plus breakpoint variants.2]{index=2}",
+    },
+    {
+      question: "Which utility applies horizontal spacing between flex items?",
+      choices: 
+"typescript": [
+    {
+      question: "What is TypeScript primarily used for?",
+      choices: [
+        " Memory Management",
+        "Dynamic Typing",
+        "Static Typing",
+        "Asynchronous operations",
+      ],
+      answer: "c",
+      explanation:
+        "TypeScript adds static typing on top of JavaScript.",
+    },
+    {
+      question: "Which of the following is NOT a valid TypeScript data type?",
+      choices: [" void", "any", "dynamic", "tuple"],
+      answer: "c",
+      explanation:
+        "TypeScript does not have a 'dynamic' type.",
+    },
+    {
+      question: "How do you denote a variable as readonly in TypeScript?",
+      choices: [" const", "static", "readonly", "fixed"],
+      answer: "c",
+      explanation:
+        "`readonly` ensures a property cannot be reassigned.",
+    },
+    {
+      question:
+        "How do y
+"node-js": [
+    {
+      question: "What is Node.js primarily used for?",
+      choices: [
+        " Client-side interfaces",
+        "Database management",
+        "Server-side applications",
+        "Styling web pages",
+      ],
+      answer: "c",
+      explanation:
+        "Node.js is a server-side JavaScript runtime used for building backend applications.1]{index=1}",
+    },
+    {
+      question: "Which engine powers Node.js?",
+      choices: [" SpiderMonkey", "V8", "JavaScriptCore", "Chakra"],
+      answer: "b",
+      explanation:
+        "Node.js uses Google's V8 engine to execute JavaScript.",
+    },
+    {
+      question: "Node.js uses a _______________ architecture.",
+      choices: [
+        " Blocking I/O",
+        "Non-blocking I/O",
+        "Procedural",
+        "Functional",
+      ],
+      answer: 
+"php": [
+    {
+      question: "Which keyword begins a PHP user–defined function?",
+      choices: [" func", "function", "def", "lambda"],
+      answer: "b",
+      explanation:
+        "User‑defined functions in PHP always start with the keyword function.",
+    },
+    {
+      question:
+        'What will this PHP code output? `$x = 10; $y = 20; if ($x > $y && 1 || 1) print "1000 PHP MCQ";`',
+      choices: [
+        " no output",
+        "Welcome to Sanfoundry",
+        "1000 PHP MCQ",
+        "error",
+      ],
+      answer: "c",
+      explanation:
+        "Expression evaluates true, so it prints “1000 PHP MCQ”.",
+    },
+    {
+      question: "Which is the right way of declaring a variable in PHP?",
+      choices: [" $3hello", "$_hello", "$this", "$5_Hello"],
+      answer: "b",
+      explanation:
+        "Variables cannot start with a number, and `$this` is reserved.",
+    },
+    {
+"data-structures": [
+    {
+      question: "What is a data structure?",
+      choices: [
+        " A programming language",
+        "A collection of algorithms",
+        "A way to store and organize data",
+        "A type of computer hardware"
+      ],
+      answer: "c",
+      explanation: "A data structure is a way to store and organize data efficiently, enhancing access and manipulation.}"
+    },
+    {
+      question: "What are the disadvantages of arrays?",
+      choices: [
+        " Index value of an array can be negative",
+        "Elements are sequentially accessed",
+        "Data structure like queue or stack cannot be implemented",
+        "Memory wastage when unused elements exist"
+      ],
+      answer: "d",
+      explanation: "Arrays are fixed-size, so unused elements lead to wasted memory.}"
+    },
+    {
+      question: "Which data structure is used for implementing recursion?",
+      choices: [" Stack", "Queue", "List", "Array"],
+      answer: "a",
+      explanation: "St
+"dev-ops": [
+    {
+      question: "What is DevOps?",
+      choices: [
+        " A testing framework",
+        "A hardware management system",
+        "A methodology combining development and operations to deliver software faster",
+        "A programming language"
+      ],
+      answer: "c",
+      explanation: "DevOps is a set of practices that combines development and IT operations to shorten the development lifecycle and deliver software continuously}"
+    },
+    {
+      question: "What is the full form of DevOps?",
+      choices: [" Development, Operations, and Security", "Development Operations", "Development of Operations", "Development and Operations"],
+      answer: "d",
+      explanation: "DevOps stands for Development and Operations}"
+    },
+    {
+      question: "Which are key components of DevOps?",
+      choices: [
+        " Development, Deployment, Security",
+        "Development, Testing, Deployment, Operations",
+        "Development, Testing, Operations",
+        "Development, Security, Operations"
+      ],
+    }
+]
